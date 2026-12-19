@@ -18,15 +18,11 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "url": "https://haleemhlmygl-source.github.io/koora/news/upcoming-week.html" },
-    { "@type": "ListItem", "position": 2, "url": "https://haleemhlmygl-source.github.io/koora/news/matches-today-sep-15.html" },
-    { "@type": "ListItem", "position": 3, "url": "https://haleemhlmygl-source.github.io/koora/news/weekly-report.html" },
-    { "@type": "ListItem", "position": 4, "url": "https://haleemhlmygl-source.github.io/koora/news/matches-today-round4-final-2026-09-09.html" },
-    { "@type": "ListItem", "position": 5, "url": "https://haleemhlmygl-source.github.io/koora/news/round4-egypt-champions-league-matchday1.html" },
-    { "@type": "ListItem", "position": 6, "url": "https://haleemhlmygl-source.github.io/koora/news/tarteeb-dawry-masry-2026.html" },
-    { "@type": "ListItem", "position": 7, "url": "https://haleemhlmygl-source.github.io/koora/news/natayej-kaas-alaalam-2026.html" },
-    { "@type": "ListItem", "position": 8, "url": "https://haleemhlmygl-source.github.io/koora/news/natija-fulham-crystalpalace-2026-09-05.html" },
-    { "@type": "ListItem", "position": 9, "url": "https://haleemhlmygl-source.github.io/koora/news/natija-arsenal-chelsea-2026-09-06.html" }
+    { "@type": "ListItem", "position": 1, "url": "https://haleemhlmygl-source.github.io/koora/news/barcelona-real-sociedad-dec2026.html" },
+    { "@type": "ListItem", "position": 2, "url": "https://haleemhlmygl-source.github.io/koora/news/week-highlights-ahly-oct17.html" },
+    { "@type": "ListItem", "position": 3, "url": "https://haleemhlmygl-source.github.io/koora/news/weekly-results-oct11.html" },
+    { "@type": "ListItem", "position": 4, "url": "https://haleemhlmygl-source.github.io/koora/news/national-teams-results-sep2026.html" },
+    { "@type": "ListItem", "position": 5, "url": "https://haleemhlmygl-source.github.io/koora/news/national-teams-sep-oct-2026.html" }
   ]
 }
 </script>
@@ -45,6 +41,13 @@
   .article-card h2{font-size:1.02rem;font-weight:800;margin-bottom:.5rem;color:var(--navy);}
   .article-card p{color:var(--text-dim);font-size:.85rem;line-height:1.7;}
   .article-card .date{color:var(--gold);font-weight:800;font-size:.75rem;margin-bottom:.5rem;display:block;}
+  .section-head{font-size:1.05rem;font-weight:900;color:var(--navy);margin:1.6rem 0 .8rem;}
+  .section-head:first-of-type{margin-top:0;}
+  .chips{display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:1rem;}
+  .chip{background:var(--card);border:1px solid var(--border);color:var(--text-dim);font-size:.72rem;font-weight:700;padding:5px 12px;border-radius:20px;cursor:pointer;font-family:'Cairo',sans-serif;}
+  .chip.active{background:var(--navy);border-color:var(--navy);color:#fff;}
+  .live-meta{font-size:.72rem;color:var(--text-dim);margin-bottom:.8rem;}
+  .src-tag{display:inline-block;background:rgba(245,182,13,.15);color:#9a7400;font-weight:800;font-size:.68rem;padding:2px 9px;border-radius:12px;margin-inline-end:6px;}
 
   /* ===== فوتر الموقع ===== */
   .gz-footer{
@@ -67,6 +70,26 @@
 <body>
   <a href="../index.html" class="back">← الرئيسية</a>
   <h1>أخبار كرة القدم</h1>
+
+  <h2 class="section-head">آخر الأخبار — تحديث تلقائي كل ساعة</h2>
+  <div class="chips" id="newsChips">
+    <button class="chip active" data-cat="all">الكل</button>
+    <button class="chip" data-cat="egypt">مصر</button>
+    <button class="chip" data-cat="saudi">السعودية</button>
+    <button class="chip" data-cat="arab">عربي</button>
+    <button class="chip" data-cat="africa">أفريقيا</button>
+    <button class="chip" data-cat="europe">أوروبا</button>
+  </div>
+  <div class="live-meta" id="liveMeta">جاري تحميل آخر الأخبار…</div>
+  <div id="liveNews"></div>
+
+  <h2 class="section-head">مقالات وتقارير GoalZone</h2>
+
+  <a href="barcelona-real-sociedad-dec2026.html" class="article-card">
+    <span class="date">20 ديسمبر 2026</span>
+    <h2>برشلونة يحسم مواجهة ريال سوسيداد بثلاثية رغم النقص العددي</h2>
+    <p>هدفا رافينيا في أول خمس دقائق وهدف كانسيلو يقودان برشلونة لفوز 3-0 رغم طرد جيرارد مارتين، ليعزز صدارته للدوري الإسباني برصيد 51 نقطة.</p>
+  </a>
 
   <a href="week-highlights-ahly-oct17.html" class="article-card">
     <span class="date">17 أكتوبر 2026</span>
@@ -129,13 +152,19 @@
   </a>
 
   <a href="tarteeb-dawry-masry-2026.html" class="article-card">
-    <span class="date">آخر تحديث</span>
+    <span class="date">9 سبتمبر 2026</span>
     <h2>ترتيب الدوري المصري الممتاز 2026 كامل</h2>
     <p>جدول ترتيب فرق الدوري المصري الممتاز محدث أولاً بأول، مع تحليل صراع الصدارة بين الأهلي وبيراميدز والزمالك.</p>
   </a>
 
+  <a href="natija-arsenal-chelsea-2026-09-06.html" class="article-card">
+    <span class="date">6 سبتمبر 2026</span>
+    <h2>نتيجة مباراة أرسنال وتشيلسي اليوم</h2>
+    <p>فوز أرسنال 2-1 على تشيلسي في ديربي لندن ضمن الدوري الإنجليزي الممتاز.</p>
+  </a>
+
   <a href="natayej-kaas-alaalam-2026.html" class="article-card">
-    <span class="date">آخر تحديث</span>
+    <span class="date">6 سبتمبر 2026</span>
     <h2>نتائج كأس العالم 2026 الكاملة</h2>
     <p>ملخص شامل لنتائج ومباريات كأس العالم 2026، من الدور الأول وحتى النهائي، وأبرز الأرقام والمفاجآت.</p>
   </a>
@@ -144,12 +173,6 @@
     <span class="date">5 سبتمبر 2026</span>
     <h2>نتيجة مباراة فولهام وكريستال بالاس اليوم</h2>
     <p>فوز كريستال بالاس 3-2 على فولهام في مواجهة قوية ضمن الدوري الإنجليزي الممتاز.</p>
-  </a>
-
-  <a href="natija-arsenal-chelsea-2026-09-06.html" class="article-card">
-    <span class="date">6 سبتمبر 2026</span>
-    <h2>نتيجة مباراة أرسنال وتشيلسي اليوم</h2>
-    <p>فوز أرسنال 2-1 على تشيلسي في ديربي لندن ضمن الدوري الإنجليزي الممتاز.</p>
   </a>
 
   <!-- ===== فوتر الموقع ===== -->
@@ -179,5 +202,44 @@
     });
   </script>
 
+  <script>
+    // آخر الأخبار من data/news.json (تولّده GitHub Actions كل ساعة من RSS)
+    const CAT_NAMES = {egypt:'مصر', saudi:'السعودية', arab:'عربي', africa:'أفريقيا', europe:'أوروبا'};
+    let liveItems = [];
+    function esc(t){ const d=document.createElement('div'); d.textContent=t||''; return d.innerHTML; }
+    function fmtDate(iso){
+      if(!iso) return '';
+      try{ return new Date(iso).toLocaleString('ar-EG',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',hour12:true,timeZone:'Asia/Riyadh'}) + ' بتوقيت الرياض'; }
+      catch(e){ return ''; }
+    }
+    function renderLive(cat){
+      const box = document.getElementById('liveNews');
+      const list = liveItems.filter(i => cat==='all' || i.category===cat ||
+        (cat==='arab' && (i.category==='egypt' || i.category==='saudi'))).slice(0, 20);
+      box.innerHTML = list.length ? list.map(i => `
+        <a href="${esc(i.url)}" target="_blank" rel="noopener" class="article-card">
+          <span class="date"><span class="src-tag">${esc(i.source)}</span>${esc(CAT_NAMES[i.category]||'')} · ${esc(fmtDate(i.publishedAt))}</span>
+          <h2>${esc(i.title)}</h2>
+          ${i.excerpt ? `<p>${esc(i.excerpt)}</p>` : ''}
+        </a>`).join('')
+        : '<div class="article-card"><p>لا توجد أخبار في هذا التصنيف حاليًا.</p></div>';
+    }
+    fetch('../data/news.json', {cache:'no-cache'})
+      .then(r => { if(!r.ok) throw new Error(r.status); return r.json(); })
+      .then(data => {
+        liveItems = data.items || [];
+        document.getElementById('liveMeta').textContent =
+          'آخر تحديث: ' + fmtDate(data.generatedAt) + ' · العناوين والمقتطفات من مصادرها، واضغط الخبر لقراءته كاملًا عند المصدر.';
+        renderLive('all');
+      })
+      .catch(() => {
+        document.getElementById('liveMeta').textContent = 'تعذر تحميل آخر الأخبار الآن، جرّب تحديث الصفحة.';
+      });
+    document.getElementById('newsChips').addEventListener('click', (e) => {
+      const btn = e.target.closest('.chip'); if(!btn) return;
+      document.querySelectorAll('#newsChips .chip').forEach(c => c.classList.toggle('active', c===btn));
+      renderLive(btn.dataset.cat);
+    });
+  </script>
 </body>
 </html>

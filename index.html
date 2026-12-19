@@ -9,7 +9,7 @@
 <title>GoalZone | نبض الملاعب</title>
 <meta property="og:type" content="website">
 <meta property="og:title" content="GoalZone | نبض الملاعب">
-<meta property="og:description" content="نتائج وترتيب ومباريات الدوريات الخمسة الكبرى لحظة بلحظة">
+<meta property="og:description" content="مباريات ونتائج وأخبار كرة القدم العربية والأفريقية والأوروبية، مصر والسعودية، بتحديث تلقائي">
 <meta property="og:image" content="https://haleemhlmygl-source.github.io/koora/og-image.png">
 <meta property="og:url" content="https://haleemhlmygl-source.github.io/koora/">
 <meta property="og:locale" content="ar_AR">
@@ -72,11 +72,23 @@
   .icon-btn.active{background:var(--gold);color:var(--navy);}
 
   /* ===== Bottom tab bar ===== */
-  .tabbar{position:fixed;bottom:0;left:0;right:0;z-index:50;background:#fff;border-top:1px solid var(--border);display:flex;justify-content:space-around;align-items:center;padding:.5rem .3rem calc(.5rem + env(safe-area-inset-bottom));box-shadow:0 -2px 12px rgba(0,0,0,0.05);}
+  .tabbar{position:fixed;bottom:0;left:0;right:0;z-index:50;background:var(--card);border-top:1px solid var(--border);display:flex;justify-content:space-around;align-items:center;padding:.5rem .3rem calc(.5rem + env(safe-area-inset-bottom));box-shadow:0 -2px 12px rgba(0,0,0,0.05);}
   .tab-link{display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--text-dim);text-decoration:none;font-size:.62rem;font-weight:700;padding:.2rem .35rem;}
   .tab-link i{font-size:1.02rem;}
-  .tab-link.active{color:var(--navy);}
-  .tab-cta{background:var(--gold);color:var(--navy)!important;border-radius:18px;padding:.5rem .85rem!important;font-weight:800!important;}
+  .tab-link.active{color:var(--navy);background:rgba(245,182,13,.22);border-radius:16px;}
+  [data-theme="dark"] .tab-link.active{color:var(--gold);}
+  .chips{display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:.8rem;}
+  .chip{background:var(--card);border:1px solid var(--border);color:var(--text-dim);font-size:.72rem;font-weight:700;padding:5px 12px;border-radius:20px;cursor:pointer;}
+  .chip.active{background:var(--navy);border-color:var(--navy);color:#fff;}
+  .page-meta{font-size:.74rem;color:var(--text-dim);margin-bottom:.8rem;line-height:1.8;}
+  .page-meta b{color:var(--navy);}
+  .table-wrap{overflow-x:auto;}
+  .table-wrap table{min-width:520px;}
+  .mid .mdate{font-size:.6rem;color:var(--text-dim);white-space:nowrap;}
+  .news-item{text-decoration:none;}
+  .news-meta{font-size:.68rem;color:var(--text-dim);margin-top:3px;}
+  .src-tag{display:inline-block;background:rgba(245,182,13,.16);color:#9a7400;font-weight:800;font-size:.65rem;padding:1px 8px;border-radius:10px;margin-inline-end:5px;}
+  [data-theme="dark"] .src-tag{color:var(--gold);}
 
   .wrap{max-width:1100px;margin:0 auto;padding:1.1rem 1.1rem 2rem;}
 
@@ -179,10 +191,8 @@
 
   footer{text-align:center;padding:1.3rem;color:var(--text-dim);font-size:.78rem;}
 
-  /* ===== Share button ===== */
-  .gz-share-btn{position:fixed;bottom:100px;left:16px;width:48px;height:48px;border-radius:50%;background:var(--gold);color:var(--navy);border:none;box-shadow:0 4px 14px rgba(0,0,0,0.28);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:70;transition:background .2s, transform .15s;}
-  .gz-share-btn:active{transform:scale(0.92);}
-  .gz-share-btn.copied{background:var(--green);color:#fff;}
+  /* زر المشاركة داخل الهيدر حتى لا يحجب المحتوى */
+  #shareBtn.copied{background:var(--green);color:#fff;}
 </style>
 </head>
 <body>
@@ -209,6 +219,7 @@
       <div class="search-results" id="searchResults"></div>
     </div>
     <div class="header-icons">
+      <button class="icon-btn" id="shareBtn" title="مشاركة" aria-label="مشاركة"><i class="fa-solid fa-share-nodes"></i></button>
       <button class="icon-btn" id="notifBtn" title="تفعيل الإشعارات"><i class="fa-solid fa-bell"></i></button>
       <button class="icon-btn" id="themeBtn" title="الوضع الداكن"><i class="fa-solid fa-moon"></i></button>
     </div>
@@ -221,27 +232,91 @@
 
 <footer>© 2026 GoalZone — جميع الحقوق محفوظة</footer>
 
-<button class="gz-share-btn" id="gzShareBtn" title="مشاركة" aria-label="مشاركة">
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L7.04 9.81C6.5 9.31 5.79 9 5 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg>
-</button>
 
 <nav class="tabbar">
   <a href="#/following" class="tab-link" data-route="following"><i class="fa-solid fa-bell"></i> متابعاتي</a>
   <a href="#/standings/PD" class="tab-link" data-route="standings"><i class="fa-solid fa-ranking-star"></i> الترتيب</a>
   <a href="#/players/PD" class="tab-link" data-route="players"><i class="fa-solid fa-user"></i> لاعبون</a>
-  <a href="#/matches" class="tab-link tab-cta" data-route="matches"><i class="fa-solid fa-futbol"></i> المباريات</a>
+  <a href="#/matches" class="tab-link" data-route="matches"><i class="fa-solid fa-futbol"></i> المباريات</a>
   <a href="#/" class="tab-link" data-route="home"><i class="fa-solid fa-house"></i> الرئيسية</a>
 </nav>
 
 <script>
 const API_BASE = "https://goalzone-api.haleemhlmygl.workers.dev";
 const COMPETITIONS = [
-  {code:"PD", name:"الدوري الإسباني"},
-  {code:"PL", name:"الدوري الإنجليزي"},
-  {code:"SA", name:"الدوري الإيطالي"},
-  {code:"BL1", name:"الدوري الألماني"},
-  {code:"FL1", name:"الدوري الفرنسي"},
+  {code:"PD", name:"الدوري الإسباني", category:"europe"},
+  {code:"PL", name:"الدوري الإنجليزي", category:"europe"},
+  {code:"SA", name:"الدوري الإيطالي", category:"europe"},
+  {code:"BL1", name:"الدوري الألماني", category:"europe"},
+  {code:"FL1", name:"الدوري الفرنسي", category:"europe"},
+  {code:"CL", name:"دوري أبطال أوروبا", category:"europe"},
 ];
+const CATEGORIES = [
+  {code:"all", name:"الكل"}, {code:"europe", name:"أوروبا"},
+  {code:"egypt", name:"مصر"}, {code:"saudi", name:"السعودية"},
+  {code:"africa", name:"أفريقيا"}, {code:"arab", name:"عربي"},
+];
+const COMP_AR = {"Premier League":"الدوري الإنجليزي","Primera Division":"الدوري الإسباني",
+  "Serie A":"الدوري الإيطالي","Bundesliga":"الدوري الألماني","Ligue 1":"الدوري الفرنسي",
+  "UEFA Champions League":"دوري أبطال أوروبا","Championship":"تشامبيونشيب إنجلترا",
+  "Eredivisie":"الدوري الهولندي","Primeira Liga":"الدوري البرتغالي",
+  "Campeonato Brasileiro Série A":"الدوري البرازيلي","FIFA World Cup":"كأس العالم"};
+const TEAM_AR = {"FC Barcelona":"برشلونة","Barça":"برشلونة","Real Madrid CF":"ريال مدريد","Real Madrid":"ريال مدريد",
+  "Club Atlético de Madrid":"أتلتيكو مدريد","Atlético Madrid":"أتلتيكو مدريد","Sevilla FC":"إشبيلية","Valencia CF":"فالنسيا",
+  "Villarreal CF":"فياريال","Real Sociedad de Fútbol":"ريال سوسيداد","Real Sociedad":"ريال سوسيداد","Athletic Club":"أتلتيك بلباو",
+  "Real Betis Balompié":"ريال بيتيس","Liverpool FC":"ليفربول","Liverpool":"ليفربول","Manchester City FC":"مانشستر سيتي","Man City":"مانشستر سيتي",
+  "Manchester United FC":"مانشستر يونايتد","Man United":"مانشستر يونايتد","Arsenal FC":"أرسنال","Arsenal":"أرسنال",
+  "Chelsea FC":"تشيلسي","Chelsea":"تشيلسي","Tottenham Hotspur FC":"توتنهام","Tottenham":"توتنهام","Newcastle United FC":"نيوكاسل",
+  "FC Bayern München":"بايرن ميونخ","Bayern":"بايرن ميونخ","Borussia Dortmund":"بوروسيا دورتموند","Dortmund":"بوروسيا دورتموند",
+  "Paris Saint-Germain FC":"باريس سان جيرمان","PSG":"باريس سان جيرمان","Inter":"إنتر ميلان","FC Internazionale Milano":"إنتر ميلان",
+  "AC Milan":"ميلان","Juventus FC":"يوفنتوس","SSC Napoli":"نابولي","AS Roma":"روما",
+  "Al Ahly":"الأهلي","Zamalek":"الزمالك","Pyramids":"بيراميدز","Al Masry":"المصري","Ismaily":"الإسماعيلي",
+  "Al Hilal":"الهلال","Al Nassr":"النصر","Al Ittihad":"الاتحاد","Al Ahli":"الأهلي السعودي","Al Shabab":"الشباب",
+  "Al Qadsiah":"القادسية","Al Taawoun":"التعاون","Al Fateh":"الفتح","Al Ettifaq":"الاتفاق","Al Fayha":"الفيحاء",
+  "Espérance de Tunis":"الترجي","Wydad AC":"الوداد","Raja CA":"الرجاء","Mamelodi Sundowns":"صن داونز","TP Mazembe":"مازيمبي"};
+const POSITION_AR = {"Goalkeeper":"حارس مرمى","Defence":"دفاع","Defender":"مدافع","Centre-Back":"قلب دفاع",
+  "Left-Back":"ظهير أيسر","Right-Back":"ظهير أيمن","Midfield":"وسط","Midfielder":"لاعب وسط",
+  "Defensive Midfield":"وسط دفاعي","Central Midfield":"وسط مركزي","Attacking Midfield":"وسط هجومي",
+  "Left Winger":"جناح أيسر","Right Winger":"جناح أيمن","Offence":"هجوم","Forward":"مهاجم",
+  "Centre-Forward":"مهاجم صريح","Second Striker":"مهاجم ثانٍ","Coach":"مدرب"};
+const NATIONALITY_AR = {"Spain":"إسبانيا","England":"إنجلترا","France":"فرنسا","Germany":"ألمانيا","Italy":"إيطاليا",
+  "Portugal":"البرتغال","Netherlands":"هولندا","Belgium":"بلجيكا","Croatia":"كرواتيا","Brazil":"البرازيل",
+  "Argentina":"الأرجنتين","Uruguay":"أوروجواي","Egypt":"مصر","Saudi Arabia":"السعودية","Morocco":"المغرب",
+  "Algeria":"الجزائر","Tunisia":"تونس","Senegal":"السنغال","Nigeria":"نيجيريا","Cameroon":"الكاميرون",
+  "Ghana":"غانا","Poland":"بولندا","Denmark":"الدنمارك","Norway":"النرويج","Sweden":"السويد","Austria":"النمسا",
+  "Switzerland":"سويسرا","Turkey":"تركيا","Türkiye":"تركيا","Japan":"اليابان","South Korea":"كوريا الجنوبية",
+  "United States":"أمريكا","Mexico":"المكسيك","Colombia":"كولومبيا","Chile":"تشيلي","Serbia":"صربيا","Ukraine":"أوكرانيا"};
+function esc(t){ const d=document.createElement('div'); d.textContent=t??''; return d.innerHTML; }
+function teamName(t){ if(!t) return ''; return TEAM_AR[t.shortName] || TEAM_AR[t.name] || t.shortName || t.name || ''; }
+function compName(m){ return COMP_AR[m.competition?.name] || m.competition?.name || 'بطولة'; }
+function categoryOf(m){
+  if(m.category) return m.category;
+  return 'europe';
+}
+function inCategory(m, cat){
+  if(cat==='all') return true;
+  const c = categoryOf(m);
+  if(cat==='arab') return ['arab','egypt','saudi'].includes(c);
+  return c===cat;
+}
+function riyadhDate(offset=0){
+  const now = new Date(Date.now() + offset*86400000);
+  return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Riyadh',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
+}
+function matchRiyadhDate(m){
+  if(!m.utcDate) return '';
+  return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Riyadh',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(m.utcDate));
+}
+function fmtDateAr(iso){
+  if(!iso) return '';
+  try{ return new Date(iso).toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Riyadh'}); }
+  catch(e){ return ''; }
+}
+function fmtDateTimeAr(iso){
+  if(!iso) return '';
+  try{ return new Date(iso).toLocaleString('ar-EG',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',hour12:true,timeZone:'Asia/Riyadh'}); }
+  catch(e){ return ''; }
+}
 const statusMap = {
   IN_PLAY:"مباشر", PAUSED:"استراحة", SCHEDULED:"لم تبدأ", TIMED:"لم تبدأ",
   FINISHED:"انتهت", POSTPONED:"مؤجلة", SUSPENDED:"متوقفة", CANCELLED:"ملغاة"
@@ -260,8 +335,8 @@ function matchTime(m){
     return new Date(m.utcDate).toLocaleTimeString('ar-EG', {hour:'2-digit', minute:'2-digit', hour12:true, timeZone:'Asia/Riyadh'});
   }catch(e){ return ''; }
 }
-const BROADCASTERS = { PD:'beIN Sports', PL:'beIN Sports', SA:'beIN Sports', BL1:'beIN Sports', FL1:'beIN Sports', CL:'beIN Sports' };
-function broadcasterOf(m){ return BROADCASTERS[m.competition?.code] || 'القنوات المحلية'; }
+// مصدر البيانات لا يوفر القناة الناقلة لكل مباراة، فلا نقدّم تخمينًا كحقيقة.
+function broadcasterOf(m){ return null; }
 function statusClass(m){
   if(m.status==='IN_PLAY'||m.status==='PAUSED') return 'live';
   if(m.status==='FINISHED') return 'finished';
@@ -270,31 +345,34 @@ function statusClass(m){
 function midHtml(m){
   const score = scoreOf(m);
   const cls = statusClass(m);
+  const liveMin = (m.status==='IN_PLAY' && m.statusDetail) ? ` ${m.statusDetail}'` : '';
+  const dateLine = `<span class="mdate">${esc(fmtDateAr(m.utcDate))}</span>`;
   if(score){
-    return `<div class="mid"><div class="score">${score}</div><span class="status-tag ${cls}">${statusMap[m.status]||m.status}</span></div>`;
+    return `<div class="mid"><div class="score">${score}</div><span class="status-tag ${cls}">${statusMap[m.status]||m.status}${liveMin}</span>${dateLine}</div>`;
   }
-  return `<div class="mid"><div class="time">${matchTime(m)}</div><span class="status-tag ${cls}">لم تبدأ</span></div>`;
+  return `<div class="mid"><div class="time">${matchTime(m)}</div><span class="status-tag ${cls}">${statusMap[m.status]||'لم تبدأ'}</span>${dateLine}</div>`;
 }
 function matchRowHtml(m){
+  const tv = broadcasterOf(m);
   return `
     <div class="match-row">
       <div class="side home" onclick="location.hash='#/team/${m.homeTeam.id}'">
-        <img src="${m.homeTeam.crest||''}" onerror="this.style.visibility='hidden'">
-        <span>${m.homeTeam.shortName||m.homeTeam.name}</span>
+        <img src="${esc(m.homeTeam.crest||'')}" onerror="this.style.visibility='hidden'">
+        <span>${esc(teamName(m.homeTeam))}</span>
       </div>
       ${midHtml(m)}
       <div class="side away" onclick="location.hash='#/team/${m.awayTeam.id}'">
-        <img src="${m.awayTeam.crest||''}" onerror="this.style.visibility='hidden'">
-        <span>${m.awayTeam.shortName||m.awayTeam.name}</span>
+        <img src="${esc(m.awayTeam.crest||'')}" onerror="this.style.visibility='hidden'">
+        <span>${esc(teamName(m.awayTeam))}</span>
       </div>
     </div>
-    <div class="match-tv"><i class="fa-solid fa-tv"></i> ${broadcasterOf(m)} · بتوقيت الرياض ${matchTime(m)}</div>
+    <div class="match-tv"><i class="fa-solid fa-clock"></i> ${esc(fmtDateTimeAr(m.utcDate))} بتوقيت الرياض${m.venue?` · ${esc(m.venue)}`:''} · <i class="fa-solid fa-tv"></i> ${tv?esc(tv):'القناة الناقلة غير مؤكدة من المصدر'}</div>
   `;
 }
 function groupByCompetition(matches){
   const groups = {};
   matches.forEach(m=>{
-    const name = m.competition?.name || 'أخرى';
+    const name = compName(m);
     (groups[name] = groups[name] || []).push(m);
   });
   return groups;
@@ -303,19 +381,50 @@ function compGroupsHtml(matches){
   const groups = groupByCompetition(matches);
   return Object.entries(groups).map(([name, list])=>`
     <div class="comp-group">
-      <div class="comp-head"><span><i class="fa-solid fa-trophy"></i> ${name}</span></div>
+      <div class="comp-head"><span><i class="fa-solid fa-trophy"></i> ${esc(name)}</span></div>
       ${list.map(matchRowHtml).join('')}
     </div>
   `).join('');
 }
 
-async function apiGet(path){
-  if(cache[path]) return cache[path];
+let lastDataUpdate = null;
+async function apiGet(path, ttlMs = 60000){
+  const hit = cache[path];
+  if(hit && Date.now() - hit.at < ttlMs) return hit.data;
   const res = await fetch(`${API_BASE}${path}`);
   if(!res.ok) throw new Error("HTTP "+res.status);
   const data = await res.json();
-  cache[path] = data;
+  cache[path] = {data, at: Date.now()};
+  lastDataUpdate = new Date();
   return data;
+}
+// مباريات مصر/السعودية/أفريقيا/آسيا من ملف تولّده GitHub Actions كل ساعة.
+let extraMatchesCache = null, extraMatchesAt = 0, extraGeneratedAt = null;
+async function loadExtraMatches(){
+  if(extraMatchesCache && Date.now() - extraMatchesAt < 60000) return extraMatchesCache;
+  try{
+    const res = await fetch('data/matches.json', {cache:'no-cache'});
+    if(!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    extraMatchesCache = data.matches || [];
+    extraGeneratedAt = data.generatedAt || null;
+    extraMatchesAt = Date.now();
+  }catch(e){
+    if(!extraMatchesCache) extraMatchesCache = [];
+  }
+  return extraMatchesCache;
+}
+async function loadDayMatches(offset){
+  const day = riyadhDate(offset);
+  const [eu, extra] = await Promise.all([
+    apiGet(`/v4/matches?date=${day}`).then(d => d.matches || []).catch(() => null),
+    loadExtraMatches(),
+  ]);
+  const extraDay = extra.filter(m => matchRiyadhDate(m) === day);
+  if(eu === null && !extraDay.length) throw new Error('تعذر تحميل المباريات');
+  const merged = [...(eu || []), ...extraDay];
+  merged.sort((a,b) => new Date(a.utcDate) - new Date(b.utcDate));
+  return merged;
 }
 
 function getFollowing(){
@@ -323,26 +432,26 @@ function getFollowing(){
 }
 function toggleFollow(team){
   let list = getFollowing();
-  const idx = list.findIndex(t => t.id === team.id);
+  const idx = list.findIndex(t => String(t.id) === String(team.id));
   if(idx>=0) list.splice(idx,1); else list.push(team);
   localStorage.setItem('gz_following', JSON.stringify(list));
   return idx<0;
 }
-function isFollowing(id){ return getFollowing().some(t => t.id===id); }
+function isFollowing(id){ return getFollowing().some(t => String(t.id)===String(id)); }
 
 let lastKnownScores = {};
 async function checkFollowedGoals(){
   const following = getFollowing();
   if(!following.length || Notification.permission!=='granted') return;
   try{
-    const data = await fetch(`${API_BASE}/v4/matches`).then(r=>r.json());
+    const data = await fetch(`${API_BASE}/v4/matches?date=${riyadhDate(0)}`).then(r=>r.json());
     (data.matches||[]).forEach(m=>{
-      const involved = following.some(t => t.id===m.homeTeam.id || t.id===m.awayTeam.id);
+      const involved = following.some(t => String(t.id)===String(m.homeTeam.id) || String(t.id)===String(m.awayTeam.id));
       if(!involved) return;
       const key = m.id;
       const score = scoreOf(m);
       if(lastKnownScores[key] && lastKnownScores[key] !== score && score){
-        new Notification("⚽ هدف جديد!", { body: `${m.homeTeam.shortName||m.homeTeam.name} ${score} ${m.awayTeam.shortName||m.awayTeam.name}` });
+        new Notification("⚽ هدف جديد!", { body: `${teamName(m.homeTeam)} ${score} ${teamName(m.awayTeam)}` });
       }
       lastKnownScores[key] = score;
     });
@@ -366,7 +475,7 @@ async function router(){
   document.querySelectorAll('.tab-link').forEach(a=>{
     a.classList.toggle('active',
       a.dataset.route === route ||
-      (route==='team' && a.dataset.route==='home') ||
+      ((route==='team' || route==='frequencies') && a.dataset.route==='home') ||
       (route==='player' && a.dataset.route==='players')
     );
   });
@@ -379,18 +488,19 @@ async function router(){
     app.innerHTML = `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> حصل خطأ أثناء التحميل</div>`;
   }
 }
-window.addEventListener('hashchange', router);
+window.addEventListener('hashchange', () => { const si=document.getElementById('searchInput'); if(si) si.value=''; const sr=document.getElementById('searchResults'); if(sr) sr.classList.remove('show'); router(); });
 
 async function renderHome(){
   app.innerHTML = `
+    <div class="page-meta" id="homeMeta"><b>${esc(fmtDateAr(new Date().toISOString()))}</b> · بتوقيت الرياض · تحديث تلقائي للمباريات والأخبار</div>
     <div class="featured" id="featuredBox">
       <div class="empty" style="color:rgba(255,255,255,0.7);"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري التحميل</div>
     </div>
-    <div class="section-title"><i class="fa-solid fa-list"></i> باقي مباريات اليوم</div>
+    <div class="section-title"><i class="fa-solid fa-list"></i> <span id="todayTitle">مباريات اليوم</span></div>
     <div class="ticker" id="tickerBox"></div>
     <div class="panel">
       <div class="panel-head">
-        <h2>جدول الترتيب</h2>
+        <h2 id="standingsPreviewTitle">جدول الترتيب — الدوري الإسباني</h2>
         <a href="#/standings/PD" style="font-size:.75rem;color:var(--navy);font-weight:700;text-decoration:none;">عرض الكل ←</a>
       </div>
       <div id="standingsPreview"></div>
@@ -407,118 +517,189 @@ async function renderHome(){
         <h2>آخر الأخبار</h2>
         <a href="news/index.html" style="font-size:.75rem;color:var(--navy);font-weight:700;text-decoration:none;">عرض الكل ←</a>
       </div>
-      <div class="news-item"><div class="news-icon"><i class="fa-solid fa-medal"></i></div><div><h4>صراع محتدم على صدارة الليجا</h4><p>منافسة قوية بين أندية القمة الإسبانية مع اقتراب منتصف الموسم.</p></div></div>
-      <div class="news-item"><div class="news-icon"><i class="fa-solid fa-fire-flame-curved"></i></div><div><h4>البريميرليج يشتعل في القمة</h4><p>تقارب كبير في النقاط بين الفرق الأولى يجعل كل جولة حاسمة.</p></div></div>
+      <div id="homeNews"><div class="empty"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري تحميل الأخبار</div></div>
     </div>
   `;
   loadFeaturedAndTicker();
   loadStandingsPreview('PD');
+  loadHomeNews();
 }
 
-async function loadFeaturedAndTicker(){
+const CAT_NAMES = {egypt:'مصر', saudi:'السعودية', arab:'عربي', africa:'أفريقيا', europe:'أوروبا'};
+async function loadHomeNews(){
+  const box = document.getElementById('homeNews');
+  if(!box) return;
   try{
-    const data = await apiGet('/v4/matches');
-    const matches = data.matches || [];
+    const res = await fetch('data/news.json', {cache:'no-cache'});
+    if(!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    const items = (data.items || []).slice(0, 4);
+    if(!items.length) throw new Error('empty');
+    box.innerHTML = items.map(i => `
+      <a class="news-item" href="${esc(i.url)}" target="_blank" rel="noopener">
+        <div class="news-icon"><i class="fa-solid fa-newspaper"></i></div>
+        <div>
+          <h4>${esc(i.title)}</h4>
+          ${i.excerpt ? `<p>${esc(i.excerpt)}</p>` : ''}
+          <div class="news-meta"><span class="src-tag">${esc(i.source)}</span>${esc(CAT_NAMES[i.category]||'')} · ${esc(fmtDateTimeAr(i.publishedAt))} بتوقيت الرياض</div>
+        </div>
+      </a>`).join('') +
+      `<div class="news-meta" style="margin-top:.6rem;">آخر تحديث للأخبار: ${esc(fmtDateTimeAr(data.generatedAt))} بتوقيت الرياض · اضغط الخبر لقراءته كاملًا عند المصدر</div>`;
+  }catch(e){
+    // بديل: أحدث مقالات GoalZone المحلية
+    try{
+      const res = await fetch('data/articles.json', {cache:'no-cache'});
+      const data = await res.json();
+      box.innerHTML = (data.articles || []).slice(0, 3).map(a => `
+        <a class="news-item" href="${esc(a.url)}">
+          <div class="news-icon"><i class="fa-solid fa-newspaper"></i></div>
+          <div><h4>${esc(a.title)}</h4><p>${esc(a.excerpt)}</p>
+          <div class="news-meta"><span class="src-tag">GoalZone</span>${esc(fmtDateAr(a.date))}</div></div>
+        </a>`).join('');
+    }catch(e2){
+      box.innerHTML = `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> تعذر تحميل الأخبار الآن</div>`;
+    }
+  }
+}
+
+// معيار المباراة المميزة: مباشرة أولًا، ثم أقرب قادمة، ثم أحدث منتهية؛
+// وعند التساوي تُفضَّل بطولات مصر والسعودية وأفريقيا ثم كبرى أوروبا.
+const COMP_WEIGHT = {EGY:5, SAU:5, CAFCL:4, CAFCC:4, AFCELITE:4, CL:4, PL:3, PD:3, SA:2, BL1:2, FL1:2};
+const BIG_TEAMS = new Set(['FC Barcelona','Real Madrid CF','Liverpool FC','Manchester City FC','Manchester United FC','Arsenal FC','Chelsea FC','FC Bayern München','Paris Saint-Germain FC','Al Ahly','Zamalek','Al Hilal','Al Nassr']);
+function featuredScore(m){
+  const w = (COMP_WEIGHT[m.competition?.code] || 1)
+    + (BIG_TEAMS.has(m.homeTeam.name) ? 2 : 0) + (BIG_TEAMS.has(m.awayTeam.name) ? 2 : 0);
+  const t = new Date(m.utcDate).getTime();
+  if(m.status==='IN_PLAY' || m.status==='PAUSED') return 3000 + w*10;
+  if(m.status==='TIMED' || m.status==='SCHEDULED') return 2000 + w*10 - Math.max(0,(t-Date.now()))/3600000;
+  if(m.status==='FINISHED') return 1000 + w*10 - Math.max(0,(Date.now()-t))/3600000;
+  return w;
+}
+async function loadFeaturedAndTicker(){
+  const box = document.getElementById('featuredBox');
+  if(!box) return;
+  try{
+    const matches = await loadDayMatches(0);
     allMatchesCache = matches;
-    const box = document.getElementById('featuredBox');
-    if(!box) return;
     if(!matches.length){
-      box.innerHTML = `<div class="empty" style="color:rgba(255,255,255,0.7);"><i class="fa-solid fa-calendar-xmark"></i> لا توجد مباريات مجدولة اليوم</div>`;
+      box.innerHTML = `<div class="empty" style="color:rgba(255,255,255,0.7);"><i class="fa-solid fa-calendar-xmark"></i> لا توجد مباريات مجدولة اليوم ضمن تغطيتنا</div>`;
       document.getElementById('tickerBox').innerHTML = '';
       return;
     }
-    const live = matches.find(m=>m.status==='IN_PLAY'||m.status==='PAUSED');
-    const featured = live || matches[0];
+    const featured = [...matches].sort((a,b) => featuredScore(b)-featuredScore(a))[0];
     const isLive = featured.status==='IN_PLAY'||featured.status==='PAUSED';
     const score = scoreOf(featured);
     box.innerHTML = `
-      <div class="featured-comp">${featured.competition?.name||''}</div>
+      <div class="featured-comp">${esc(compName(featured))} · ${esc(fmtDateAr(featured.utcDate))}</div>
       <div class="featured-body">
         <div class="fteam" onclick="location.hash='#/team/${featured.homeTeam.id}'">
-          <img src="${featured.homeTeam.crest||''}" onerror="this.style.visibility='hidden'">
-          <span class="fteam-name">${featured.homeTeam.shortName||featured.homeTeam.name}</span>
+          <img src="${esc(featured.homeTeam.crest||'')}" onerror="this.style.visibility='hidden'">
+          <span class="fteam-name">${esc(teamName(featured.homeTeam))}</span>
         </div>
         <div class="fscore-block">
           <div class="fscore">${score || matchTime(featured)}</div>
           <div class="fstatus ${isLive?'':'idle'}">${statusMap[featured.status]||featured.status}</div>
         </div>
         <div class="fteam" onclick="location.hash='#/team/${featured.awayTeam.id}'">
-          <img src="${featured.awayTeam.crest||''}" onerror="this.style.visibility='hidden'">
-          <span class="fteam-name">${featured.awayTeam.shortName||featured.awayTeam.name}</span>
+          <img src="${esc(featured.awayTeam.crest||'')}" onerror="this.style.visibility='hidden'">
+          <span class="fteam-name">${esc(teamName(featured.awayTeam))}</span>
         </div>
       </div>
-      <div class="ftime">${matchTime(featured)} بتوقيت الرياض</div>
-      <div class="ftv"><i class="fa-solid fa-tv"></i> ${broadcasterOf(featured)}</div>
+      <div class="ftime">${esc(fmtDateTimeAr(featured.utcDate))} بتوقيت الرياض</div>
+      <div class="ftv"><i class="fa-solid fa-tv"></i> القناة الناقلة غير مؤكدة من المصدر</div>
     `;
+    const allFinished = matches.every(m => m.status==='FINISHED');
+    const anyLive = matches.some(m => m.status==='IN_PLAY'||m.status==='PAUSED');
+    const title = document.getElementById('todayTitle');
+    if(title) title.textContent = anyLive ? 'مباريات اليوم — توجد مباريات مباشرة الآن'
+      : allFinished ? 'نتائج مباريات اليوم (انتهت كلها)' : 'مباريات اليوم';
+    const meta = document.getElementById('homeMeta');
+    if(meta) meta.innerHTML = `<b>${esc(fmtDateAr(new Date().toISOString()))}</b> · بتوقيت الرياض · آخر تحديث للمباريات: ${esc(fmtDateTimeAr(new Date().toISOString()))}`;
     const rest = matches.filter(m=>m!==featured);
     const tbox = document.getElementById('tickerBox');
     tbox.innerHTML = rest.length ? rest.map(m=>`
       <div class="tick-card" onclick="location.hash='#/team/${m.homeTeam.id}'">
-        <div class="tick-comp">${m.competition?.name||''}</div>
-        <div class="tick-row"><span>${m.homeTeam.shortName||m.homeTeam.name}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[0] : '-'}</span></div>
-        <div class="tick-row"><span>${m.awayTeam.shortName||m.awayTeam.name}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[1] : '-'}</span></div>
+        <div class="tick-comp">${esc(compName(m))} · ${esc(statusMap[m.status]||'')}</div>
+        <div class="tick-row"><span>${esc(teamName(m.homeTeam))}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[0] : '-'}</span></div>
+        <div class="tick-row"><span>${esc(teamName(m.awayTeam))}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[1] : '-'}</span></div>
       </div>
-    `).join('') : `<div class="empty" style="width:100%"><i class="fa-solid fa-mug-hot"></i> لا توجد مباريات إضافية</div>`;
+    `).join('') : `<div class="empty" style="width:100%"><i class="fa-solid fa-mug-hot"></i> لا توجد مباريات إضافية اليوم</div>`;
   }catch(e){
     console.error(e);
-    const box = document.getElementById('featuredBox');
-    if(box) box.innerHTML = `<div class="empty" style="color:rgba(255,255,255,0.7);"><i class="fa-solid fa-triangle-exclamation"></i> تعذر الاتصال بالخادم</div>`;
+    if(box && !box.dataset.loaded)
+      box.innerHTML = `<div class="empty" style="color:rgba(255,255,255,0.7);"><i class="fa-solid fa-triangle-exclamation"></i> تعذر الاتصال بخادم المباريات — سنعيد المحاولة تلقائيًا</div>`;
   }
+  if(box) box.dataset.loaded = '1';
 }
 
 async function loadStandingsPreview(code){
   const box = document.getElementById('standingsPreview');
   if(!box) return;
   try{
-    const data = await apiGet(`/v4/competitions/${code}/standings`);
+    const data = await apiGet(`/v4/competitions/${code}/standings`, 300000);
     const table = data.standings?.find(s=>s.type==='TOTAL')?.table || [];
     if(!table.length){ box.innerHTML = `<div class="empty"><i class="fa-solid fa-lock"></i> غير متاح في الباقة المجانية</div>`; return; }
-    box.innerHTML = standingsTableHtml(table.slice(0,5));
+    const season = data.season ? `موسم ${new Date(data.season.startDate).getFullYear()}/${new Date(data.season.endDate).getFullYear()}` : '';
+    box.innerHTML = `<div class="page-meta">${esc(COMP_AR[data.competition?.name]||data.competition?.name||'')} · ${season} · آخر تحديث: ${esc(fmtDateTimeAr(new Date().toISOString()))} بتوقيت الرياض</div>`
+      + standingsTableHtml(table.slice(0,5));
   }catch(e){
     box.innerHTML = `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> تعذر التحميل</div>`;
   }
 }
 
 function standingsTableHtml(table){
-  return `<table><thead><tr><th>#</th><th>الفريق</th><th class="c">لعب</th><th class="c">فرق</th><th class="c">نقاط</th></tr></thead><tbody>
+  return `<div class="table-wrap"><table><thead><tr><th>#</th><th>الفريق</th><th class="c">لعب</th><th class="c">فوز</th><th class="c">تعادل</th><th class="c">خسارة</th><th class="c">له</th><th class="c">عليه</th><th class="c">فرق</th><th class="c">نقاط</th></tr></thead><tbody>
     ${table.map(row=>`
       <tr class="clickable" onclick="location.hash='#/team/${row.team.id}'">
         <td><span class="pos ${row.position<=4?'qualify':''}">${row.position}</span></td>
-        <td><div class="team-cell"><img src="${row.team.crest||''}" onerror="this.style.visibility='hidden'">${row.team.shortName||row.team.name}</div></td>
-        <td class="c">${row.playedGames}</td><td class="c">${row.goalDifference}</td><td class="c pts">${row.points}</td>
+        <td><div class="team-cell"><img src="${esc(row.team.crest||'')}" onerror="this.style.visibility='hidden'">${esc(teamName(row.team))}</div></td>
+        <td class="c">${row.playedGames}</td><td class="c">${row.won ?? '-'}</td><td class="c">${row.draw ?? '-'}</td><td class="c">${row.lost ?? '-'}</td>
+        <td class="c">${row.goalsFor ?? '-'}</td><td class="c">${row.goalsAgainst ?? '-'}</td><td class="c">${row.goalDifference}</td><td class="c pts">${row.points}</td>
       </tr>`).join('')}
-  </tbody></table>`;
+  </tbody></table></div>`;
 }
 
 /* ===== Satellite channel frequencies =====
-   القيم فاضية عمداً لحد ما تتأكد منها من مصدر موثوق (الترددات بتتغير بمرور الوقت).
-   عدّل المصفوفة دي وحط الأرقام الصح، كل صف = قناة. */
+   قيم تم التحقق منها في 20 ديسمبر 2026 من مصادر رسمية:
+   beIN: https://www.bein.com/en/frequencies/
+   نايل سات (MBC مصر 2 وON Sport): https://nilesat.org/channels/
+   قنوات SSC أُغلقت نهائيًا في 5 أكتوبر 2025 فلا يُنشر لها تردد. */
+const FREQ_VERIFIED = '20 ديسمبر 2026';
 const CHANNELS = [
-  { name:"beIN Sports 1 HD",  sat:"Eutelsat 7W (نايل سات)", freq:"—", pol:"—", sr:"—" },
-  { name:"beIN Sports 2 HD",  sat:"Eutelsat 7W (نايل سات)", freq:"—", pol:"—", sr:"—" },
-  { name:"beIN Sports MAX 1", sat:"Eutelsat 7W (نايل سات)", freq:"—", pol:"—", sr:"—" },
-  { name:"ON Time Sport",     sat:"نايل سات",               freq:"—", pol:"—", sr:"—" },
-  { name:"SSC 1 HD",          sat:"عرب سات",                freq:"—", pol:"—", sr:"—" },
+  { name:"beIN Sports 1 HD",  sat:"سهيل سات 26°E", freq:"10810", pol:"أفقي H", sr:"27500", fec:"2/3", note:"مشفرة — تحتاج اشتراك beIN" },
+  { name:"beIN Sports 1 HD",  sat:"يوتلسات 8°W",   freq:"11013", pol:"أفقي H", sr:"27500", fec:"2/3", note:"مشفرة — تحتاج اشتراك beIN" },
+  { name:"beIN Sports 2 HD",  sat:"سهيل سات 26°E", freq:"10810", pol:"أفقي H", sr:"27500", fec:"2/3", note:"مشفرة — تحتاج اشتراك beIN" },
+  { name:"beIN Sports 2 HD",  sat:"يوتلسات 8°W",   freq:"11013", pol:"أفقي H", sr:"27500", fec:"2/3", note:"مشفرة — تحتاج اشتراك beIN" },
+  { name:"beIN Sports MAX 1", sat:"سهيل سات 26°E", freq:"10810", pol:"عمودي V", sr:"27500", fec:"2/3", note:"مشفرة — تحتاج اشتراك beIN" },
+  { name:"beIN Sports MAX 1", sat:"يوتلسات 8°W",   freq:"12604", pol:"أفقي H", sr:"27500", fec:"2/3", note:"مشفرة — تحتاج اشتراك beIN" },
+  { name:"ON Sport HD",       sat:"نايل سات 7°W",   freq:"11977", pol:"عمودي V", sr:"27500", fec:"5/6", note:"مفتوحة" },
+  { name:"ON Sport SD",       sat:"نايل سات 7°W",   freq:"12015", pol:"عمودي V", sr:"27500", fec:"5/6", note:"مفتوحة" },
+  { name:"MBC مصر 2",         sat:"نايل سات 7°W",   freq:"11823", pol:"عمودي V", sr:"27500", fec:"5/6", note:"مفتوحة" },
+  { name:"SSC Sports 1",      sat:"—",              freq:"مغلقة", pol:"—",       sr:"—",     fec:"—",   note:"أُغلقت قنوات SSC نهائيًا في أكتوبر 2025" },
 ];
 function frequenciesTableHtml(limit){
   const rows = limit ? CHANNELS.slice(0, limit) : CHANNELS;
   return `
-    <table>
-      <thead><tr><th>القناة</th><th>القمر</th><th class="c">التردد</th><th class="c">الاستقطاب</th><th class="c">الترميز</th></tr></thead>
+    <div class="table-wrap"><table>
+      <thead><tr><th>القناة</th><th>القمر</th><th class="c">التردد</th><th class="c">الاستقطاب</th><th class="c">الترميز</th><th class="c">FEC</th></tr></thead>
       <tbody>
         ${rows.map(c=>`
           <tr>
-            <td style="font-weight:700;">${c.name}</td>
-            <td style="font-size:.78rem;color:var(--text-dim);">${c.sat}</td>
-            <td class="c">${c.freq}</td>
-            <td class="c">${c.pol}</td>
-            <td class="c">${c.sr}</td>
+            <td style="font-weight:700;">${esc(c.name)}<div style="font-size:.65rem;color:var(--text-dim);font-weight:400;">${esc(c.note||'')}</div></td>
+            <td style="font-size:.78rem;color:var(--text-dim);">${esc(c.sat)}</td>
+            <td class="c" style="font-weight:800;">${esc(c.freq)}</td>
+            <td class="c">${esc(c.pol)}</td>
+            <td class="c">${esc(c.sr)}</td>
+            <td class="c">${esc(c.fec||'—')}</td>
           </tr>
         `).join('')}
       </tbody>
-    </table>
+    </table></div>
     <p style="font-size:.72rem;color:var(--text-dim);margin-top:.7rem;line-height:1.7;">
-      ⚠️ الترددات تتغير من وقت لآخر حسب تحديثات الأقمار الصناعية. تأكد منها من مصدر رسمي قبل الاعتماد عليها في ضبط الرسيفر.
+      تم التحقق من هذه الترددات في ${FREQ_VERIFIED} من
+      <a href="https://www.bein.com/en/frequencies/" target="_blank" rel="noopener">موقع beIN الرسمي</a> و
+      <a href="https://nilesat.org/channels/" target="_blank" rel="noopener">قائمة قنوات نايل سات الرسمية</a>.
+      الترددات قد تتغير؛ تأكد من المصدر الرسمي قبل ضبط الرسيفر.
     </p>
   `;
 }
@@ -533,66 +714,162 @@ async function renderStandings(code = 'PD'){
         </div>
       </div>
       <div id="fullStandings"><div class="empty"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري التحميل</div></div>
+      <p style="font-size:.72rem;color:var(--text-dim);margin-top:.8rem;line-height:1.7;">
+        ترتيب الدوري المصري ودوري روشن السعودي غير متاح في مصدر البيانات المجاني الحالي،
+        بينما مبارياتهما اليومية تظهر في صفحة المباريات. تفعيل الترتيب يحتاج ترقية مصدر البيانات.
+      </p>
     </div>
   `;
   const box = document.getElementById('fullStandings');
   try{
-    const data = await apiGet(`/v4/competitions/${code}/standings`);
+    const data = await apiGet(`/v4/competitions/${code}/standings`, 300000);
     const table = data.standings?.find(s=>s.type==='TOTAL')?.table || [];
-    box.innerHTML = table.length ? standingsTableHtml(table) : `<div class="empty"><i class="fa-solid fa-lock"></i> غير متاح في الباقة المجانية حالياً</div>`;
+    const season = data.season ? `موسم ${new Date(data.season.startDate).getFullYear()}/${new Date(data.season.endDate).getFullYear()}` : '';
+    box.innerHTML = table.length
+      ? `<div class="page-meta"><b>${esc(COMP_AR[data.competition?.name]||data.competition?.name||'')}</b> · ${season} · آخر تحديث: ${esc(fmtDateTimeAr(new Date().toISOString()))} بتوقيت الرياض</div>` + standingsTableHtml(table)
+      : `<div class="empty"><i class="fa-solid fa-lock"></i> غير متاح في الباقة المجانية حالياً</div>`;
   }catch(e){
-    box.innerHTML = `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> تعذر تحميل الترتيب</div>`;
+    box.innerHTML = `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> تعذر تحميل الترتيب — سنعيد المحاولة عند تحديث الصفحة</div>`;
   }
 }
 
+let matchesDayOffset = 0, matchesCategory = 'all', matchesPageCache = {};
 async function renderMatches(){
-  app.innerHTML = `<div id="matchesList"><div class="empty"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري التحميل</div></div>`;
+  app.innerHTML = `
+    <div class="page-meta"><b id="matchesDateTitle"></b> · كل المواعيد بتوقيت الرياض · <span id="matchesUpdated"></span></div>
+    <div class="chips" id="dayChips">
+      <button class="chip" data-day="-1">أمس</button>
+      <button class="chip" data-day="0">اليوم</button>
+      <button class="chip" data-day="1">غدًا</button>
+    </div>
+    <div class="chips" id="catChips">
+      ${CATEGORIES.map(c=>`<button class="chip" data-cat="${c.code}">${c.name}</button>`).join('')}
+    </div>
+    <div id="matchesList"><div class="empty"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري التحميل</div></div>
+    <p style="font-size:.72rem;color:var(--text-dim);line-height:1.7;">
+      مباريات أوروبا مباشرة من مصدر البيانات، ومباريات مصر والسعودية وأفريقيا وآسيا العربية
+      تُحدَّث تلقائيًا كل ساعة. الخطة المجانية لمصدر المباريات العربية لا تتيح مباريات الغد،
+      لذا قد تظهر مباريات الغد الأوروبية فقط.
+    </p>
+  `;
+  const syncChips = () => {
+    document.querySelectorAll('#dayChips .chip').forEach(b => b.classList.toggle('active', Number(b.dataset.day)===matchesDayOffset));
+    document.querySelectorAll('#catChips .chip').forEach(b => b.classList.toggle('active', b.dataset.cat===matchesCategory));
+  };
+  document.getElementById('dayChips').addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if(!b) return;
+    matchesDayOffset = Number(b.dataset.day); syncChips(); loadMatchesPage();
+  });
+  document.getElementById('catChips').addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if(!b) return;
+    matchesCategory = b.dataset.cat; syncChips(); loadMatchesPage();
+  });
+  syncChips();
+  loadMatchesPage();
+}
+async function loadMatchesPage(){
   const box = document.getElementById('matchesList');
+  if(!box) return;
+  const dayLabel = matchesDayOffset===0 ? 'اليوم' : matchesDayOffset===-1 ? 'أمس' : 'غدًا';
+  const title = document.getElementById('matchesDateTitle');
+  if(title) title.textContent = `مباريات ${dayLabel} — ${fmtDateAr(riyadhDate(matchesDayOffset)+'T12:00:00+03:00')}`;
+  const cacheKey = `${matchesDayOffset}|${matchesCategory}`;
   try{
-    const data = await apiGet('/v4/matches');
-    const matches = data.matches || [];
+    const matches = await loadDayMatches(matchesDayOffset);
     allMatchesCache = matches;
-    box.innerHTML = matches.length ? compGroupsHtml(matches) : `<div class="empty"><i class="fa-solid fa-calendar-xmark"></i> لا توجد مباريات اليوم</div>`;
+    const filtered = matches.filter(m => inCategory(m, matchesCategory));
+    matchesPageCache[cacheKey] = filtered;
+    const upd = document.getElementById('matchesUpdated');
+    if(upd) upd.textContent = `آخر تحديث: ${fmtDateTimeAr(new Date().toISOString())}` +
+      (extraGeneratedAt ? ` · بيانات مصر/السعودية/أفريقيا محدثة ${fmtDateTimeAr(extraGeneratedAt)}` : '');
+    box.innerHTML = filtered.length ? compGroupsHtml(filtered)
+      : `<div class="empty"><i class="fa-solid fa-calendar-xmark"></i> لا توجد مباريات ${dayLabel} في هذا التصنيف ضمن تغطيتنا</div>`;
   }catch(e){
-    box.innerHTML = `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> تعذر تحميل المباريات</div>`;
+    console.error(e);
+    const old = matchesPageCache[cacheKey];
+    box.innerHTML = (old && old.length ? compGroupsHtml(old) : '') +
+      `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> تعذر تحديث المباريات الآن${old&&old.length?' — نعرض آخر بيانات محفوظة':''}، وسنعيد المحاولة تلقائيًا</div>`;
   }
 }
 
 async function renderTeam(id){
   if(!id){ location.hash='#/'; return; }
   app.innerHTML = `<div class="empty"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري التحميل</div>`;
+  // فرق مصر/السعودية/أفريقيا/آسيا: بياناتها من ملف المباريات المولّد (معرف يبدأ بـ x)
+  if(String(id).startsWith('x')){
+    const extra = await loadExtraMatches();
+    const mine = extra.filter(m => m.homeTeam.id===id || m.awayTeam.id===id);
+    const teamRef = mine.length
+      ? (mine[0].homeTeam.id===id ? mine[0].homeTeam : mine[0].awayTeam)
+      : {id, name:'فريق', crest:''};
+    const following = isFollowing(id);
+    const finished = mine.filter(m => m.status==='FINISHED').sort((a,b)=>new Date(b.utcDate)-new Date(a.utcDate));
+    const upcoming = mine.filter(m => m.status!=='FINISHED').sort((a,b)=>new Date(a.utcDate)-new Date(b.utcDate));
+    app.innerHTML = `
+      <div class="team-hero">
+        <img src="${esc(teamRef.crest||'')}" onerror="this.style.visibility='hidden'">
+        <div><h1>${esc(teamName(teamRef))}</h1><p>${esc(compName(mine[0]||{competition:{name:''}}))}</p></div>
+        <button class="follow-btn ${following?'active':''}" id="followBtn">
+          <i class="fa-solid ${following?'fa-bell':'fa-bell-slash'}"></i> ${following?'بتتابعه':'تابع'}
+        </button>
+      </div>
+      <div class="panel"><div class="panel-head"><h2>آخر النتائج</h2></div>
+        ${finished.length ? finished.map(matchRowHtml).join('') : '<div class="empty"><i class="fa-solid fa-calendar-xmark"></i> لا نتائج حديثة ضمن آخر 3 أيام</div>'}
+      </div>
+      <div class="panel"><div class="panel-head"><h2>المباريات القادمة</h2></div>
+        ${upcoming.length ? upcoming.map(matchRowHtml).join('') : '<div class="empty"><i class="fa-solid fa-calendar-xmark"></i> لا مباريات قادمة معلنة في مصدر البيانات المجاني حاليًا</div>'}
+      </div>`;
+    document.getElementById('followBtn').addEventListener('click', ()=>{
+      const nowFollowing = toggleFollow({id, name: teamName(teamRef), crest: teamRef.crest});
+      if(nowFollowing && 'Notification' in window && Notification.permission!=='granted') Notification.requestPermission();
+      renderTeam(id);
+    });
+    return;
+  }
   try{
-    const team = await apiGet(`/v4/teams/${id}`);
+    const team = await apiGet(`/v4/teams/${id}`, 600000);
     const following = isFollowing(Number(id));
     app.innerHTML = `
       <div class="team-hero">
-        <img src="${team.crest||''}" onerror="this.style.visibility='hidden'">
+        <img src="${esc(team.crest||'')}" onerror="this.style.visibility='hidden'">
         <div>
-          <h1>${team.name}</h1>
-          <p>${team.area?.name||''} ${team.founded?'· تأسس '+team.founded:''}</p>
+          <h1>${esc(teamName(team))}</h1>
+          <p>${esc(NATIONALITY_AR[team.area?.name]||team.area?.name||'')} ${team.founded?'· تأسس '+team.founded:''}</p>
         </div>
         <button class="follow-btn ${following?'active':''}" id="followBtn">
           <i class="fa-solid ${following?'fa-bell':'fa-bell-slash'}"></i> ${following?'بتتابعه':'تابع'}
         </button>
       </div>
       <div class="panel">
-        <div class="panel-head"><h2>آخر المباريات</h2></div>
-        <div id="teamMatches"><div class="empty"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري التحميل</div></div>
+        <div class="panel-head"><h2>آخر النتائج</h2></div>
+        <div id="teamResults"><div class="empty"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري التحميل</div></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>المباريات القادمة</h2></div>
+        <div id="teamUpcoming"><div class="empty"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري التحميل</div></div>
       </div>
     `;
     document.getElementById('followBtn').addEventListener('click', ()=>{
-      const nowFollowing = toggleFollow({id: team.id, name: team.shortName||team.name, crest: team.crest});
-      if(nowFollowing && Notification.permission!=='granted') Notification.requestPermission();
+      const nowFollowing = toggleFollow({id: team.id, name: teamName(team), crest: team.crest});
+      if(nowFollowing && 'Notification' in window && Notification.permission!=='granted') Notification.requestPermission();
       renderTeam(id);
     });
-    const mbox = document.getElementById('teamMatches');
-    try{
-      const mdata = await apiGet(`/v4/teams/${id}/matches?limit=8`);
-      const matches = mdata.matches || [];
-      mbox.innerHTML = matches.length ? matches.slice(0,8).map(matchRowHtml).join('') : `<div class="empty"><i class="fa-solid fa-calendar-xmark"></i> لا توجد مباريات حديثة</div>`;
-    }catch(e){
-      mbox.innerHTML = `<div class="empty"><i class="fa-solid fa-lock"></i> بيانات المباريات غير متاحة لهذا الفريق حالياً</div>`;
-    }
+    const fill = async (boxId, path, filterFn, emptyText) => {
+      const box = document.getElementById(boxId);
+      try{
+        const data = await apiGet(path, 300000);
+        const list = (data.matches || []).filter(filterFn);
+        box.innerHTML = list.length ? list.map(matchRowHtml).join('')
+          : `<div class="empty"><i class="fa-solid fa-calendar-xmark"></i> ${emptyText}</div>`;
+      }catch(e){
+        box.innerHTML = `<div class="empty"><i class="fa-solid fa-lock"></i> بيانات المباريات غير متاحة لهذا الفريق حالياً</div>`;
+      }
+    };
+    // آخر النتائج منفصلة عن القادمة، وبالتواريخ الحقيقية من المصدر
+    fill('teamResults', `/v4/teams/${id}/matches?status=FINISHED&limit=5`,
+      m => m.status==='FINISHED', 'لا توجد نتائج حديثة');
+    fill('teamUpcoming', `/v4/teams/${id}/matches?status=SCHEDULED&limit=10`,
+      m => new Date(m.utcDate) > new Date(Date.now() - 3*3600000), 'لا توجد مباريات قادمة معلنة');
   }catch(e){
     app.innerHTML = `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> تعذر تحميل بيانات الفريق</div>`;
   }
@@ -604,9 +881,9 @@ const squadCache = {};
 function squadRowHtml(p){
   return `
     <div class="match-row" style="cursor:pointer;" onclick="location.hash='#/player/${p.id}'">
-      <div class="side home"><span style="font-weight:800;">${p.name}</span></div>
-      <div class="mid"><span style="font-size:.68rem;color:var(--text-dim);">${p.position||'—'}</span></div>
-      <div class="side away" style="justify-content:flex-end;"><span style="font-size:.76rem;color:var(--text-dim);">${p.nationality||''}</span></div>
+      <div class="side home"><span style="font-weight:800;">${esc(p.name)}</span></div>
+      <div class="mid"><span style="font-size:.68rem;color:var(--text-dim);">${esc(POSITION_AR[p.position]||p.position||'—')}</span></div>
+      <div class="side away" style="justify-content:flex-end;"><span style="font-size:.76rem;color:var(--text-dim);">${esc(NATIONALITY_AR[p.nationality]||p.nationality||'')}</span></div>
     </div>
   `;
 }
@@ -640,8 +917,8 @@ async function renderPlayers(code = 'PD', teamId){
     box.innerHTML = teams.map(t=>`
       <div class="match-row" style="cursor:pointer;" onclick="location.hash='#/players/${code}/${t.id}'">
         <div class="side home">
-          <img src="${t.crest||''}" onerror="this.style.visibility='hidden'">
-          <span>${t.shortName||t.name}</span>
+          <img src="${esc(t.crest||'')}" onerror="this.style.visibility='hidden'">
+          <span>${esc(teamName(t))}</span>
         </div>
         <i class="fa-solid fa-chevron-left" style="color:var(--text-dim);"></i>
       </div>
@@ -663,11 +940,18 @@ async function renderSquad(code, teamId, box){
   const listBox = document.getElementById('squadList');
   try{
     let squad = squadCache[teamId];
+    let squadTeamName = squadCache[teamId+':name'] || '';
     if(!squad){
-      const team = await apiGet(`/v4/teams/${teamId}`);
+      const team = await apiGet(`/v4/teams/${teamId}`, 600000);
       squad = team.squad || [];
+      squadTeamName = teamName(team);
       squadCache[teamId] = squad;
+      squadCache[teamId+':name'] = squadTeamName;
     }
+    const head = document.createElement('h2');
+    head.style.cssText = 'font-size:1rem;font-weight:900;color:var(--navy);margin-bottom:.7rem;';
+    head.textContent = 'تشكيلة ' + squadTeamName;
+    listBox.before(head);
     if(!squad.length){
       listBox.innerHTML = `<div class="empty"><i class="fa-solid fa-lock"></i> بيانات اللاعبين غير متاحة لهذا الفريق حالياً</div>`;
       return;
@@ -695,8 +979,8 @@ async function renderPlayerProfile(id){
       <div class="team-hero">
         <div class="player-avatar"><i class="fa-solid fa-user"></i></div>
         <div>
-          <h1>${person.name||''}</h1>
-          <p>${person.position||''} ${person.nationality? '· '+person.nationality : ''}</p>
+          <h1>${esc(person.name||'')}</h1>
+          <p>${esc(POSITION_AR[person.position]||person.position||'')} ${person.nationality? '· '+esc(NATIONALITY_AR[person.nationality]||person.nationality) : ''}</p>
         </div>
       </div>
       <div class="panel">
@@ -706,7 +990,7 @@ async function renderPlayerProfile(id){
     `;
     const mbox = document.getElementById('playerMatches');
     try{
-      const mdata = await apiGet(`/v4/persons/${id}/matches?limit=5`);
+      const mdata = await apiGet(`/v4/persons/${id}/matches?status=FINISHED&limit=5`, 300000);
       const matches = mdata.matches || [];
       mbox.innerHTML = matches.length ? matches.slice(0,5).map(matchRowHtml).join('') : `<div class="empty"><i class="fa-solid fa-calendar-xmark"></i> لا توجد مباريات حديثة</div>`;
     }catch(e){
@@ -743,10 +1027,10 @@ async function renderFollowing(){
   const box = document.getElementById('followingList');
   box.innerHTML = list.length ? list.map(t=>`
     <div class="match-row" style="cursor:pointer;" onclick="location.hash='#/team/${t.id}'">
-      <div class="side home"><img src="${t.crest||''}" onerror="this.style.visibility='hidden'"><span>${t.name}</span></div>
+      <div class="side home"><img src="${esc(t.crest||'')}" onerror="this.style.visibility='hidden'"><span>${esc(t.name)}</span></div>
       <i class="fa-solid fa-chevron-left" style="color:var(--text-dim);"></i>
     </div>
-  `).join('') : `<div class="empty"><i class="fa-solid fa-star"></i> لسه ماتابعتش أي فريق. دور على فريق من البحث وتابعه عشان توصلك تنبيهات أهدافه.</div>`;
+  `).join('') : `<div class="empty"><i class="fa-solid fa-star"></i> لا تتابع أي فريق بعد. ابحث عن فريق وتابعه لتصلك تنبيهات أهدافه.</div>`;
 }
 
 const searchInput = document.getElementById('searchInput');
@@ -761,21 +1045,22 @@ searchInput.addEventListener('input', ()=>{
 document.addEventListener('click', (e)=>{
   if(!e.target.closest('.search-wrap')) searchResults.classList.remove('show');
 });
-function doSearch(q){
+async function doSearch(q){
   const teamsMap = new Map();
-  allMatchesCache.forEach(m=>{
+  const [today, extra] = await Promise.all([
+    loadDayMatches(0).catch(() => []), loadExtraMatches()]);
+  [...allMatchesCache, ...today, ...extra].forEach(m=>{
     [m.homeTeam, m.awayTeam].forEach(t=>{
-      if(t.name.toLowerCase().includes(q.toLowerCase()) || (t.shortName||'').toLowerCase().includes(q.toLowerCase())){
-        teamsMap.set(t.id, t);
-      }
+      const hay = `${t.name} ${t.shortName||''} ${teamName(t)}`.toLowerCase();
+      if(hay.includes(q.toLowerCase())) teamsMap.set(t.id, t);
     });
   });
-  const results = Array.from(teamsMap.values());
+  const results = Array.from(teamsMap.values()).slice(0, 12);
   searchResults.innerHTML = results.length ? results.map(t=>`
     <div class="search-result-item" onclick="location.hash='#/team/${t.id}'; searchResults.classList.remove('show'); searchInput.value='';">
-      <img src="${t.crest||''}" onerror="this.style.visibility='hidden'">${t.shortName||t.name}
+      <img src="${esc(t.crest||'')}" onerror="this.style.visibility='hidden'">${esc(teamName(t))}
     </div>
-  `).join('') : `<div class="search-result-item" style="cursor:default;color:var(--text-dim);">مفيش نتائج ضمن مباريات اليوم</div>`;
+  `).join('') : `<div class="search-result-item" style="cursor:default;color:var(--text-dim);">لا نتائج ضمن مباريات الأيام القريبة — جرّب اسمًا آخر</div>`;
   searchResults.classList.add('show');
 }
 
@@ -836,9 +1121,9 @@ themeBtn.addEventListener('click', ()=>{
 });
 
 /* ===== Share button ===== */
-const gzShareBtn = document.getElementById('gzShareBtn');
+const gzShareBtn = document.getElementById('shareBtn');
 gzShareBtn.addEventListener('click', async ()=>{
-  const shareData = { title: 'GoalZone | نبض الملاعب', text: 'تابع أحدث نتائج وترتيب الدوريات على GoalZone ⚽', url: location.href };
+  const shareData = { title: 'GoalZone | نبض الملاعب', text: 'تابع مباريات وأخبار كرة القدم العربية والأفريقية والأوروبية على GoalZone ⚽', url: location.href };
   if(navigator.share){
     try{ await navigator.share(shareData); }catch(e){}
   }else{
@@ -853,7 +1138,13 @@ gzShareBtn.addEventListener('click', async ()=>{
 });
 
 router();
-setInterval(()=>{ if(parseHash().route==='home') loadFeaturedAndTicker(); }, 90000);
+// تحديث تلقائي أثناء فتح الصفحة: كل 60 ثانية للرئيسية والمباريات (أسرع مع المباشر عمليًا)
+setInterval(()=>{
+  if(document.hidden) return;
+  const route = parseHash().route;
+  if(route==='home') loadFeaturedAndTicker();
+  if(route==='matches') loadMatchesPage();
+}, 60000);
 setInterval(checkFollowedGoals, 60000);
 </script>
 </body>

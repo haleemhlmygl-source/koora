@@ -1,0 +1,48 @@
+name: تحديث الأخبار والمباريات تلقائيًا
+
+# يعمل كل ساعة بعد الدمج في main (الجدولة تعمل على الفرع الافتراضي فقط).
+# الأخبار: خلاصات RSS عربية -> data/news.json
+# المباريات العربية/الأفريقية: API-Football -> data/matches.json
+#   (يحتاج سرًا باسم API_FOOTBALL_KEY؛ بدونه تُتخطى المباريات بهدوء)
+# لا يُنشأ Commit إلا إذا تغيرت البيانات فعلًا.
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: تحديث الأخبار من RSS
+        run: python3 scripts/update_news.py
+
+      - name: تحديث مباريات مصر والسعودية وأفريقيا وآسيا
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python3 scripts/update_matches.py
+
+      - name: حفظ البيانات إذا تغيرت
+        run: |
+          git config user.name "goalzone-bot"
+          git config user.email "goalzone-bot@users.noreply.github.com"
+          git add data/news.json data/matches.json
+          if git diff --cached --quiet; then
+            echo "لا تغييرات؛ لا Commit."
+          else
+            git commit -m "تحديث تلقائي: أخبار ومباريات $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi

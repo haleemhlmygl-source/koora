@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v2';
+const CACHE_VERSION = 'v3';
 const CACHE_NAME = `goalzone-${CACHE_VERSION}`;
 const SHELL_FILES = ['./', './index.html', './manifest.json'];
 
@@ -23,6 +23,12 @@ self.addEventListener('fetch', (event) => {
 
   // لا نتدخل في طلبات الـ API — دايماً لايف من السيرفر
   if (req.url.includes('workers.dev')) return;
+
+  // ملفات البيانات المولّدة (أخبار/مباريات): الشبكة أولًا حتى يصل التحديث التلقائي
+  if (req.url.includes('/data/') && req.url.endsWith('.json')) {
+    event.respondWith(fetch(req).catch(() => caches.match(req)));
+    return;
+  }
 
   // الصفحات (HTML): نجيبها لايف من السيرفر أولاً عشان أي تحديث يظهر فورًا.
   // لو مفيش نت (أوفلاين)، نرجع لآخر نسخة متخزنة كحل احتياطي فقط.
