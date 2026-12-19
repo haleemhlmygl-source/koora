@@ -15,6 +15,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -53,14 +54,40 @@ STATUS_MAP = {
 KEY = os.environ.get("API_FOOTBALL_KEY", "").strip()
 
 
+def warn(message):
+    print(f"⚠️ تحذير: {message}", file=sys.stderr)
+
+
 def api_get(path):
+    """طلب واحد من API-Football؛ أي فشل يتحول إلى RuntimeError برسالة واضحة.
+
+    لا تُطبع قيمة المفتاح أبدًا. أخطاء المصدر المتوقعة: مفتاح غير صالح أو
+    حساب موقوف (403)، تجاوز حد الطلبات (429)، قيود الخطة المجانية على
+    الموسم/التاريخ (تظهر في حقل errors)، وفشل الشبكة أو JSON غير صالح.
+    """
     req = urllib.request.Request(f"{API}/{path}", headers={"x-apisports-key": KEY})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        data = json.load(resp)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            data = json.load(resp)
+    except urllib.error.HTTPError as exc:
+        detail = ""
+        try:
+            body = json.loads(exc.read().decode("utf-8", "replace"))
+            if isinstance(body, dict) and body.get("errors"):
+                detail = f" — {body['errors']}"
+        except (ValueError, OSError):
+            pass
+        raise RuntimeError(f"API-Football {path}: HTTP {exc.code}{detail}") from None
+    except (urllib.error.URLError, TimeoutError, OSError) as exc:
+        raise RuntimeError(f"API-Football {path}: فشل اتصال ({exc})") from None
+    except ValueError:
+        raise RuntimeError(f"API-Football {path}: رد غير صالح (ليس JSON)") from None
+    if not isinstance(data, dict):
+        raise RuntimeError(f"API-Football {path}: رد غير متوقع")
     errors = data.get("errors")
     if errors:
         raise RuntimeError(f"API-Football {path}: {errors}")
-    return data.get("response", [])
+    return data.get("response") or []
 
 
 def normalize_fixture(f):
@@ -97,30 +124,78 @@ def write_if_changed(path, payload, compare_key):
     if old is not None and old.get(compare_key) == payload.get(compare_key):
         print(f"{path.name}: لا تغيير، لا كتابة.")
         return False
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    except OSError as exc:
+        warn(f"تعذّرت كتابة {path.name}: {exc}")
+        return False
     print(f"كتبنا {path.name}.")
     return True
 
 
+def load_existing_matches():
+    try:
+        old = json.loads(MATCHES_OUT.read_text(encoding="utf-8"))
+        return old.get("matches") or []
+    except (OSError, ValueError, AttributeError):
+        return []
+
+
 def update_matches(now):
+    """يحدّث المباريات يومًا بيوم ومتسامحًا مع فشل المصدر.
+
+    فشل يوم واحد لا يمنع حفظ باقي الأيام، وفشل كل الأيام (مفتاح غير صالح
+    أو حساب موقوف أو انقطاع شبكة) يبقي الملف الحالي كما هو ويخرج بنجاح،
+    حتى لا يفشل الـWorkflow كل ساعة ولا تُفقد تحديثات الأخبار.
+    """
     matches, seen = [], set()
+    succeeded_days, failed_days = [], []
     for offset in (-2, -1, 0):
         day = (now + timedelta(days=offset)).strftime("%Y-%m-%d")
-        fixtures = api_get(f"fixtures?date={day}&timezone=Asia/Riyadh")
-        kept = [normalize_fixture(f) for f in fixtures if f["league"]["id"] in LEAGUES]
+        try:
+            fixtures = api_get(f"fixtures?date={day}&timezone=Asia/Riyadh")
+        except RuntimeError as exc:
+            warn(f"تخطينا مباريات {day}: {exc}")
+            failed_days.append(day)
+            continue
+        kept = []
+        for f in fixtures:
+            try:
+                if f["league"]["id"] in LEAGUES:
+                    kept.append(normalize_fixture(f))
+            except (KeyError, TypeError, AttributeError):
+                warn(f"تخطينا مباراة بصيغة غير متوقعة في {day}")
         for m in kept:
             if m["id"] not in seen:
                 seen.add(m["id"])
                 matches.append(m)
+        succeeded_days.append(day)
         print(f"{day}: {len(fixtures)} مباراة إجمالًا، {len(kept)} ضمن تغطيتنا")
         time.sleep(7)  # احترام حد 10 طلبات/دقيقة
+    if not succeeded_days:
+        warn("فشل مصدر المباريات لكل الأيام؛ أبقينا data/matches.json الحالي كما هو. "
+             "تحقق من صلاحية مفتاح API_FOOTBALL_KEY وحالة الحساب.")
+        return False
+    if failed_days:
+        # نجاح جزئي: نحتفظ بمباريات الأيام الفاشلة من الملف الحالي حتى لا تختفي.
+        window = {(now + timedelta(days=o)).strftime("%Y-%m-%d") for o in (-2, -1, 0)}
+        for m in load_existing_matches():
+            try:
+                day = datetime.fromisoformat(m["utcDate"]).astimezone(RIYADH).strftime("%Y-%m-%d")
+            except (KeyError, TypeError, ValueError):
+                continue
+            if day in failed_days and day in window and m.get("id") not in seen:
+                seen.add(m["id"])
+                matches.append(m)
+        warn(f"نجاح جزئي: حُدّثت أيام {succeeded_days} وأُبقيت بيانات {failed_days} السابقة.")
     matches.sort(key=lambda m: m["utcDate"])
     write_if_changed(MATCHES_OUT, {
         "generatedAt": now.isoformat(),
         "source": "API-Football (خطة مجانية)",
         "matches": matches,
     }, "matches")
+    return True
 
 
 def update_standings(now):
@@ -129,9 +204,17 @@ def update_standings(now):
         code, comp_name, _ = LEAGUES[league_id]
         table = None
         for season in (now.year, now.year - 1):
-            resp = api_get(f"standings?league={league_id}&season={season}")
+            try:
+                resp = api_get(f"standings?league={league_id}&season={season}")
+            except RuntimeError as exc:
+                # قيود الخطة المجانية على الموسم أو حساب موقوف: نتخطى بهدوء.
+                warn(f"تخطينا ترتيب {comp_name} موسم {season}: {exc}")
+                continue
             time.sleep(7)
-            groups = (resp[0]["league"]["standings"] if resp else [])
+            try:
+                groups = (resp[0]["league"]["standings"] if resp else [])
+            except (KeyError, TypeError, IndexError):
+                groups = []
             if groups and groups[0]:
                 table = (season, groups[0])
                 break
@@ -169,14 +252,17 @@ def main():
               "أضف السر في GitHub Actions لتفعيلها.")
         return 0
     now = datetime.now(RIYADH)
-    update_matches(now)
+    try:
+        update_matches(now)
+    except Exception as exc:  # شبكة أمان أخيرة: لا نفشل الـWorkflow أبدًا بسبب المصدر
+        warn(f"فشل تحديث المباريات وأبقينا البيانات الحالية: {exc}")
     # ترتيب الموسم الحالي غير متاح في الخطة المجانية (مواسم 2022-2024 فقط)؛
     # يُفعَّل يدويًا بـ --standings بعد الترقية لخطة مدفوعة.
     if "--standings" in sys.argv:
         try:
             update_standings(now)
-        except RuntimeError as exc:
-            print(f"تخطينا الترتيب: {exc}")
+        except Exception as exc:
+            warn(f"تخطينا الترتيب: {exc}")
     return 0
 
 
