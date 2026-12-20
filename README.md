@@ -77,3 +77,20 @@ API_FOOTBALL_KEY=... python3 scripts/update_matches.py
 قيم صفحة الترددات تم التحقق منها في 20 ديسمبر 2026 من موقع beIN الرسمي
 وقائمة قنوات نايل سات الرسمية. قنوات SSC أُغلقت نهائيًا في أكتوبر 2025.
 راجع الترددات دوريًا لأنها تتغير.
+
+## الفهرسة في Google (Search وNews وDiscover)
+
+- لكل مقال صفحة ثابتة برابط نظيف `news/<id>/` بمحتوى كامل وبيانات
+  منظمة `NewsArticle`، يولّدها `scripts/update_news.py` مع كل تحديث
+  من `data/news.json`، إضافة إلى `sitemap.xml` و`news-sitemap.xml`
+  (أخبار آخر يومين) و`feed.xml` و`robots.txt`.
+- الموقع مسجل ومتحقق منه في Google Search Console. لإرسال الخرائط:
+  Search Console ← Sitemaps ← أضف `sitemap.xml` ثم `news-sitemap.xml`
+  (رابطان كاملان تحت `https://haleemhlmygl-source.github.io/koora/`).
+- لاستمرار توليد صفحات المقالات الجديدة كل ساعة، يجب أن يحفظ
+  Workflow التحديث الملفات المولّدة أيضًا؛ سطر الحفظ في
+  `.github/workflows/update-data.yml` يكون:
+  `git add data/news.json data/matches.json sitemap.xml news-sitemap.xml feed.xml robots.txt news`
+  (النسخة الجاهزة في `docs/update-data-workflow.yml`).
+- ملحوظة: `robots.txt` داخل مسار فرعي `/koora/` لا يقرأه Google
+  كملف جذر النطاق، لذا إرسال الخرائط من Search Console هو الأساس.

@@ -25,6 +25,7 @@ import hashlib
 import html
 import json
 import re
+import shutil
 import sys
 import time
 import urllib.request
@@ -42,6 +43,8 @@ SOURCE_NAME = "GoalZone | نبض الملاعب"
 MAX_GENERATED = 90
 MAX_REWRITTEN = 70
 MAX_NEW_REWRITTEN_PER_RUN = 10
+SITE_URL = "https://haleemhlmygl-source.github.io/koora"
+OG_IMAGE = f"{SITE_URL}/og-image.png"
 
 COMP_AR = {
     "Premier League": "الدوري الإنجليزي", "Primera Division": "الدوري الإسباني",
@@ -626,6 +629,216 @@ def build_rewritten_articles(existing_items, now):
     return articles, failures
 
 
+# ---------- صفحات مقالات ثابتة وخرائط موقع للفهرسة في Google ----------
+# كل مقال له صفحة HTML ثابتة برابط نظيف news/<id>/ بمحتوى كامل وبيانات
+# منظمة NewsArticle، إضافة إلى sitemap.xml وnews-sitemap.xml وfeed.xml
+# وrobots.txt. تُولَّد مع كل تحديث من نفس بيانات data/news.json.
+
+def article_slug(item):
+    return re.sub(r"[^a-z0-9\-]", "-", str(item.get("id") or "").lower()).strip("-")
+
+
+def article_url(item):
+    return f"{SITE_URL}/news/{article_slug(item)}/"
+
+
+def _write_if_changed(path, content):
+    try:
+        if path.read_text(encoding="utf-8") == content:
+            return False
+    except OSError:
+        pass
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(content, encoding="utf-8")
+    return True
+
+
+def _esc(text):
+    return html.escape(str(text or ""), quote=True)
+
+
+def _article_page(item, related):
+    title = item.get("title") or "خبر كرة قدم"
+    desc = re.sub(r"\s+", " ", item.get("excerpt") or title).strip()
+    if len(desc) > 160:
+        desc = desc[:160].rsplit(" ", 1)[0] + "…"
+    url = article_url(item)
+    published = item.get("publishedAt") or item.get("date") or ""
+    cat = CAT_NAMES.get(item.get("category"), "كرة القدم")
+    paragraphs = item.get("body") or [item.get("excerpt") or ""]
+    body_html = "\n".join(f"      <p>{_esc(par)}</p>" for par in paragraphs if par)
+    dt = parse_dt(published)
+    date_ar = fmt_day(dt.astimezone(RIYADH).date()) if dt else _esc(item.get("date"))
+    ld = {
+        "@context": "https://schema.org", "@type": "NewsArticle",
+        "headline": title, "description": desc, "inLanguage": "ar",
+        "datePublished": published, "dateModified": published,
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        "author": {"@type": "Organization", "name": "GoalZone | نبض الملاعب",
+                   "url": f"{SITE_URL}/"},
+        "publisher": {"@type": "Organization", "name": "GoalZone | نبض الملاعب",
+                      "logo": {"@type": "ImageObject",
+                               "url": f"{SITE_URL}/icon-512.png"}},
+        "image": [OG_IMAGE], "articleSection": cat,
+    }
+    ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    related_html = "\n".join(
+        f'        <li><a href="../{article_slug(r)}/">{_esc(r.get("title"))}</a></li>'
+        for r in related)
+    return f"""<!DOCTYPE html>
+<!-- goalzone-generated-article -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b14">
+<title>{_esc(title)} | GoalZone نبض الملاعب</title>
+<meta name="description" content="{_esc(desc)}">
+<link rel="canonical" href="{url}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GoalZone | نبض الملاعب">
+<meta property="og:title" content="{_esc(title)}">
+<meta property="og:description" content="{_esc(desc)}">
+<meta property="og:image" content="{OG_IMAGE}">
+<meta property="og:url" content="{url}">
+<meta property="og:locale" content="ar_AR">
+<meta property="article:published_time" content="{_esc(published)}">
+<meta property="article:section" content="{_esc(cat)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{_esc(title)}">
+<meta name="twitter:description" content="{_esc(desc)}">
+<meta name="twitter:image" content="{OG_IMAGE}">
+<script type="application/ld+json">{ld_json}</script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *{{margin:0;padding:0;box-sizing:border-box}}
+  body{{background:radial-gradient(900px 480px at 85% -120px,rgba(46,230,107,.13),transparent 60%),linear-gradient(180deg,#0a101f,#070b14 340px);color:#eef3ff;font-family:'Cairo',system-ui,sans-serif;padding:1.4rem 1rem 4rem;max-width:820px;margin:0 auto;min-height:100vh;line-height:1.9}}
+  a{{color:inherit;text-decoration:none}}
+  header{{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.6rem}}
+  .brand{{font-weight:900;font-size:1.25rem}} .brand span{{color:#2ee66b}}
+  nav a{{color:#93a3bf;font-weight:700;margin-inline-start:1rem}} nav a:hover{{color:#2ee66b}}
+  .back{{display:inline-block;color:#2ee66b;font-weight:800;margin-bottom:1rem}}
+  article{{background:linear-gradient(160deg,#141f33,#101827);border:1px solid rgba(148,175,220,.16);border-radius:20px;padding:1.6rem 1.4rem;box-shadow:0 18px 40px rgba(0,0,0,.42)}}
+  .cat{{display:inline-block;background:rgba(46,230,107,.14);color:#2ee66b;border-radius:999px;padding:.1rem .8rem;font-weight:800;font-size:.8rem}}
+  h1{{font-size:1.55rem;line-height:1.65;font-weight:900;margin:.8rem 0 .5rem}}
+  .meta{{color:#93a3bf;font-size:.85rem;font-weight:700;margin-bottom:1.2rem}}
+  article p{{margin-bottom:1rem;font-size:1.05rem}}
+  .related{{margin-top:1.6rem;background:linear-gradient(160deg,#141f33,#101827);border:1px solid rgba(148,175,220,.16);border-radius:20px;padding:1.2rem 1.4rem}}
+  .related h2{{font-size:1.1rem;margin-bottom:.6rem}} .related li{{margin:.45rem 1.1rem}} .related a:hover{{color:#2ee66b}}
+  footer{{text-align:center;color:#93a3bf;margin-top:2rem;font-size:.85rem}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../../">Goal<span>Zone</span> | نبض الملاعب</a>
+  <nav><a href="../../">المباريات</a><a href="../">الأخبار</a></nav>
+</header>
+<a class="back" href="../">← كل الأخبار</a>
+<article>
+  <span class="cat">{_esc(cat)}</span>
+  <h1>{_esc(title)}</h1>
+  <div class="meta">GoalZone | نبض الملاعب · {date_ar} بتوقيت الرياض</div>
+{body_html}
+</article>
+<section class="related">
+  <h2>اقرأ أيضًا على GoalZone</h2>
+  <ul>
+{related_html}
+  </ul>
+</section>
+<footer>جميع الحقوق محفوظة © GoalZone | نبض الملاعب</footer>
+</body>
+</html>
+"""
+
+
+def generate_seo_files(items):
+    """يولّد صفحات المقالات الثابتة وخرائط الموقع والأخبار وخلاصة RSS."""
+    items = [i for i in items if i.get("id") and i.get("title")]
+    changed = 0
+    ids = {article_slug(i) for i in items}
+    for item in items:
+        same = [r for r in items if r is not item
+                and r.get("category") == item.get("category")]
+        others = [r for r in items if r is not item and r not in same]
+        related = (same + others)[:4]
+        page = ROOT / "news" / article_slug(item) / "index.html"
+        changed += _write_if_changed(page, _article_page(item, related))
+    # حذف صفحات مقالات خرجت من قائمة الاحتفاظ (علامة التوليد فقط).
+    news_dir = ROOT / "news"
+    if news_dir.is_dir():
+        for child in news_dir.iterdir():
+            page = child / "index.html"
+            if child.is_dir() and child.name not in ids and page.is_file():
+                try:
+                    if "goalzone-generated-article" in page.read_text(encoding="utf-8"):
+                        shutil.rmtree(child)
+                        changed += 1
+                except OSError:
+                    pass
+    now = datetime.now(RIYADH)
+    latest = max((parse_dt(i.get("publishedAt")) for i in items), default=None)
+    home_mod = (latest.astimezone(RIYADH).date().isoformat()
+                if latest else now.date().isoformat())
+    urls = [(f"{SITE_URL}/", home_mod, "1.0"), (f"{SITE_URL}/news/", home_mod, "0.9")]
+    for item in items:
+        dt = parse_dt(item.get("publishedAt"))
+        urls.append((article_url(item),
+                     dt.astimezone(RIYADH).date().isoformat() if dt else home_mod,
+                     "0.8"))
+    if news_dir.is_dir():
+        for f in sorted(news_dir.glob("*.html")):
+            if f.name != "index.html":
+                urls.append((f"{SITE_URL}/news/{f.name}", "2026-12-20", "0.6"))
+    sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for loc, mod, pri in urls:
+        sitemap += ["<url>", f"<loc>{_esc(loc)}</loc>",
+                    f"<lastmod>{mod}</lastmod>", f"<priority>{pri}</priority>", "</url>"]
+    sitemap.append("</urlset>")
+    changed += _write_if_changed(ROOT / "sitemap.xml", "\n".join(sitemap) + "\n")
+    # خريطة أخبار Google: مقالات آخر يومين فقط.
+    cutoff = now - timedelta(days=2)
+    news_map = ['<?xml version="1.0" encoding="UTF-8"?>',
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+                'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">']
+    for item in items:
+        dt = parse_dt(item.get("publishedAt"))
+        if not dt or dt.astimezone(RIYADH) < cutoff:
+            continue
+        news_map += ["<url>", f"<loc>{_esc(article_url(item))}</loc>", "<news:news>",
+                     "<news:publication><news:name>GoalZone | نبض الملاعب</news:name>"
+                     "<news:language>ar</news:language></news:publication>",
+                     f"<news:publication_date>{_esc(item.get('publishedAt'))}</news:publication_date>",
+                     f"<news:title>{_esc(item.get('title'))}</news:title>",
+                     "</news:news>", "</url>"]
+    news_map.append("</urlset>")
+    changed += _write_if_changed(ROOT / "news-sitemap.xml", "\n".join(news_map) + "\n")
+    # خلاصة RSS داخلية الروابط (تفيد Publisher Center وقارئات الأخبار).
+    feed = ['<?xml version="1.0" encoding="UTF-8"?>',
+            '<rss version="2.0"><channel>',
+            "<title>GoalZone | نبض الملاعب — أخبار كرة القدم</title>",
+            f"<link>{SITE_URL}/news/</link>",
+            "<description>أخبار كرة القدم العربية والأفريقية والأوروبية بأسلوب GoalZone</description>",
+            "<language>ar</language>"]
+    for item in items[:30]:
+        dt = parse_dt(item.get("publishedAt"))
+        pub = dt.strftime("%a, %d %b %Y %H:%M:%S %z") if dt else ""
+        feed += ["<item>", f"<title>{_esc(item.get('title'))}</title>",
+                 f"<link>{_esc(article_url(item))}</link>",
+                 f'<guid isPermaLink="true">{_esc(article_url(item))}</guid>',
+                 f"<description>{_esc(item.get('excerpt'))}</description>",
+                 f"<pubDate>{pub}</pubDate>", "</item>"]
+    feed += ["</channel></rss>"]
+    changed += _write_if_changed(ROOT / "feed.xml", "\n".join(feed) + "\n")
+    robots = ("User-agent: *\nAllow: /\n\n"
+              f"Sitemap: {SITE_URL}/sitemap.xml\n"
+              f"Sitemap: {SITE_URL}/news-sitemap.xml\n")
+    changed += _write_if_changed(ROOT / "robots.txt", robots)
+    return changed
+
+
 def load_existing():
     try:
         data = json.loads(OUT.read_text(encoding="utf-8"))
@@ -657,6 +870,7 @@ def main():
     rewritten, rss_failures = build_rewritten_articles(old_items, now)
     if not generated and not rewritten:
         warn("لا بيانات مباريات ولا أخبار جديدة متاحة الآن؛ أبقينا مقالات GoalZone الحالية دون تغيير.")
+        generate_seo_files(old_items)
         return 0
     generated = generated + rewritten
 
@@ -677,7 +891,8 @@ def main():
                    key=lambda i: i.get("publishedAt") or "", reverse=True)[:MAX_GENERATED]
 
     if items == old_items:
-        print("مقالات GoalZone لم تتغير؛ لا كتابة ولا Commit.")
+        seo_changed = generate_seo_files(items)
+        print(f"مقالات GoalZone لم تتغير؛ ملفات SEO المحدثة: {seo_changed}.")
         return 0
     payload = {
         "generatedAt": now.isoformat(),
@@ -687,6 +902,8 @@ def main():
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    seo_changed = generate_seo_files(items)
+    print(f"ملفات SEO المحدثة: {seo_changed} (صفحات مقالات وخرائط وخلاصة).")
     cats = sorted({m["category"] for m in unique})
     print(f"كتبنا {OUT} بعدد {len(items)} مقالًا داخليًا "
           f"({len(generated)} محدّثًا/جديدًا منها {len(rewritten)} موجزًا معاد صياغته، "
