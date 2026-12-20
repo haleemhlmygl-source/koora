@@ -246,7 +246,8 @@ def build_articles(matches, standings, today, now):
         paragraphs.append("تابعوا النتائج والترتيب أولًا بأول على GoalZone | نبض الملاعب.")
         articles.append(article(
             f"results-{cat}-{day.isoformat()}",
-            f"حصاد نتائج {CAT_NAMES.get(cat, cat)} {when}: {len(lst)} مباراة و{goals} هدفًا",
+            f"نتائج مباريات {CAT_NAMES.get(cat, cat)} {when} {fmt_day(day)}: "
+            f"{len(lst)} مباراة و{goals} هدفًا",
             cat, paragraphs, now))
 
     # أبرز نتيجة منفردة.
@@ -292,9 +293,15 @@ def build_articles(matches, standings, today, now):
         if len(lst) > 10:
             paragraphs.append(
                 "وهناك مباريات أخرى في الجدول نفسه، تجدون مواعيدها كاملة في صفحة المباريات على GoalZone.")
+        first = lst[0]
+        first_day = riyadh_day(first["dt"])
+        first_when = ("اليوم" if first_day == today
+                      else "غدًا" if first_day == today + timedelta(days=1)
+                      else fmt_day(first_day))
         articles.append(article(
             f"fixtures-{cat}-{today.isoformat()}",
-            f"مواعيد مباريات {CAT_NAMES.get(cat, cat)} القادمة بتوقيت الرياض",
+            f"مواعيد مباريات {CAT_NAMES.get(cat, cat)} {first_when} بتوقيت الرياض: "
+            f"{first['home']} ضد {first['away']} وأبرز المواجهات",
             cat, paragraphs, now))
 
     # مباريات مباشرة الآن.
@@ -305,9 +312,12 @@ def build_articles(matches, standings, today, now):
                      if m["home_goals"] is not None else "جارية")
             paragraphs.append(f"{m['home']} {score} {m['away']} في {m['comp']}.")
         paragraphs.append("تابعوا النتائج المباشرة من صفحة المباريات على GoalZone.")
+        live_sorted = sorted(live, key=lambda x: x["dt"])
+        live_names = "، ".join(f"{m['home']} ضد {m['away']}"
+                                for m in live_sorted[:2])
         articles.append(article(
             f"live-{today.isoformat()}",
-            "نتائج مباشرة الآن على GoalZone",
+            f"نتائج المباريات المباشرة الآن: {live_names}",
             live[0]["category"], paragraphs, now))
 
     # صراع الصدارة من الترتيب الأوروبي.
@@ -333,7 +343,7 @@ def build_articles(matches, standings, today, now):
             "ويواصل GoalZone متابعة صراع الصدارة والترتيب الكامل أولًا بأول من صفحة الترتيب على الموقع.")
         articles.append(article(
             f"standings-{code.lower()}-{today.isoformat()}",
-            f"صراع صدارة {name}: {team_ar(leader.get('team'))} في القمة بفارق {gap} نقطة",
+            f"ترتيب {name} اليوم: {team_ar(leader.get('team'))} في الصدارة بفارق {gap} نقطة",
             "europe", paragraphs, now))
     return articles
 
@@ -502,9 +512,9 @@ def paraphrase(text):
 
 def rewrite_title(title):
     t = clean_rss_text(title)
-    t = re.sub(r"^(فيديو|شاهد|صور)\s*[:：]\s*", "", t)
+    t = re.sub(r"^(فيديو|شاهد|صور)\s*[:：.]+\s*", "", t)
     t = re.sub(r"\s*\(فيديو\)\s*$", "", t)
-    t = t.replace("موعد مباراة", "موعد مواجهة")
+    # نبقي عبارة «موعد مباراة» كما هي: هي صياغة البحث الأولى لدى الجمهور.
     t = re.sub(r"\s+والقناة الناقلة\s*$", "", t)
     t = re.sub(r"\s+والقنوات الناقلة\s*$", "", t)
     return paraphrase(t).strip(" .")
@@ -660,6 +670,10 @@ def _esc(text):
 def _article_page(item, related):
     title = item.get("title") or "خبر كرة قدم"
     desc = re.sub(r"\s+", " ", item.get("excerpt") or title).strip()
+    cat_name = CAT_NAMES.get(item.get("category"), "كرة القدم")
+    if len(desc) < 110:
+        desc = (f"{desc} تابع أخبار {cat_name} ومواعيد ونتائج المباريات "
+                f"أولًا بأول على GoalZone نبض الملاعب.")
     if len(desc) > 160:
         desc = desc[:160].rsplit(" ", 1)[0] + "…"
     url = article_url(item)
@@ -680,8 +694,20 @@ def _article_page(item, related):
                       "logo": {"@type": "ImageObject",
                                "url": f"{SITE_URL}/icon-512.png"}},
         "image": [OG_IMAGE], "articleSection": cat,
+        "keywords": f"أخبار {cat}، مواعيد المباريات، نتائج المباريات، {title}",
     }
     ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    breadcrumb = {
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "GoalZone | نبض الملاعب",
+             "item": f"{SITE_URL}/"},
+            {"@type": "ListItem", "position": 2, "name": "أخبار كرة القدم",
+             "item": f"{SITE_URL}/news/"},
+            {"@type": "ListItem", "position": 3, "name": title, "item": url},
+        ],
+    }
+    breadcrumb_json = json.dumps(breadcrumb, ensure_ascii=False).replace("</", "<\\/")
     related_html = "\n".join(
         f'        <li><a href="../{article_slug(r)}/">{_esc(r.get("title"))}</a></li>'
         for r in related)
@@ -710,6 +736,7 @@ def _article_page(item, related):
 <meta name="twitter:description" content="{_esc(desc)}">
 <meta name="twitter:image" content="{OG_IMAGE}">
 <script type="application/ld+json">{ld_json}</script>
+<script type="application/ld+json">{breadcrumb_json}</script>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
   *{{margin:0;padding:0;box-sizing:border-box}}
@@ -740,9 +767,17 @@ def _article_page(item, related):
 <article>
   <span class="cat">{_esc(cat)}</span>
   <h1>{_esc(title)}</h1>
-  <div class="meta">GoalZone | نبض الملاعب · {date_ar} بتوقيت الرياض</div>
+  <div class="meta">GoalZone | نبض الملاعب · <time datetime="{_esc(published)}">{date_ar}</time> بتوقيت الرياض</div>
 {body_html}
 </article>
+<section class="related">
+  <h2>مواعيد ونتائج وترتيب على GoalZone</h2>
+  <ul>
+    <li><a href="../../#/matches">مواعيد ونتائج مباريات اليوم مباشرة</a></li>
+    <li><a href="../../#/standings/PD">ترتيب الدوريات الأوروبية الكبرى</a></li>
+    <li><a href="../">أخبار {_esc(cat)} وكرة القدم العربية والأوروبية</a></li>
+  </ul>
+</section>
 <section class="related">
   <h2>اقرأ أيضًا على GoalZone</h2>
   <ul>
@@ -760,11 +795,16 @@ def generate_seo_files(items):
     items = [i for i in items if i.get("id") and i.get("title")]
     changed = 0
     ids = {article_slug(i) for i in items}
+    def _title_words(it):
+        return {w for w in re.split(r"[^\w\u0600-\u06FF]+", it.get("title") or "")
+                if len(w) > 2}
     for item in items:
-        same = [r for r in items if r is not item
-                and r.get("category") == item.get("category")]
-        others = [r for r in items if r is not item and r not in same]
-        related = (same + others)[:4]
+        words = _title_words(item)
+        def _score(r, words=words, item=item):
+            return (len(words & _title_words(r)) * 2
+                    + (1 if r.get("category") == item.get("category") else 0))
+        related = sorted((r for r in items if r is not item),
+                         key=_score, reverse=True)[:4]
         page = ROOT / "news" / article_slug(item) / "index.html"
         changed += _write_if_changed(page, _article_page(item, related))
     # حذف صفحات مقالات خرجت من قائمة الاحتفاظ (علامة التوليد فقط).
@@ -821,7 +861,8 @@ def generate_seo_files(items):
     changed += _write_if_changed(ROOT / "news-sitemap.xml", "\n".join(news_map) + "\n")
     # خلاصة RSS داخلية الروابط (تفيد Publisher Center وقارئات الأخبار).
     feed = ['<?xml version="1.0" encoding="UTF-8"?>',
-            '<rss version="2.0"><channel>',
+            '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
+            f'<atom:link href="{SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>',
             "<title>GoalZone | نبض الملاعب — أخبار كرة القدم</title>",
             f"<link>{SITE_URL}/news/</link>",
             "<description>أخبار كرة القدم العربية والأفريقية والأوروبية بأسلوب GoalZone</description>",
@@ -833,6 +874,7 @@ def generate_seo_files(items):
                  f"<link>{_esc(article_url(item))}</link>",
                  f'<guid isPermaLink="true">{_esc(article_url(item))}</guid>',
                  f"<description>{_esc(item.get('excerpt'))}</description>",
+                 f"<category>{_esc(CAT_NAMES.get(item.get('category'), 'كرة القدم'))}</category>",
                  f"<pubDate>{pub}</pubDate>", "</item>"]
     feed += ["</channel></rss>"]
     changed += _write_if_changed(ROOT / "feed.xml", "\n".join(feed) + "\n")
