@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:59:30.456303+03:00",
+ "generatedAt": "2026-12-21T02:12:29.232086+03:00",
  "source": "API-Football (خطة مجانية)",
  "matches": [
   {
@@ -467,8 +467,8 @@
   {
    "id": "x1647739",
    "utcDate": "2026-12-20T22:00:00+03:00",
-   "status": "PAUSED",
-   "statusDetail": 45,
+   "status": "FINISHED",
+   "statusDetail": 90,
    "competition": {
     "code": "CAFCC",
     "name": "كأس الكونفدرالية الأفريقية",
@@ -491,8 +491,74 @@
    },
    "score": {
     "fullTime": {
-     "home": 0,
-     "away": 0
+     "home": 2,
+     "away": 2
+    }
+   },
+   "source": "api-football"
+  },
+  {
+   "id": "x1603051",
+   "utcDate": "2026-12-21T17:45:00+03:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "SAU",
+    "name": "دوري روشن السعودي",
+    "leagueId": 307
+   },
+   "category": "saudi",
+   "round": "Regular Season - 9",
+   "venue": "Prince Faisal Bin Fahd Stadium",
+   "homeTeam": {
+    "id": "x10511",
+    "name": "Al Riyadh",
+    "shortName": "Al Riyadh",
+    "crest": "https://media.api-sports.io/football/teams/10511.png"
+   },
+   "awayTeam": {
+    "id": "x2932",
+    "name": "Al-Hilal Saudi FC",
+    "shortName": "Al-Hilal Saudi FC",
+    "crest": "https://media.api-sports.io/football/teams/2932.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "api-football"
+  },
+  {
+   "id": "x1603048",
+   "utcDate": "2026-12-21T20:00:00+03:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "SAU",
+    "name": "دوري روشن السعودي",
+    "leagueId": 307
+   },
+   "category": "saudi",
+   "round": "Regular Season - 9",
+   "venue": "Prince Abdullah Al-Faisal Sports City Stadium",
+   "homeTeam": {
+    "id": "x2938",
+    "name": "Al-Ittihad FC",
+    "shortName": "Al-Ittihad FC",
+    "crest": "https://media.api-sports.io/football/teams/2938.png"
+   },
+   "awayTeam": {
+    "id": "x2940",
+    "name": "Al Shabab",
+    "shortName": "Al Shabab",
+    "crest": "https://media.api-sports.io/football/teams/2940.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
     }
    },
    "source": "api-football"
