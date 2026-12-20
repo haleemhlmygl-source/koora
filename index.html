@@ -159,6 +159,10 @@
   .news-icon{width:38px;height:38px;border-radius:10px;flex-shrink:0;background:rgba(245,182,13,0.15);color:var(--gold-deep);display:flex;align-items:center;justify-content:center;font-size:1rem;}
   .news-item h4{font-size:.86rem;font-weight:700;margin-bottom:3px;color:var(--navy);}
   .news-item p{font-size:.76rem;color:var(--text-dim);line-height:1.6;}
+  .article-view{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:1.3rem;}
+  .article-view h1{font-size:1.25rem;font-weight:900;color:var(--navy);line-height:1.6;margin-bottom:.6rem;}
+  .article-view .article-body p{font-size:.92rem;line-height:2;margin-bottom:1rem;color:var(--text);}
+  .article-back{color:var(--navy);font-weight:700;font-size:.82rem;text-decoration:none;display:inline-block;margin-bottom:1rem;}
 
   .empty{text-align:center;color:var(--text-dim);padding:2rem 1rem;font-size:.88rem;display:flex;flex-direction:column;align-items:center;gap:8px;}
   .empty i{font-size:1.3rem;color:var(--gold-deep);}
@@ -460,7 +464,7 @@ async function checkFollowedGoals(){
 
 const routes = {
   home: renderHome, matches: renderMatches, standings: renderStandings, team: renderTeam,
-  following: renderFollowing, frequencies: renderFrequencies,
+  following: renderFollowing, frequencies: renderFrequencies, article: renderArticle,
   players: renderPlayers, player: renderPlayerProfile
 };
 
@@ -526,40 +530,58 @@ async function renderHome(){
 }
 
 const CAT_NAMES = {egypt:'مصر', saudi:'السعودية', arab:'عربي', africa:'أفريقيا', europe:'أوروبا'};
+async function loadInternalArticles(){
+  const [gen, manual] = await Promise.all([
+    fetch('data/news.json', {cache:'no-cache'}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})),
+    fetch('data/articles.json', {cache:'no-cache'}).then(r=>r.ok?r.json():{articles:[]}).catch(()=>({articles:[]})),
+  ]);
+  const generated = (gen.items || []).filter(i => i.generated && i.id);
+  const archive = (manual.articles || []).map(a => ({...a, publishedAt: a.publishedAt || a.date}));
+  const all = [...generated, ...archive]
+    .sort((a,b) => String(b.publishedAt||'').localeCompare(String(a.publishedAt||'')));
+  return {all, generatedAt: gen.generatedAt || null};
+}
+function articleHref(a){
+  return a.generated && a.id ? `#/article/${encodeURIComponent(a.id)}` : a.url;
+}
 async function loadHomeNews(){
   const box = document.getElementById('homeNews');
   if(!box) return;
   try{
-    const res = await fetch('data/news.json', {cache:'no-cache'});
-    if(!res.ok) throw new Error(res.status);
-    const data = await res.json();
-    const items = (data.items || []).slice(0, 4);
+    const {all, generatedAt} = await loadInternalArticles();
+    const items = all.slice(0, 4);
     if(!items.length) throw new Error('empty');
     box.innerHTML = items.map(i => `
-      <a class="news-item" href="${esc(i.url)}" target="_blank" rel="noopener">
+      <a class="news-item" href="${esc(articleHref(i))}">
         <div class="news-icon"><i class="fa-solid fa-newspaper"></i></div>
         <div>
           <h4>${esc(i.title)}</h4>
           ${i.excerpt ? `<p>${esc(i.excerpt)}</p>` : ''}
-          <div class="news-meta"><span class="src-tag">${esc(i.source)}</span>${esc(CAT_NAMES[i.category]||'')} · ${esc(fmtDateTimeAr(i.publishedAt))} بتوقيت الرياض</div>
+          <div class="news-meta"><span class="src-tag">GoalZone | نبض الملاعب</span>${esc(CAT_NAMES[i.category]||'')} · ${esc(fmtDateTimeAr(i.publishedAt))} بتوقيت الرياض</div>
         </div>
       </a>`).join('') +
-      `<div class="news-meta" style="margin-top:.6rem;">آخر تحديث للأخبار: ${esc(fmtDateTimeAr(data.generatedAt))} بتوقيت الرياض · اضغط الخبر لقراءته كاملًا عند المصدر</div>`;
+      `<div class="news-meta" style="margin-top:.6rem;">أخبار GoalZone الأصلية من بيانات المباريات والترتيب${generatedAt ? ` · آخر تحديث: ${esc(fmtDateTimeAr(generatedAt))} بتوقيت الرياض` : ''}</div>`;
   }catch(e){
-    // بديل: أحدث مقالات GoalZone المحلية
-    try{
-      const res = await fetch('data/articles.json', {cache:'no-cache'});
-      const data = await res.json();
-      box.innerHTML = (data.articles || []).slice(0, 3).map(a => `
-        <a class="news-item" href="${esc(a.url)}">
-          <div class="news-icon"><i class="fa-solid fa-newspaper"></i></div>
-          <div><h4>${esc(a.title)}</h4><p>${esc(a.excerpt)}</p>
-          <div class="news-meta"><span class="src-tag">GoalZone</span>${esc(fmtDateAr(a.date))}</div></div>
-        </a>`).join('');
-    }catch(e2){
-      box.innerHTML = `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> تعذر تحميل الأخبار الآن</div>`;
-    }
+    box.innerHTML = `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> تعذر تحميل الأخبار الآن</div>`;
   }
+}
+async function renderArticle(id){
+  app.innerHTML = `<div class="empty"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري تحميل المقال</div>`;
+  const {all} = await loadInternalArticles();
+  const a = all.find(x => x.id === decodeURIComponent(id || ''));
+  if(!a){
+    app.innerHTML = `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> المقال غير موجود<a class="article-back" href="news/index.html">عودة إلى الأخبار ←</a></div>`;
+    return;
+  }
+  document.title = `${a.title} | GoalZone`;
+  const paragraphs = Array.isArray(a.body) && a.body.length ? a.body : [a.excerpt || ''];
+  app.innerHTML = `
+    <a class="article-back" href="news/index.html">← كل الأخبار</a>
+    <article class="article-view">
+      <h1>${esc(a.title)}</h1>
+      <div class="news-meta" style="margin-bottom:1rem;"><span class="src-tag">GoalZone | نبض الملاعب</span>${esc(CAT_NAMES[a.category]||'')} · ${esc(fmtDateTimeAr(a.publishedAt))} بتوقيت الرياض</div>
+      <div class="article-body">${paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}</div>
+    </article>`;
 }
 
 // معيار المباراة المميزة: مباشرة أولًا، ثم أقرب قادمة، ثم أحدث منتهية؛

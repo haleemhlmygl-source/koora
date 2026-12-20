@@ -71,7 +71,7 @@
   <a href="../index.html" class="back">← الرئيسية</a>
   <h1>أخبار كرة القدم</h1>
 
-  <h2 class="section-head">آخر الأخبار — تحديث تلقائي كل ساعة</h2>
+  <h2 class="section-head">أخبار GoalZone — تحديث تلقائي كل ساعة</h2>
   <div class="chips" id="newsChips">
     <button class="chip active" data-cat="all">الكل</button>
     <button class="chip" data-cat="egypt">مصر</button>
@@ -203,7 +203,8 @@
   </script>
 
   <script>
-    // آخر الأخبار من data/news.json (تولّده GitHub Actions كل ساعة من RSS)
+    // أخبار GoalZone الداخلية من data/news.json (مقالات أصلية مولّدة من
+    // بيانات المباريات والترتيب كل ساعة؛ القراءة داخل الموقع نفسه).
     const CAT_NAMES = {egypt:'مصر', saudi:'السعودية', arab:'عربي', africa:'أفريقيا', europe:'أوروبا'};
     let liveItems = [];
     function esc(t){ const d=document.createElement('div'); d.textContent=t||''; return d.innerHTML; }
@@ -217,23 +218,24 @@
       const list = liveItems.filter(i => cat==='all' || i.category===cat ||
         (cat==='arab' && (i.category==='egypt' || i.category==='saudi'))).slice(0, 20);
       box.innerHTML = list.length ? list.map(i => `
-        <a href="${esc(i.url)}" target="_blank" rel="noopener" class="article-card">
-          <span class="date"><span class="src-tag">${esc(i.source)}</span>${esc(CAT_NAMES[i.category]||'')} · ${esc(fmtDate(i.publishedAt))}</span>
+        <a href="../index.html#/article/${encodeURIComponent(i.id)}" class="article-card">
+          <span class="date"><span class="src-tag">GoalZone | نبض الملاعب</span>${esc(CAT_NAMES[i.category]||'')} · ${esc(fmtDate(i.publishedAt))}</span>
           <h2>${esc(i.title)}</h2>
           ${i.excerpt ? `<p>${esc(i.excerpt)}</p>` : ''}
         </a>`).join('')
-        : '<div class="article-card"><p>لا توجد أخبار في هذا التصنيف حاليًا.</p></div>';
+        : '<div class="article-card"><p>لا توجد أخبار GoalZone في هذا التصنيف حاليًا.</p></div>';
     }
     fetch('../data/news.json', {cache:'no-cache'})
       .then(r => { if(!r.ok) throw new Error(r.status); return r.json(); })
       .then(data => {
-        liveItems = data.items || [];
+        liveItems = (data.items || []).filter(i => i.generated && i.id);
         document.getElementById('liveMeta').textContent =
-          'آخر تحديث: ' + fmtDate(data.generatedAt) + ' · العناوين والمقتطفات من مصادرها، واضغط الخبر لقراءته كاملًا عند المصدر.';
+          'مقالات أصلية من GoalZone | نبض الملاعب، مولّدة من بيانات المباريات والترتيب وتُقرأ كاملة داخل الموقع.' +
+          (data.generatedAt ? ' آخر تحديث: ' + fmtDate(data.generatedAt) + '.' : '');
         renderLive('all');
       })
       .catch(() => {
-        document.getElementById('liveMeta').textContent = 'تعذر تحميل آخر الأخبار الآن، جرّب تحديث الصفحة.';
+        document.getElementById('liveMeta').textContent = 'تعذر تحميل أخبار GoalZone الآن، جرّب تحديث الصفحة.';
       });
     document.getElementById('newsChips').addEventListener('click', (e) => {
       const btn = e.target.closest('.chip'); if(!btn) return;
