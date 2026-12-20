@@ -11,7 +11,10 @@
 <meta property="og:title" content="أخبار كرة القدم | GoalZone">
 <meta property="og:description" content="آخر أخبار وتحليلات كرة القدم العربية والعالمية">
 <meta property="og:image" content="https://haleemhlmygl-source.github.io/koora/og-image.png">
-<meta property="og:url" content="https://haleemhlmygl-source.github.io/koora/news/index.html">
+<meta property="og:url" content="https://haleemhlmygl-source.github.io/koora/news/">
+<link rel="canonical" href="https://haleemhlmygl-source.github.io/koora/news/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="alternate" type="application/rss+xml" title="أخبار GoalZone" href="https://haleemhlmygl-source.github.io/koora/feed.xml">
 <meta property="og:locale" content="ar_AR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://haleemhlmygl-source.github.io/koora/og-image.png">
@@ -265,7 +268,7 @@
       const list = liveItems.filter(i => cat==='all' || i.category===cat ||
         (cat==='arab' && (i.category==='egypt' || i.category==='saudi'))).slice(0, 20);
       box.innerHTML = list.length ? list.map(i => `
-        <a href="../index.html#/article/${encodeURIComponent(i.id)}" class="article-card" data-cat="${esc(i.category||'')}">
+        <a href="${encodeURIComponent(i.id)}/" class="article-card" data-cat="${esc(i.category||'')}">
           <span class="date"><span class="src-tag">GoalZone | نبض الملاعب</span>${esc(CAT_NAMES[i.category]||'')} · ${esc(fmtDate(i.publishedAt))}</span>
           <h2>${esc(i.title)}</h2>
           ${i.excerpt ? `<p>${esc(i.excerpt)}</p>` : ''}

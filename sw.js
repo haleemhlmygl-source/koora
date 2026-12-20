@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v4';
+const CACHE_VERSION = 'v5';
 const CACHE_NAME = `goalzone-${CACHE_VERSION}`;
 const SHELL_FILES = ['./', './index.html', './manifest.json'];
 
