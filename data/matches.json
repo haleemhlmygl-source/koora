@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:36:46.734298+03:00",
+ "generatedAt": "2026-12-20T22:59:30.456303+03:00",
  "source": "API-Football (خطة مجانية)",
  "matches": [
   {
@@ -467,8 +467,8 @@
   {
    "id": "x1647739",
    "utcDate": "2026-12-20T22:00:00+03:00",
-   "status": "TIMED",
-   "statusDetail": null,
+   "status": "PAUSED",
+   "statusDetail": 45,
    "competition": {
     "code": "CAFCC",
     "name": "كأس الكونفدرالية الأفريقية",
@@ -491,8 +491,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "source": "api-football"

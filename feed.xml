@@ -1,42 +1,200 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<atom:link href="https://haleemhlmygl-source.github.io/koora/feed.xml" rel="self" type="application/rss+xml"/>
 <title>GoalZone | نبض الملاعب — أخبار كرة القدم</title>
 <link>https://haleemhlmygl-source.github.io/koora/news/</link>
 <description>أخبار كرة القدم العربية والأفريقية والأوروبية بأسلوب GoalZone</description>
 <language>ar</language>
 <item>
-<title>مواعيد مباريات أوروبا القادمة بتوقيت الرياض</title>
+<title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Deportivo ضد ريال مدريد وأبرز المواجهات</title>
 <link>https://haleemhlmygl-source.github.io/koora/news/fixtures-europe-2026-12-20/</link>
 <guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/fixtures-europe-2026-12-20/</guid>
 <description>تتواصل منافسات أوروبا بمباريات مرتقبة، ويرصد لكم GoalZone أبرز المواعيد بتوقيت الرياض.</description>
-<pubDate>Sun, 20 Dec 2026 21:36:37 +0300</pubDate>
+<category>أوروبا</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>نتائج مباريات أوروبا اليوم الأحد 20 ديسمبر 2026: 19 مباراة و58 هدفًا</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/results-europe-2026-12-20/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/results-europe-2026-12-20/</guid>
+<description>شهدت ملاعب أوروبا اليوم 19 مباراة منتهية سُجل خلالها 58 هدفًا، ويرصد لكم GoalZone أبرز ما انتهت إليه المواجهات.</description>
+<category>أوروبا</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>نتائج المباريات المباشرة الآن: Amadora ضد Marítimo، Schalke ضد M&#x27;gladbach</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/live-2026-12-20/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/live-2026-12-20/</guid>
+<description>تُقام الآن مباريات مباشرة يرصدها GoalZone لحظة بلحظة:</description>
+<category>أوروبا</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/standings-bl1-2026-12-20/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/standings-bl1-2026-12-20/</guid>
+<description>يتصدر باير ليفركوزن جدول الدوري الألماني برصيد 31 نقطة من 14 مباراة، متقدمًا بفارق 1 نقطة عن أقرب ملاحقيه Freiburg صاحب 30 نقطة.</description>
+<category>أوروبا</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>نتائج مباريات أوروبا أمس السبت 19 ديسمبر 2026: 33 مباراة و104 هدفًا</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/results-europe-2026-12-19/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/results-europe-2026-12-19/</guid>
+<description>شهدت ملاعب أوروبا أمس 33 مباراة منتهية سُجل خلالها 104 هدفًا، ويرصد لكم GoalZone أبرز ما انتهت إليه المواجهات.</description>
+<category>أوروبا</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>Al Ahli Tripoli يكتسح Durban City 5-0 في كأس الكونفدرالية الأفريقية</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/headline-2026-12-19/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/headline-2026-12-19/</guid>
+<description>حقق Al Ahli Tripoli فوزًا عريضًا على Durban City بنتيجة 5-0 في كأس الكونفدرالية الأفريقية، في واحدة من أبرز نتائج السبت 19 ديسمبر 2026.</description>
+<category>أفريقيا</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/standings-sa-2026-12-20/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/standings-sa-2026-12-20/</guid>
+<description>يتصدر لاتسيو جدول الدوري الإيطالي برصيد 42 نقطة من 16 مباراة، متقدمًا بفارق 5 نقطة عن أقرب ملاحقيه إنتر ميلان صاحب 37 نقطة.</description>
+<category>أوروبا</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/standings-fl1-2026-12-20/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/standings-fl1-2026-12-20/</guid>
+<description>يتصدر باريس سان جيرمان جدول الدوري الفرنسي برصيد 35 نقطة من 14 مباراة، متقدمًا بفارق 8 نقطة عن أقرب ملاحقيه مارسيليا صاحب 27 نقطة.</description>
+<category>أوروبا</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>نتائج مباريات أفريقيا أمس السبت 19 ديسمبر 2026: 8 مباراة و19 هدفًا</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/results-africa-2026-12-19/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/results-africa-2026-12-19/</guid>
+<description>شهدت ملاعب أفريقيا أمس 8 مباراة منتهية سُجل خلالها 19 هدفًا، ويرصد لكم GoalZone أبرز ما انتهت إليه المواجهات.</description>
+<category>أفريقيا</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>نتائج مباريات أفريقيا اليوم الأحد 20 ديسمبر 2026: 4 مباراة و10 هدفًا</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/results-africa-2026-12-20/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/results-africa-2026-12-20/</guid>
+<description>شهدت ملاعب أفريقيا اليوم 4 مباراة منتهية سُجل خلالها 10 هدفًا، ويرصد لكم GoalZone أبرز ما انتهت إليه المواجهات.</description>
+<category>أفريقيا</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>نتائج مباريات السعودية أمس السبت 19 ديسمبر 2026: 1 مباراة و2 هدفًا</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/results-saudi-2026-12-19/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/results-saudi-2026-12-19/</guid>
+<description>شهدت ملاعب السعودية أمس 1 مباراة منتهية سُجل خلالها 2 هدفًا، ويرصد لكم GoalZone أبرز ما انتهت إليه المواجهات.</description>
+<category>السعودية</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>نتائج مباريات السعودية اليوم الأحد 20 ديسمبر 2026: 1 مباراة و2 هدفًا</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/results-saudi-2026-12-20/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/results-saudi-2026-12-20/</guid>
+<description>شهدت ملاعب السعودية اليوم 1 مباراة منتهية سُجل خلالها 2 هدفًا، ويرصد لكم GoalZone أبرز ما انتهت إليه المواجهات.</description>
+<category>السعودية</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>مواعيد مباريات أفريقيا اليوم بتوقيت الرياض: USM Alger ضد CS Sfaxien وأبرز المواجهات</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/fixtures-africa-2026-12-20/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/fixtures-africa-2026-12-20/</guid>
+<description>تتواصل منافسات أفريقيا بمباريات مرتقبة، ويرصد لكم GoalZone أبرز المواعيد بتوقيت الرياض.</description>
+<category>أفريقيا</category>
+<pubDate>Sun, 20 Dec 2026 22:59:20 +0300</pubDate>
+</item>
+<item>
+<title>&quot;استخدم ألفاظًا نابية&quot;، فرديناند يفتح النار على ثنائي مانشستر يونايتد بعد صدمة أرسنال</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/news-24d552af0e26da05/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-24d552af0e26da05/</guid>
+<description>شنّ ريو فرديناند، أسطورة مانشستر يونايتد، هجومًا حادًا على فريقه السابق، مستخدمًا ألفاظًا نابية للتعبير عن غضبه من الأداء الدفاعي، بعدما استقبل الفريق الهدف الثاني ضد أرسنال، في…</description>
+<category>أوروبا</category>
+<pubDate>Sun, 20 Dec 2026 22:58:07 +0300</pubDate>
+</item>
+<item>
+<title>ترتيب مجموعة الأهلى بالكونفدرالية بعد الفوز على الرجاء المغربى</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/news-3f1dd3bc50a6f311/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-3f1dd3bc50a6f311/</guid>
+<description>تصدّر فريق الأهلي جدول ترتيب مجموعته في كأس الكونفدرالية الأفريقية، بعد فوزه على الرجاء المغربي مساء اليوم الأحد.</description>
+<category>أفريقيا</category>
+<pubDate>Sun, 20 Dec 2026 22:56:00 +0300</pubDate>
+</item>
+<item>
+<title>بوتشيتينو: اليونايتد لا زال حيًا.. وكنا أفضل من آرسنال</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/news-4c74025b2238ea07/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-4c74025b2238ea07/</guid>
+<description>تذيل مانشستر يونايتد، جدول ترتيب الدوري الإنجليزي الممتاز، بعد خسارته ضد مضيفه آرسنال، بنتيجة 2-3 مساء الأحد، على ملعب الإمارات.</description>
+<category>أوروبا</category>
+<pubDate>Sun, 20 Dec 2026 22:51:15 +0300</pubDate>
+</item>
+<item>
+<title>نجم السيتي السابق: آرسنال لم يحترم مانشستر يونايتد.. ولا أستطيع استيعاب ما حدث!</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/news-9fbe2942dc9a2791/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-9fbe2942dc9a2791/</guid>
+<description>وجّه ميكا ريتشاردز، نجم مانشستر سيتي السابق، انتقادات لاذعة إلى آرسنال رغم فوزه المثير على مانشستر يونايتد، معتبرًا أن لاعبي الفريق اللندني افتقدوا الاحترام الكافي لمنافسهم، بعدما…</description>
+<category>أوروبا</category>
+<pubDate>Sun, 20 Dec 2026 22:48:58 +0300</pubDate>
+</item>
+<item>
+<title>حقيقة إصابة كريستيانو رونالدو.. هل يغيب عن نهائي السوبر السعودي؟</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/news-d17e4be2819c2ef1/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-d17e4be2819c2ef1/</guid>
+<description>أثار كريستيانو رونالدو قلق جماهير النصر عقب مباراة الخلود في نصف نهائي كأس السوبر السعودي 2026، بعدما غادر أرضية الملعب فور إطلاق صافرة النهاية، وسط تساؤلات بشأن حالته البدنية…</description>
+<category>السعودية</category>
+<pubDate>Sun, 20 Dec 2026 22:48:29 +0300</pubDate>
+</item>
+<item>
+<title>بوتشيتينو بعد الخسارة من أرسنال: مانشستر يونايتد لن يهبط</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/news-ac766ab3a548a805/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-ac766ab3a548a805/</guid>
+<description>رفض ماوريسيو بوتشيتينو، المدرب لفريق مانشستر يونايتد، الاستسلام للتشاؤم عقب الخسارة ضد أرسنال بنتيجة 3-2، في المباراة التي جمعتهما على ملعب الإمارات، في إطار الدوري الإنجليزي…</description>
+<category>أوروبا</category>
+<pubDate>Sun, 20 Dec 2026 22:48:00 +0300</pubDate>
+</item>
+<item>
+<title>مصدر: اتحاد الكرة يوافق على دعم أندية القسم الثالث ماليا</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/news-ee037afafa1a80a2/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-ee037afafa1a80a2/</guid>
+<description>قال مصدر إن اتحاد الكرة وافق على دعم أندية القسم الثالث ماليًا، بعد الجلسة التي عقدها المهندس هاني أبو ريدة رئيس الاتحاد مع مندوبي الأندية عقب انتهاء الجمعية العمومية.</description>
+<category>مصر</category>
+<pubDate>Sun, 20 Dec 2026 22:30:00 +0300</pubDate>
+</item>
+<item>
+<title>سامي قمصان: جمهور الأهلي صاحب الفضل الأول.. واستعادة روح الدقيقة الأخيرة مكسب</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/news-ba48f41196c7e4ff/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-ba48f41196c7e4ff/</guid>
+<description>أعرب سامي قمصان، المدرب للفريق الأول لكرة القدم بالنادي الأهلي، عن سعادته البالغة بالفوز الذي حققه فريقه على حساب الرجاء المغربي بنتيجة (3-1) سامي قمصان: جمهور الأهلي صاحب الفضل…</description>
+<category>مصر</category>
+<pubDate>Sun, 20 Dec 2026 22:23:00 +0300</pubDate>
+</item>
+<item>
+<title>هانى حسين يفوز بعضوية المكتب التنفيذى للاتحاد الأفريقى للقوس والسهم في نيروبى</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/news-137dfbc9a18fd077/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-137dfbc9a18fd077/</guid>
+<description>فاز العميد هاني حسين، رئيس الاتحاد المصري للقوس والسهم، بعضوية المكتب التنفيذي للاتحاد الأفريقي للقوس والسهم، في اجتماع الجمعية العمومية العادية للاتحاد، الذي أقيم بالعاصمة…</description>
+<category>مصر</category>
+<pubDate>Sun, 20 Dec 2026 22:15:00 +0300</pubDate>
+</item>
+<item>
+<title>رسالة مبطنة من بوستيكوجلو قبل نهائي الأهلي.. ويكشف موقف ثنائي النصر!</title>
+<link>https://haleemhlmygl-source.github.io/koora/news/news-e9bf97111a0c72a9/</link>
+<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-e9bf97111a0c72a9/</guid>
+<description>لم يخرج أنجي بوستيكوجلو، مدرب النصر، من مباراة الخلود ببطاقة التأهل إلى نهائي كأس السوبر السعودي فقط، بل حملت تصريحاته عقب الانتصار رسائل مهمة قبل الصدام المرتقب ضد الأهلي، خاصة…</description>
+<category>السعودية</category>
+<pubDate>Sun, 20 Dec 2026 22:11:23 +0300</pubDate>
 </item>
 <item>
 <title>صراع صدارة الدوري الإنجليزي: أرسنال في القمة بفارق 6 نقطة</title>
 <link>https://haleemhlmygl-source.github.io/koora/news/standings-pl-2026-12-20/</link>
 <guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/standings-pl-2026-12-20/</guid>
 <description>يتصدر أرسنال جدول الدوري الإنجليزي برصيد 37 نقطة من 16 مباراة، متقدمًا بفارق 6 نقطة عن أقرب ملاحقيه مانشستر سيتي صاحب 31 نقطة.</description>
-<pubDate>Sun, 20 Dec 2026 21:36:37 +0300</pubDate>
-</item>
-<item>
-<title>حصاد نتائج أوروبا اليوم: 16 مباراة و53 هدفًا</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/results-europe-2026-12-20/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/results-europe-2026-12-20/</guid>
-<description>شهدت ملاعب أوروبا اليوم 16 مباراة منتهية سُجل خلالها 53 هدفًا، ويرصد لكم GoalZone أبرز ما انتهت إليه المواجهات.</description>
-<pubDate>Sun, 20 Dec 2026 21:36:37 +0300</pubDate>
-</item>
-<item>
-<title>نتائج مباشرة الآن على GoalZone</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/live-2026-12-20/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/live-2026-12-20/</guid>
-<description>تُقام الآن مباريات مباشرة يرصدها GoalZone لحظة بلحظة:</description>
-<pubDate>Sun, 20 Dec 2026 21:36:37 +0300</pubDate>
-</item>
-<item>
-<title>صراع صدارة الدوري الألماني: باير ليفركوزن في القمة بفارق 1 نقطة</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/standings-bl1-2026-12-20/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/standings-bl1-2026-12-20/</guid>
-<description>يتصدر باير ليفركوزن جدول الدوري الألماني برصيد 31 نقطة من 14 مباراة، متقدمًا بفارق 1 نقطة عن أقرب ملاحقيه Freiburg صاحب 30 نقطة.</description>
+<category>أوروبا</category>
 <pubDate>Sun, 20 Dec 2026 21:36:37 +0300</pubDate>
 </item>
 <item>
@@ -44,6 +202,7 @@
 <link>https://haleemhlmygl-source.github.io/koora/news/headline-2026-12-20/</link>
 <guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/headline-2026-12-20/</guid>
 <description>حقق Hoffenheim فوزًا عريضًا على Union Berlin بنتيجة 5-1 في الدوري الألماني، في واحدة من أبرز نتائج الأحد 20 ديسمبر 2026.</description>
+<category>أوروبا</category>
 <pubDate>Sun, 20 Dec 2026 21:36:37 +0300</pubDate>
 </item>
 <item>
@@ -51,6 +210,7 @@
 <link>https://haleemhlmygl-source.github.io/koora/news/news-e8205685273cbf7c/</link>
 <guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-e8205685273cbf7c/</guid>
 <description>حسم آرسنال مواجهته ضد مانشستر يونايتد بنتيجة 3-2، في مباراة مشوقة احتضنها ملعب الإمارات، اليوم الأحد، حيث شهدت خمسة أهداف وتقلبات في النتيجة، إلى جانب جدل تحكيمي بسبب ركلة الجزاء…</description>
+<category>أوروبا</category>
 <pubDate>Sun, 20 Dec 2026 21:28:42 +0300</pubDate>
 </item>
 <item>
@@ -58,6 +218,7 @@
 <link>https://haleemhlmygl-source.github.io/koora/news/news-f16249550f38604d/</link>
 <guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-f16249550f38604d/</guid>
 <description>سجّل فريق أرسنال فوزا مهمًا ضد منافسه مانشستر يونايتد بنتيجة 3-2 في المباراة التى جمعت الفريقين مساء اليوم، الأحد في قمة الجولة الـ16 من عمر الدوري الإنجليزي.</description>
+<category>أوروبا</category>
 <pubDate>Sun, 20 Dec 2026 21:28:00 +0300</pubDate>
 </item>
 <item>
@@ -65,6 +226,7 @@
 <link>https://haleemhlmygl-source.github.io/koora/news/news-8571e0a1fa549049/</link>
 <guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-8571e0a1fa549049/</guid>
 <description>أطلق النرويجي، إيرلينج، هالاند، مهاجم مانشستر سيتي، تعليقا مثيرا على ركلة الجزاء الجدلية، التي حصل عليها مانشستر يونايتد، في مباراة آرسنال الليلة.</description>
+<category>أوروبا</category>
 <pubDate>Sun, 20 Dec 2026 21:27:39 +0300</pubDate>
 </item>
 <item>
@@ -72,6 +234,7 @@
 <link>https://haleemhlmygl-source.github.io/koora/news/news-445b26c0aee54891/</link>
 <guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-445b26c0aee54891/</guid>
 <description>سجّل الأهلي فوزًا مثيرًا على حساب منافسه الرجاء المغربي، بثلاثة أهداف مقابل هدف، في مباراة حبست الأنفاس حتى الدقائق الأخيرة، مساء الأحد، على استاد القاهرة الدولي، في إطار الجولة…</description>
+<category>أفريقيا</category>
 <pubDate>Sun, 20 Dec 2026 21:22:13 +0300</pubDate>
 </item>
 <item>
@@ -79,139 +242,7 @@
 <link>https://haleemhlmygl-source.github.io/koora/news/news-b5149d9d120f824c/</link>
 <guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-b5149d9d120f824c/</guid>
 <description>ضرب النصر موعدًا جديدًا مع الأهلي في نهائي كأس السوبر السعودي، بعدما حسم بطاقة التأهل على حساب الخلود، ليصبح الفريق النصراوي ضد فرصة جديدة للثأر من منافسه، في مباراة تعيد إلى…</description>
+<category>السعودية</category>
 <pubDate>Sun, 20 Dec 2026 21:05:07 +0300</pubDate>
-</item>
-<item>
-<title>الأهلي يخطف فوزا قاتلا على الرجاء المغربي 3-1 ويحقق العلامة الكاملة بالكونفدرالية</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-8df8ba3dbd89be43/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-8df8ba3dbd89be43/</guid>
-<description>خطف فريق الأهلي فوزاً قاتلاً عل الرجاء المغربي بنتيجة 3-1، في المباراة التي جمعتهما مساء اليوم، الأحد، على استاد القاهرة الدولي، في إطار الجولة الثالثة من دور المجموعات ببطولة كأس…</description>
-<pubDate>Sun, 20 Dec 2026 21:05:00 +0300</pubDate>
-</item>
-<item>
-<title>النصر يتغلب على الخلود ويتأهل لمواجهة الأهلي في نهائي السوبر السعودي</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-537065cee31e9033/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-537065cee31e9033/</guid>
-<description>حجز فريق النصر مقعده في نهائي كأس السوبر السعودي للموسم الرياضي 2026-2027، بعدما سجّل فوزًا مستحقًا على نظيره الخلود بهدفين دون مقابل، في المباراة التي جمعتهما مساء اليوم الأحد.</description>
-<pubDate>Sun, 20 Dec 2026 21:03:00 +0300</pubDate>
-</item>
-<item>
-<title>عمر الساعى يسجل ثالث أهداف الأهلى في شباك الرجاء المغربى بالدقيقة 97</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-dce7aa036095a8c9/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-dce7aa036095a8c9/</guid>
-<description>أحرز عمر الساعي لاعب الأهلي هدف فريقه الثالث في مرمى الرجاء المغربي، في الدقيقة السادسة من الوقت بدل الضائع في المباراة التي تجمعهما حاليا.</description>
-<pubDate>Sun, 20 Dec 2026 21:02:00 +0300</pubDate>
-</item>
-<item>
-<title>في قلب القاهرة.. لفتة إنسانية رائعة من جماهير الرجاء تجاه المشجع الراحل آدم الوحداني</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-cb344145f7043e8a/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-cb344145f7043e8a/</guid>
-<description>قامت جماهير &quot;الكورفا سود&quot; التابعة لنادي الرجاء الرياضي المغربي، بلفتة إنسانية رائعة، في مباراة الأهلي المصري، اليوم الأحد.</description>
-<pubDate>Sun, 20 Dec 2026 21:00:25 +0300</pubDate>
-</item>
-<item>
-<title>أورلاندو بايرتس يتغلب على كولومب سبورتيف دوري أبطال أفريقيا</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-7250c571fca7bcb8/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-7250c571fca7bcb8/</guid>
-<description>شهدت مباريات الجولة الثالثة من دور المجموعات ببطولة دوري أبطال أفريقيا، اليوم الأحد، انتصارين مهمين، بعدما سجّل أورلاندو بايرتس الجنوب أفريقي فوزًا خارج ملعبه على كولومب سبورتيف…</description>
-<pubDate>Sun, 20 Dec 2026 20:59:00 +0300</pubDate>
-</item>
-<item>
-<title>صراع صدارة الدوري الإسباني: برشلونة في القمة بفارق 11 نقطة</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/standings-pd-2026-12-20/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/standings-pd-2026-12-20/</guid>
-<description>يتصدر برشلونة جدول الدوري الإسباني برصيد 51 نقطة من 18 مباراة، متقدمًا بفارق 11 نقطة عن أقرب ملاحقيه ريال مدريد صاحب 40 نقطة.</description>
-<pubDate>Sun, 20 Dec 2026 19:04:59 +0300</pubDate>
-</item>
-<item>
-<title>بث مباشر.. مباراة الأهلي والرجاء المغربي بإستاد القاهرة في الكونفدرالية</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-f34df50425b799b7/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-f34df50425b799b7/</guid>
-<description>يقدم &quot; &quot; بث مباشر لمباراة الأهلي والرجاء المغربي المُقامة حالياً باستاد القاهرة الدولي، في إطار الجولة الثالثة من دور المجموعات ببطولة كأس الكونفدرالية الأفريقية.</description>
-<pubDate>Sun, 20 Dec 2026 19:04:00 +0300</pubDate>
-</item>
-<item>
-<title>الأهلى يخسر ضد بطل إيران ويحصد رابع العالم للكرة الطائرة</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-9e5ce75aceabe2a7/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-9e5ce75aceabe2a7/</guid>
-<description>خسر فريق رجال الكرة الطائرة بالنادي الأهلي ضد فولاد سيرجان الإيراني بنتيجة 3-2، في مباراة تحديد الميدالية البرونزية لبطولة كأس العالم للأندية للكرة الطائرة.</description>
-<pubDate>Sun, 20 Dec 2026 19:00:00 +0300</pubDate>
-</item>
-<item>
-<title>انطلاق مباراة الأهلى والرجاء المغربى باستاد القاهرة في الكونفدرالية</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-9a3c2fae1b83a30e/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-9a3c2fae1b83a30e/</guid>
-<description>انطلقت منذ قليل مباراة الأهلي والرجاء المغربي باستاد القاهرة الدولي، في إطار الجولة الثالثة من دور المجموعات ببطولة كأس الكونفدرالية الأفريقية.</description>
-<pubDate>Sun, 20 Dec 2026 19:00:00 +0300</pubDate>
-</item>
-<item>
-<title>توهج مغاربي.. حارث وجويري يمنحان مارسيليا انتصارًا كاسحًا في كأس فرنسا</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-057217b01d881dec/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-057217b01d881dec/</guid>
-<description>سجّل أولمبيك مارسيليا فوزاً كبيراً على مضيفه كاستانيه بنتيجة 5-0، اليوم الأحد، في إطار دور الـ64 من بطولة كأس فرنسا، ليحجز مقعده في دور الـ32، بعدما شهدت المباراة تألق الجزائري…</description>
-<pubDate>Sun, 20 Dec 2026 18:59:28 +0300</pubDate>
-</item>
-<item>
-<title>معتمد جمال يواصل تطوير أداء الزمالك وعلاج السلبيات قبل المباريات القادمة</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-7e3dbb0bc0eecc60/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-7e3dbb0bc0eecc60/</guid>
-<description>يواصل الطاقم التدريبي للفريق الأول لكرة القدم بنادي الزمالك، بقيادة معتمد جمال، العمل على تطوير أداء اللاعبين وعلاج السلبيات التي ظهرت في المباريات الأخيرة معتمد جمال يواصل تطوير…</description>
-<pubDate>Sun, 20 Dec 2026 18:55:00 +0300</pubDate>
-</item>
-<item>
-<title>&quot;إنه خلفك مباشرة&quot;، نيجريرا يطارد مورينيو قبل موقعة ريال مدريد الكتالونية</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-f7bd7b47f01e47c1/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-f7bd7b47f01e47c1/</guid>
-<description>تتجه الأنظار إلى مباراة ريال مدريد القادمة في كأس ملك إسبانيا، بعدما دخلت قضية نيجريرا على خط الاستعدادات للمباراة، إثر تصريحات ساخرة استحضرت الجدل التحكيمي المرتبط بالنادي…</description>
-<pubDate>Sun, 20 Dec 2026 18:50:34 +0300</pubDate>
-</item>
-<item>
-<title>بحضور ميسي وغياب الطعام والشراب.. الانتقادات تحاصر حفل زفاف دي بول</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-eb34ad74700022cb/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-eb34ad74700022cb/</guid>
-<description>تحول حفل زفاف الأرجنتيني رودريجو دي بول نجم إنتر ميامي الأمريكي وشريكته المغنية تيني ستوسيل إلى محور انتقادات واسعة في وسائل الإعلام الأرجنتينية، بعدما اشتكى عدد من الصحفيين…</description>
-<pubDate>Sun, 20 Dec 2026 18:47:33 +0300</pubDate>
-</item>
-<item>
-<title>كيف استقبلت جماهير الأهلي بدر بانون في &quot;ملعب الرعب&quot;؟</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-185b740a04bc1360/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-185b740a04bc1360/</guid>
-<description>لم تكن عودة بدر بانون إلى استاد القاهرة الدولي مجرد مباراة عادية بقميص الرجاء المغربي ضد الأهلي، بل حملت مشاعر خاصة وذكريات لا تُنسى للمدافع المغربي، الذي سبق أن دافع عن ألوان…</description>
-<pubDate>Sun, 20 Dec 2026 18:46:29 +0300</pubDate>
-</item>
-<item>
-<title>الثقة تتبخر.. بايرن ميونخ ينفد صبره على موسيالا</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-d4a40bd221253d25/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-d4a40bd221253d25/</guid>
-<description>بدأ مستقبل جمال موسيالا، يثير حالة من عدم اليقين داخل ناديه بايرن ميونخ، حيث يمر اللاعب حاليًا بفترة بالغة الصعوبة.</description>
-<pubDate>Sun, 20 Dec 2026 18:46:05 +0300</pubDate>
-</item>
-<item>
-<title>لماذا سيرفع جمهور ديبورتيفو لاكورونيا علم تركيا ضد جولر؟</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-8fe0fd79acb39a1d/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-8fe0fd79acb39a1d/</guid>
-<description>قد يتفاجأ أردا جولر، نجم ريال مدريد، عندما يخطو على أرض ملعب ريازور اليوم ويرى، بين مئات الأعلام الزرقاء والبيضاء، علمًا من بلاده تركيا.</description>
-<pubDate>Sun, 20 Dec 2026 18:41:44 +0300</pubDate>
-</item>
-<item>
-<title>تعديل موعد وملعب مباراة الزمالك ويانج أفريكانز في دوري أبطال أفريقيا</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-5e0c1d768f4f9319/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-5e0c1d768f4f9319/</guid>
-<description>أجرى الاتحاد الأفريقي لكرة القدم «كاف» تعديلًا على موعد وملعب مباراة فريق الزمالك ضد يانج أفريكانز التنزاني في الجولة الرابعة لمباريات دور المجموعات لبطولة دوري أبطال أفريقيا.</description>
-<pubDate>Sun, 20 Dec 2026 17:09:00 +0300</pubDate>
-</item>
-<item>
-<title>7 أخبار رياضية لا تفوتك اليوم</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-2e1c36927139cd8d/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-2e1c36927139cd8d/</guid>
-<description>شهدت الرياضة المصرية اليوم الأحد 20 ديسمبر 2026 العديد من الأخبار المهمة وأبرزها، أزمة الطيران الخاص تهدد رحلة الزمالك إلى تنزانيا.</description>
-<pubDate>Sun, 20 Dec 2026 17:05:00 +0300</pubDate>
-</item>
-<item>
-<title>7 انتصارات و13 هدفًا.. إنجازات معتمد جمال مع الزمالك في أفريقيا</title>
-<link>https://haleemhlmygl-source.github.io/koora/news/news-697ed1d33d61d329/</link>
-<guid isPermaLink="true">https://haleemhlmygl-source.github.io/koora/news/news-697ed1d33d61d329/</guid>
-<description>سجّل معتمد جمال، المدرب لفريق الزمالك، أرقامًا مميزة مع الفريق الأبيض في النسخة الحالية من بطولة دوري أبطال أفريقيا.</description>
-<pubDate>Sun, 20 Dec 2026 17:00:00 +0300</pubDate>
 </item>
 </channel></rss>
