@@ -4,8 +4,8 @@
   "description": "تابع نتائج المباريات والترتيب لحظة بلحظة",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#12100e",
-  "theme_color": "#12100e",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
   "orientation": "portrait",
   "icons": [
     {
