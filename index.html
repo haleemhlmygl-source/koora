@@ -560,7 +560,7 @@ async function loadHomeNews(){
           <div class="news-meta"><span class="src-tag">GoalZone | نبض الملاعب</span>${esc(CAT_NAMES[i.category]||'')} · ${esc(fmtDateTimeAr(i.publishedAt))} بتوقيت الرياض</div>
         </div>
       </a>`).join('') +
-      `<div class="news-meta" style="margin-top:.6rem;">أخبار GoalZone الأصلية من بيانات المباريات والترتيب${generatedAt ? ` · آخر تحديث: ${esc(fmtDateTimeAr(generatedAt))} بتوقيت الرياض` : ''}</div>`;
+      `<div class="news-meta" style="margin-top:.6rem;">أخبار GoalZone بأسلوبها الخاص، تُقرأ كاملة داخل الموقع${generatedAt ? ` · آخر تحديث: ${esc(fmtDateTimeAr(generatedAt))} بتوقيت الرياض` : ''}</div>`;
   }catch(e){
     box.innerHTML = `<div class="empty"><i class="fa-solid fa-triangle-exclamation"></i> تعذر تحميل الأخبار الآن</div>`;
   }
