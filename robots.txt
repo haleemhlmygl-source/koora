@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://haleemhlmygl-source.github.io/koora/sitemap.xml
-Sitemap: https://haleemhlmygl-source.github.io/koora/news-sitemap.xml
+Sitemap: https://nabdkoora.pages.dev/sitemap.xml
+Sitemap: https://nabdkoora.pages.dev/news-sitemap.xml
