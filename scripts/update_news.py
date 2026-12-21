@@ -43,7 +43,7 @@ SOURCE_NAME = "GoalZone | نبض الملاعب"
 MAX_GENERATED = 90
 MAX_REWRITTEN = 70
 MAX_NEW_REWRITTEN_PER_RUN = 10
-SITE_URL = "https://haleemhlmygl-source.github.io/koora"
+SITE_URL = "https://nabdkoora.pages.dev"
 OG_IMAGE = f"{SITE_URL}/og-image.png"
 
 COMP_AR = {
@@ -541,7 +541,7 @@ def rewrite_body(title, excerpt, category):
 def fetch_rss_items(source):
     req = urllib.request.Request(
         source["url"],
-        headers={"User-Agent": "GoalZone-NewsBot/1.0 (+https://haleemhlmygl-source.github.io/koora/)"},
+        headers={"User-Agent": "GoalZone-NewsBot/1.0 (+https://nabdkoora.pages.dev/)"},
     )
     with urllib.request.urlopen(req, timeout=30) as resp:
         raw = resp.read()

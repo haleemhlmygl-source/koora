@@ -2,7 +2,7 @@
 
 تطبيق ويب عربي لمتابعة مباريات وأخبار كرة القدم: مصر، السعودية، الكرة العربية،
 أفريقيا، وأوروبا. يُنشر على GitHub Pages:
-https://haleemhlmygl-source.github.io/koora/
+https://nabdkoora.pages.dev/
 
 ## التحديث التلقائي
 
@@ -86,7 +86,7 @@ API_FOOTBALL_KEY=... python3 scripts/update_matches.py
   (أخبار آخر يومين) و`feed.xml` و`robots.txt`.
 - الموقع مسجل ومتحقق منه في Google Search Console. لإرسال الخرائط:
   Search Console ← Sitemaps ← أضف `sitemap.xml` ثم `news-sitemap.xml`
-  (رابطان كاملان تحت `https://haleemhlmygl-source.github.io/koora/`).
+  (رابطان كاملان تحت `https://nabdkoora.pages.dev/`).
 - لاستمرار توليد صفحات المقالات الجديدة كل ساعة، يجب أن يحفظ
   Workflow التحديث الملفات المولّدة أيضًا؛ سطر الحفظ في
   `.github/workflows/update-data.yml` يكون:
