@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nabdkoora.pages.dev/news/news-5d416351e0bbd459/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T01:40:23+03:00</news:publication_date>
+<news:title>8 أهداف لا تستر العيوب.. الاتحاد والشباب في قبضة أزمة مقلقة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/news-1b0567c976a1ae57/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T01:40:00+03:00</news:publication_date>
+<news:title>3 مدربين لا يعرفون الفوز في الدورى الممتاز حتى الآن.. مؤمن سليمان الأبرز</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/results-europe-2026-12-21/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -134,6 +150,22 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-22T00:43:00+03:00</news:publication_date>
 <news:title>تراجع فرص طرابزون سبور في التتويج بلقب الدوري التركي بعد خسارة كوجالي</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/news-f56bc9341be87107/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T00:42:00+03:00</news:publication_date>
+<news:title>سلاح سري.. عمر مرموش يلجأ إلى خطة استثنائية لقلب موازين توتنهام</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/news-38304f0d7bf86b09/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T00:37:59+03:00</news:publication_date>
+<news:title>بطاقة حمراء تفجر غضب إيمري ضد تشيلسي.. وطرد ملغٍ يجدد الجدل التحكيمي</news:title>
 </news:news>
 </url>
 <url>
@@ -638,38 +670,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-21T08:00:00+03:00</news:publication_date>
 <news:title>هالاند وباستوني مع يامال ورافينيا.. تشكيل أحلام برشلونة في 2027-2028</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/news-d4828819e2fe37c2/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-21T07:00:00+03:00</news:publication_date>
-<news:title>الأهلي يغلق صفحة الرجاء ويبدأ دراسة سيراميكا قبل مباراة الدوري</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/news-f7b2f0b193b57857/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-21T07:00:00+03:00</news:publication_date>
-<news:title>طرابزون سبور يواجه كوجالي في الدوري التركي.. وغموض حول مشاركة محمد صلاح</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/news-9c9e080ba66d8670/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-21T06:30:00+03:00</news:publication_date>
-<news:title>الزمالك يستأنف تدريباته اليوم استعدادًا لمواجهة طلائع الجيش</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/news-d26fdd3e5866aa5c/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-21T06:00:00+03:00</news:publication_date>
-<news:title>الهلال يطمح لتعميق جراح الرياض بالدوري السعودي في غياب تريزيجيه</news:title>
 </news:news>
 </url>
 <url>
