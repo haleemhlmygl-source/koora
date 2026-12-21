@@ -1,7 +1,7 @@
 name: تحديث الأخبار والمباريات تلقائيًا
 
 # يعمل كل ساعة بعد الدمج في main (الجدولة تعمل على الفرع الافتراضي فقط).
-# الأخبار: خلاصات RSS عربية -> data/news.json
+# الأخبار: مقالات GoalZone الأصلية من بيانات المباريات والترتيب -> data/news.json
 # المباريات العربية/الأفريقية: API-Football -> data/matches.json
 #   (يحتاج سرًا باسم API_FOOTBALL_KEY؛ بدونه تُتخطى المباريات بهدوء)
 # لا يُنشأ Commit إلا إذا تغيرت البيانات فعلًا.
@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: تحديث الأخبار من RSS
+      - name: توليد أخبار GoalZone الداخلية
         run: python3 scripts/update_news.py
 
       - name: تحديث مباريات مصر والسعودية وأفريقيا وآسيا
@@ -35,11 +35,18 @@ jobs:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
         run: python3 scripts/update_matches.py
 
+      - name: إرسال إشعارات الأهداف والنتائج والأخبار
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          pip install --quiet google-auth
+          python3 scripts/send_push.py
+
       - name: حفظ البيانات إذا تغيرت
         run: |
           git config user.name "goalzone-bot"
           git config user.email "goalzone-bot@users.noreply.github.com"
-          git add data/news.json data/matches.json sitemap.xml news-sitemap.xml feed.xml robots.txt news
+          git add data/news.json data/matches.json data/push_state.json sitemap.xml news-sitemap.xml feed.xml
           if git diff --cached --quiet; then
             echo "لا تغييرات؛ لا Commit."
           else
