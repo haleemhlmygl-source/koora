@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T17:58:19.905902+03:00",
+ "generatedAt": "2026-12-21T22:04:00.492706+03:00",
  "source": "API-Football (خطة مجانية)",
  "matches": [
   {
@@ -500,8 +500,8 @@
   {
    "id": "x1603051",
    "utcDate": "2026-12-21T17:45:00+03:00",
-   "status": "IN_PLAY",
-   "statusDetail": 12,
+   "status": "FINISHED",
+   "statusDetail": 90,
    "competition": {
     "code": "SAU",
     "name": "دوري روشن السعودي",
@@ -525,7 +525,7 @@
    "score": {
     "fullTime": {
      "home": 0,
-     "away": 0
+     "away": 4
     }
    },
    "source": "api-football"
@@ -533,8 +533,8 @@
   {
    "id": "x1603048",
    "utcDate": "2026-12-21T20:00:00+03:00",
-   "status": "TIMED",
-   "statusDetail": null,
+   "status": "FINISHED",
+   "statusDetail": 90,
    "competition": {
     "code": "SAU",
     "name": "دوري روشن السعودي",
@@ -557,8 +557,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 4,
+     "away": 4
     }
    },
    "source": "api-football"
