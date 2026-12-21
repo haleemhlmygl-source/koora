@@ -42,12 +42,16 @@ const errAr = (e) => ERRORS_AR[e?.code] || 'حصل خطأ، حاول تاني ب
 
 // ===== واجهة: زر الترويسة + نافذة الدخول =====
 const headerIcons = document.querySelector('.header-icons');
-const authBtn = document.createElement('button');
+const existingAuthBtn = document.getElementById('authBtn');
+const authBtn = existingAuthBtn || document.createElement('button');
 authBtn.className = 'auth-btn';
 authBtn.id = 'authBtn';
 authBtn.type = 'button';
-authBtn.innerHTML = '<i class="fa-solid fa-user"></i><span>تسجيل الدخول</span>';
-if (headerIcons) headerIcons.prepend(authBtn);
+if (!existingAuthBtn) {
+  authBtn.innerHTML = '<i class="fa-solid fa-user"></i><span>تسجيل الدخول</span>';
+  if (headerIcons) headerIcons.prepend(authBtn);
+}
+authBtn.removeAttribute('aria-busy');
 
 const modal = document.createElement('div');
 modal.className = 'auth-modal';
