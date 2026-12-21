@@ -39,7 +39,7 @@ jobs:
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: |
-          pip install --quiet google-auth
+          pip install --quiet google-auth requests
           python3 scripts/send_push.py
 
       - name: حفظ البيانات إذا تغيرت
