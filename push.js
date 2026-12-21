@@ -19,7 +19,7 @@ const firebaseConfig = {
 // مفتاح Web Push (VAPID) العام من Firebase Console ← Project settings ←
 // Cloud Messaging ← Web Push certificates. يُملأ مرة واحدة عند التفعيل؛
 // بدونه يظهر الزر لكن الاشتراك لا يكتمل.
-const VAPID_KEY = '';
+const VAPID_KEY = 'BNoznbbYrCQBS9SmOPPSXAzANsw_x8amCRr2kTlB70RAkhEbfv4BZ4FZv30H9uS1PQXZT8cSqZGImDfhs5YnadM';
 
 const btn = document.getElementById('pushSubscribeBtn');
 const bell = document.getElementById('notifBtn');
