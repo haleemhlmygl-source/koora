@@ -399,8 +399,51 @@ RSS_SOURCES = [
 FOOTBALL_WORDS = ["كرة", "مباراة", "مباريات", "دوري", "هدف", "أهداف", "لاعب",
                   "مدرب", "منتخب", "بطولة", "كأس", "فريق", "نادي", "ملعب",
                   "الليجا", "البريميرليج", "تشامبيونز", "كونفدرالية"]
-NON_SPORT_WORDS = ["أسلحة", "إعدام", "حرب", "غارات", "انتخابات", "برلمان",
-                   "اقتصاد", "بورصة", "طقس", "زلزال", "محكمة", "قضية قتل"]
+# إشارة رياضية واضحة في العنوان: كلمات اللعبة وأدوارها ونتائجها.
+# تُستكمل بكلمات تصنيفات الفرق والبطولات في CATEGORY_RULES أدناه.
+SPORT_SIGNAL_WORDS = FOOTBALL_WORDS + [
+    "هداف", "مهاجم", "حارس مرمى", "خط الدفاع", "خط الوسط", "جناح", "ظهير",
+    "ميركاتو", "انتقالات", "صفقة", "تعاقد", "تجديد عقد", "رحيل", "إعارة",
+    "تدريبات", "تشكيلة", "التشكيل الأساسي", "قائمة الفريق", "استبعاد",
+    "حكم المباراة", "تحكيم", "الـVAR", "VAR", "ركلة جزاء", "ركلات الترجيح",
+    "شباك", "مرمى", "سجل هدف", "أحرز", "ثنائية", "ثلاثية", "رباعية",
+    "خماسية", "سداسية", "فوز", "تعادل", "خسارة", "هزيمة", "انتصار",
+    "صدارة", "ترتيب", "نقاط", "نقطة", "مجموعة", "نهائي", "نصف النهائي",
+    "ربع النهائي", "سوبر", "تأهل", "هبوط", "صعود", "لقب", "تتويج",
+    "ديربي", "كلاسيكو", "قمة", "جولة", "موسم", "مواجهة", "يلتقي",
+    "يواجه", "يستضيف", "جمهور", "مشجع", "مشجعة", "إصابة", "اتحاد الكرة",
+    "كرة الطائرة", "اسكواش", "القوس والسهم", "أمم أفريقيا", "أبطال أوروبا",
+    "كروي", "كروية", "نجم", "المدير الفني", "الجهاز الفني", "كابتن",
+    "اليونايتد", "آرسنال", "سبور",
+]
+# إشارة قوية في المقتطف تكفي وحدها إن غابت عن العنوان.
+STRONG_SPORT_PHRASES = ["كرة القدم", "مباراة", "الدوري", "منتخب", "نادي",
+                        "فريق", "لاعب", "مدرب", "بطولة", "كأس", "هدف",
+                        "أهداف", "تدريب", "نجم", "مهاجم", "مدافع", "حارس",
+                        "كابتن", "تشكيلة", "انتقالات", "صفقة", "ملعب",
+                        "جمهور", "ترتيب", "الليجا", "ريال مدريد", "سبور"]
+# محتوى غير رياضي يُستبعد دائمًا مهما ورد في أي خلاصة، حتى الرياضية
+# منها: سياسة وحرب واقتصاد عام وكوارث وجرائم. عبارات محددة لا كلمات
+# مشتركة مع الرياضة (رئيس النادي، طلائع الجيش، هجوم الفريق، بترول أسيوط).
+NON_SPORT_WORDS = [
+    # عسكري وحرب
+    "استهداف", "استهدفت", "استُهدفت", "سفينة", "سفينتين", "سفن", "مضيق",
+    "مقذوف", "صاروخ", "صواريخ", "قصف", "غارة", "غارات", "أسلحة",
+    "هجوم مسلح", "هجمات مسلحة", "هجمات على السفن", "اشتباكات", "احتلال",
+    "عدوان", "إرهاب", "تفجير", "انفجار", "قتلى", "ضحايا", "شهداء",
+    "وقف إطلاق النار", "الملف النووي", "قوات الجيش", "الجيش الإسرائيلي",
+    "وزارة الدفاع", "حرب غزة", "حرب أوكرانيا", "حرب إيران", "إعدام",
+    # سياسة وحكومة
+    "حكومة", "مجلس الوزراء", "رئيس الوزراء", "رئيس الجمهورية", "رئيس الدولة",
+    "البرلمان", "مجلس النواب", "انتخابات", "وزير الخارجية", "وزير الداخلية",
+    "سفارة", "دبلوماسي", "عقوبات دولية", "اتفاقية سلام", "مفاوضات سلام",
+    # اقتصاد عام
+    "أسعار النفط", "النفط", "أسعار الذهب", "بورصة", "البنك المركزي",
+    "وزارة المالية", "التضخم", "الدولار مقابل", "الجنيه مقابل",
+    # كوارث وجرائم وطقس
+    "زلزال", "فيضان", "إعصار", "طقس", "محكمة", "قضية قتل", "جريمة",
+    "اعتقال", "مخدرات", "حريق ضخم", "انهيار مبنى",
+]
 EVERGREEN_WORDS = ["جدول مباريات", "جدول ترتيب هدافي", "القنوات الناقلة",
                    "مواعيد مباريات اليوم", "كل ما تريد معرفته"]
 
@@ -424,7 +467,7 @@ CATEGORY_RULES = [
                 "دوري أبطال أوروبا", "الدوري الإيطالي", "الدوري الألماني",
                 "الدوري الفرنسي", "برشلونة", "ريال مدريد", "ليفربول",
                 "مانشستر", "أرسنال", "تشيلسي", "بايرن", "باريس سان جيرمان",
-                "يوفنتوس", "روما", "ميلان", "إنتر", "توتنهام", "دورتموند"]),
+                "يوفنتوس", "روما", "ميلان", "إنتر", "توتنهام", "دورتموند", "ريال بيتيس"]),
 ]
 
 # مرادفات لإعادة الصياغة: تغيير الصياغة دون تغيير الوقائع.
@@ -499,6 +542,27 @@ def categorize_news(title, excerpt, default):
     return default
 
 
+def is_sport_news(title, excerpt="", categories=(), link=""):
+    """لا يدخل الموقع إلا خبر رياضي واضح.
+
+    يُستبعد أي محتوى سياسي/عسكري/اقتصادي عام أولًا، ثم يُشترط وجود
+    إشارة رياضية في العنوان (كلمة لعبة أو فريق أو بطولة معروفة)، أو
+    إشارة كروية قوية في المقتطف مع تصنيف/رابط رياضي من الخلاصة.
+    """
+    text = f"{title} {excerpt}"
+    if any(w in text for w in NON_SPORT_WORDS):
+        return False
+    category_words = [k for _cat, keywords in CATEGORY_RULES for k in keywords]
+    if any(w in title for w in SPORT_SIGNAL_WORDS + category_words):
+        return True
+    sport_source = ("/sport" in (link or "")
+                    or any("رياض" in c or "كرة" in c for c in categories))
+    strong = sum(1 for w in STRONG_SPORT_PHRASES if w in excerpt)
+    # عنوان بلا إشارة: يكفي تصنيف رياضي مع إشارة قوية، أو إشارتان
+    # قويتان في المقتطف (أسماء لاعبين ومدربين لا تحمل كلمة لعبة).
+    return strong >= 2 or (sport_source and strong >= 1)
+
+
 def paraphrase(text):
     out = f" {text} "
     for old, new in SYNONYMS:
@@ -561,18 +625,13 @@ def fetch_rss_items(source):
         excerpt = clean_rss_text(node.findtext("description"))
         if excerpt == title:
             excerpt = ""
-        text = f"{title} {excerpt}"
-        if any(w in text for w in NON_SPORT_WORDS):
-            continue
         if any(w in title for w in EVERGREEN_WORDS):
             continue
         categories = [clean_rss_text(c.text) for c in node.findall("category")]
-        if source.get("sport_filter"):
-            sport_link = "/sport" in link or "رياض" in " ".join(categories)
-            if not sport_link and not any(w in text for w in FOOTBALL_WORDS):
-                continue
-            if not any(w in text for w in FOOTBALL_WORDS):
-                continue
+        # الفلتر الرياضي على كل الخلاصات بلا استثناء: خلاصة قسم رياضي
+        # قد تسرّب خبرًا عامًا، فلا يُعتمد على اسم القسم وحده.
+        if not is_sport_news(title, excerpt, categories, link):
+            continue
         published = parse_rss_date(node.findtext("pubDate") or node.findtext(
             "{http://purl.org/dc/elements/1.1/}date"))
         items.append({
@@ -911,10 +970,18 @@ def main():
     existing = load_existing()
     existing_ids = {i.get("id") for i in existing.get("items") or []}
     standings = fetch_standings(existing_ids, today, now.hour) if europe else []
-    old_items = [i for i in existing.get("items") or [] if i.get("generated")]
+    old_items_all = [i for i in existing.get("items") or [] if i.get("generated")]
+    # تنقية ذاتية: أي موجز غير رياضي تسرّب سابقًا يُحذف من القائمة،
+    # فتُحذف صفحته الثابتة وتخرج من الخرائط والخلاصة في نفس الدورة.
+    old_items = [i for i in old_items_all
+                 if i.get("kind") != "rewritten"
+                 or is_sport_news(i.get("title") or "", i.get("excerpt") or "")]
+    purged = len(old_items_all) - len(old_items)
+    if purged:
+        warn(f"حذفنا {purged} مقالًا غير رياضي من أخبار GoalZone.")
     generated = build_articles(unique, standings, today, now) if (unique or standings) else []
     rewritten, rss_failures = build_rewritten_articles(old_items, now)
-    if not generated and not rewritten:
+    if not generated and not rewritten and not purged:
         warn("لا بيانات مباريات ولا أخبار جديدة متاحة الآن؛ أبقينا مقالات GoalZone الحالية دون تغيير.")
         generate_seo_files(old_items)
         return 0
@@ -936,7 +1003,7 @@ def main():
     items = sorted(rewritten_items + match_items,
                    key=lambda i: i.get("publishedAt") or "", reverse=True)[:MAX_GENERATED]
 
-    if items == old_items:
+    if items == old_items and not purged:
         seo_changed = generate_seo_files(items)
         print(f"مقالات GoalZone لم تتغير؛ ملفات SEO المحدثة: {seo_changed}.")
         return 0
