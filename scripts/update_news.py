@@ -388,10 +388,12 @@ RSS_SOURCES = [
      "default_category": "egypt", "sport_filter": True},
     {"url": "https://feeds.bbci.co.uk/arabic/sports/rss.xml",
      "default_category": "europe", "sport_filter": True},
+    # خلاصات عامة (ليست أقسام رياضة): مصدر التسريبات السياسية،
+    # فلا يدخل منها إلا عنوان رياضي صريح (strict_title).
     {"url": "https://www.aljazeera.net/rss",
-     "default_category": "arab", "sport_filter": True},
+     "default_category": "arab", "sport_filter": True, "strict_title": True},
     {"url": "https://www.skynewsarabia.com/rss",
-     "default_category": "arab", "sport_filter": True},
+     "default_category": "arab", "sport_filter": True, "strict_title": True},
     {"url": "https://www.alarabiya.net/feed/rss2/ar/sport.xml",
      "default_category": "saudi"},
 ]
@@ -408,15 +410,17 @@ SPORT_SIGNAL_WORDS = FOOTBALL_WORDS + [
     "حكم المباراة", "تحكيم", "الـVAR", "VAR", "ركلة جزاء", "ركلات الترجيح",
     "شباك", "مرمى", "سجل هدف", "أحرز", "ثنائية", "ثلاثية", "رباعية",
     "خماسية", "سداسية", "فوز", "تعادل", "خسارة", "هزيمة", "انتصار",
-    "صدارة", "ترتيب", "نقاط", "نقطة", "مجموعة", "نهائي", "نصف النهائي",
+    "صدارة", "ترتيب", "نهائي", "نصف النهائي",
     "ربع النهائي", "سوبر", "تأهل", "هبوط", "صعود", "لقب", "تتويج",
-    "ديربي", "كلاسيكو", "قمة", "جولة", "موسم",
+    "ديربي", "كلاسيكو",
+    # كلمات عامة حُذفت من الإشارات (22 ديسمبر 2026): قمة/جولة/موسم/
+    # مجموعة/نقطة/نجم ترد في السياسة والفن والاقتصاد كما في الرياضة.
     # أفعال اللقاءات (يلتقي/يواجه/يستضيف/مواجهة) ليست إشارة رياضية:
     # بها تسرّب خبر لقاء سياسي 22 ديسمبر 2026، وعناوين المباريات
     # تحمل عادة اسم فريق أو بطولة أو كلمة لعبة أخرى.
     "جمهور", "مشجع", "مشجعة", "إصابة", "اتحاد الكرة",
     "كرة الطائرة", "اسكواش", "القوس والسهم", "أمم أفريقيا", "أبطال أوروبا",
-    "كروي", "كروية", "نجم", "المدير الفني", "الجهاز الفني", "كابتن",
+    "كروي", "كروية", "المدير الفني", "الجهاز الفني", "كابتن",
     "اليونايتد", "آرسنال", "سبور",
 ]
 # إشارة قوية في المقتطف تكفي وحدها إن غابت عن العنوان.
@@ -452,6 +456,11 @@ NON_SPORT_WORDS = [
     "الأحزاب السياسية", "حزب سياسي", "وزارة الخارجية", "الكرملين",
     "قصر الإليزيه", "الكونغرس الأمريكي", "الكونجرس الأمريكي",
     "مجلس الشيوخ الأمريكي", "حلف شمال الأطلسي", "الناتو",
+    "البنتاغون", "الخارجية الأمريكية", "حزب الله", "حركة حماس", "الحوثي",
+    "طالبان", "داعش", "ميليشيا", "انقلاب عسكري", "مظاهرات", "أزمة سياسية",
+    "توتر سياسي", "علاقات دبلوماسية", "زيارة رسمية", "مباحثات رسمية",
+    "قمة ثنائية", "قمة ثلاثية", "منتدى دافوس", "دافوس", "الملف الإيراني",
+    "الملف الفلسطيني", "قطاع غزة", "الضفة الغربية", "المستوطنات",
     # اقتصاد عام
     "أسعار النفط", "النفط", "أسعار الذهب", "بورصة", "البنك المركزي",
     "وزارة المالية", "التضخم", "الدولار مقابل", "الجنيه مقابل",
@@ -582,7 +591,7 @@ def categorize_news(title, excerpt, default):
     return default
 
 
-def is_sport_news(title, excerpt="", categories=(), link=""):
+def is_sport_news(title, excerpt="", categories=(), link="", strict_title=False):
     """لا يدخل الموقع إلا خبر رياضي واضح.
 
     يُستبعد أي محتوى سياسي/عسكري/اقتصادي عام أولًا، ثم يُشترط وجود
@@ -598,12 +607,16 @@ def is_sport_news(title, excerpt="", categories=(), link=""):
     category_words = [k for _cat, keywords in CATEGORY_RULES for k in keywords]
     if any(w in title for w in SPORT_SIGNAL_WORDS + category_words):
         return True
+    if strict_title:
+        # خلاصة عامة: العنوان وحده هو الحكم، لا يكفي مقتطف رياضي
+        # الملامح لخبر سياسي أو عام.
+        return False
     sport_source = ("/sport" in (link or "")
                     or any("رياض" in c or "كرة" in c for c in categories))
     strong = sum(1 for w in STRONG_SPORT_PHRASES if w in excerpt)
-    # عنوان بلا إشارة: يكفي تصنيف رياضي مع إشارة قوية، أو إشارتان
-    # قويتان في المقتطف (أسماء لاعبين ومدربين لا تحمل كلمة لعبة).
-    return strong >= 2 or (sport_source and strong >= 1)
+    # عنوان بلا إشارة: ثلاث إشارات قوية في المقتطف، أو إشارتان مع
+    # تصنيف/رابط رياضي (أسماء لاعبين ومدربين لا تحمل كلمة لعبة).
+    return strong >= 3 or (sport_source and strong >= 2)
 
 
 def paraphrase(text):
@@ -673,7 +686,8 @@ def fetch_rss_items(source):
         categories = [clean_rss_text(c.text) for c in node.findall("category")]
         # الفلتر الرياضي على كل الخلاصات بلا استثناء: خلاصة قسم رياضي
         # قد تسرّب خبرًا عامًا، فلا يُعتمد على اسم القسم وحده.
-        if not is_sport_news(title, excerpt, categories, link):
+        if not is_sport_news(title, excerpt, categories, link,
+                             strict_title=source.get("strict_title", False)):
             continue
         published = parse_rss_date(node.findtext("pubDate") or node.findtext(
             "{http://purl.org/dc/elements/1.1/}date"))
