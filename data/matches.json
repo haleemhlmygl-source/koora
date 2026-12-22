@@ -1,205 +1,7 @@
 {
- "generatedAt": "2026-12-22T22:14:30.584407+03:00",
+ "generatedAt": "2026-12-23T00:24:09.175215+03:00",
  "source": "API-Football (خطة مجانية)",
  "matches": [
-  {
-   "id": "x1647689",
-   "utcDate": "2026-12-20T19:00:00+03:00",
-   "status": "FINISHED",
-   "statusDetail": 90,
-   "competition": {
-    "code": "CAFCL",
-    "name": "دوري أبطال أفريقيا",
-    "leagueId": 12
-   },
-   "category": "africa",
-   "round": "Regular season - 3",
-   "venue": "Stade Omnisport Ahmadou Ahidjo",
-   "homeTeam": {
-    "id": "x5400",
-    "name": "Colombe",
-    "shortName": "Colombe",
-    "crest": "https://media.api-sports.io/football/teams/5400.png"
-   },
-   "awayTeam": {
-    "id": "x2700",
-    "name": "Orlando Pirates",
-    "shortName": "Orlando Pirates",
-    "crest": "https://media.api-sports.io/football/teams/2700.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 0,
-     "away": 1
-    }
-   },
-   "source": "api-football"
-  },
-  {
-   "id": "x1647693",
-   "utcDate": "2026-12-20T19:00:00+03:00",
-   "status": "FINISHED",
-   "statusDetail": 90,
-   "competition": {
-    "code": "CAFCL",
-    "name": "دوري أبطال أفريقيا",
-    "leagueId": 12
-   },
-   "category": "africa",
-   "round": "Regular season - 3",
-   "venue": "Estadio 11 de Novembro",
-   "homeTeam": {
-    "id": "x6383",
-    "name": "Wiliete",
-    "shortName": "Wiliete",
-    "crest": "https://media.api-sports.io/football/teams/6383.png"
-   },
-   "awayTeam": {
-    "id": "x6427",
-    "name": "Nouadhibou",
-    "shortName": "Nouadhibou",
-    "crest": "https://media.api-sports.io/football/teams/6427.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 1,
-     "away": 0
-    }
-   },
-   "source": "api-football"
-  },
-  {
-   "id": "x1647733",
-   "utcDate": "2026-12-20T19:00:00+03:00",
-   "status": "FINISHED",
-   "statusDetail": 90,
-   "competition": {
-    "code": "CAFCC",
-    "name": "كأس الكونفدرالية الأفريقية",
-    "leagueId": 20
-   },
-   "category": "africa",
-   "round": "Caf Confederation Cup - 3",
-   "venue": "Cairo International Stadium",
-   "homeTeam": {
-    "id": "x1577",
-    "name": "Al Ahly",
-    "shortName": "Al Ahly",
-    "crest": "https://media.api-sports.io/football/teams/1577.png"
-   },
-   "awayTeam": {
-    "id": "x976",
-    "name": "Raja Casablanca",
-    "shortName": "Raja Casablanca",
-    "crest": "https://media.api-sports.io/football/teams/976.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 3,
-     "away": 1
-    }
-   },
-   "source": "api-football"
-  },
-  {
-   "id": "x1647737",
-   "utcDate": "2026-12-20T19:00:00+03:00",
-   "status": "FINISHED",
-   "statusDetail": 90,
-   "competition": {
-    "code": "CAFCC",
-    "name": "كأس الكونفدرالية الأفريقية",
-    "leagueId": 20
-   },
-   "category": "africa",
-   "round": "Caf Confederation Cup - 3",
-   "venue": null,
-   "homeTeam": {
-    "id": "x12677",
-    "name": "Réal Bamako",
-    "shortName": "Réal Bamako",
-    "crest": "https://media.api-sports.io/football/teams/12677.png"
-   },
-   "awayTeam": {
-    "id": "x19859",
-    "name": "Black Bulls Maputo",
-    "shortName": "Black Bulls Maputo",
-    "crest": "https://media.api-sports.io/football/teams/19859.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 1,
-     "away": 3
-    }
-   },
-   "source": "api-football"
-  },
-  {
-   "id": "x1658605",
-   "utcDate": "2026-12-20T19:00:00+03:00",
-   "status": "FINISHED",
-   "statusDetail": 90,
-   "competition": {
-    "code": "SAUSUPER",
-    "name": "كأس السوبر السعودي",
-    "leagueId": 826
-   },
-   "category": "saudi",
-   "round": "Semi-finals",
-   "venue": "Jaber Al Ahmad International Stadium",
-   "homeTeam": {
-    "id": "x2939",
-    "name": "Al-Nassr",
-    "shortName": "Al-Nassr",
-    "crest": "https://media.api-sports.io/football/teams/2939.png"
-   },
-   "awayTeam": {
-    "id": "x10509",
-    "name": "Al Kholood",
-    "shortName": "Al Kholood",
-    "crest": "https://media.api-sports.io/football/teams/10509.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 2,
-     "away": 0
-    }
-   },
-   "source": "api-football"
-  },
-  {
-   "id": "x1647739",
-   "utcDate": "2026-12-20T22:00:00+03:00",
-   "status": "FINISHED",
-   "statusDetail": 90,
-   "competition": {
-    "code": "CAFCC",
-    "name": "كأس الكونفدرالية الأفريقية",
-    "leagueId": 20
-   },
-   "category": "africa",
-   "round": "Caf Confederation Cup - 3",
-   "venue": "Stade Omar Hamadi",
-   "homeTeam": {
-    "id": "x910",
-    "name": "USM Alger",
-    "shortName": "USM Alger",
-    "crest": "https://media.api-sports.io/football/teams/910.png"
-   },
-   "awayTeam": {
-    "id": "x983",
-    "name": "CS Sfaxien",
-    "shortName": "CS Sfaxien",
-    "crest": "https://media.api-sports.io/football/teams/983.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 2,
-     "away": 2
-    }
-   },
-   "source": "api-football"
-  },
   {
    "id": "x1603051",
    "utcDate": "2026-12-21T17:45:00+03:00",
@@ -335,8 +137,8 @@
   {
    "id": "x1612311",
    "utcDate": "2026-12-22T21:00:00+03:00",
-   "status": "IN_PLAY",
-   "statusDetail": 46,
+   "status": "FINISHED",
+   "statusDetail": 90,
    "competition": {
     "code": "EGY",
     "name": "الدوري المصري الممتاز",
@@ -359,8 +161,8 @@
    },
    "score": {
     "fullTime": {
-     "home": 0,
-     "away": 0
+     "home": 1,
+     "away": 1
     }
    },
    "source": "api-football"
@@ -368,8 +170,8 @@
   {
    "id": "x1612312",
    "utcDate": "2026-12-22T21:00:00+03:00",
-   "status": "IN_PLAY",
-   "statusDetail": 54,
+   "status": "FINISHED",
+   "statusDetail": 90,
    "competition": {
     "code": "EGY",
     "name": "الدوري المصري الممتاز",
@@ -392,8 +194,140 @@
    },
    "score": {
     "fullTime": {
-     "home": 1,
-     "away": 0
+     "home": 2,
+     "away": 2
+    }
+   },
+   "source": "api-football"
+  },
+  {
+   "id": "x1612313",
+   "utcDate": "2026-12-23T18:00:00+03:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "EGY",
+    "name": "الدوري المصري الممتاز",
+    "leagueId": 233
+   },
+   "category": "egypt",
+   "round": "Regular Season - 12",
+   "venue": "Borg El Arab Stadium",
+   "homeTeam": {
+    "id": "x1031",
+    "name": "AL Masry",
+    "shortName": "AL Masry",
+    "crest": "https://media.api-sports.io/football/teams/1031.png"
+   },
+   "awayTeam": {
+    "id": "x1574",
+    "name": "El Gouna FC",
+    "shortName": "El Gouna FC",
+    "crest": "https://media.api-sports.io/football/teams/1574.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "api-football"
+  },
+  {
+   "id": "x1660710",
+   "utcDate": "2026-12-23T19:00:00+03:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "SAUSUPER",
+    "name": "كأس السوبر السعودي",
+    "leagueId": 826
+   },
+   "category": "saudi",
+   "round": "Final",
+   "venue": "Jaber Al Ahmad International Stadium",
+   "homeTeam": {
+    "id": "x2939",
+    "name": "Al-Nassr",
+    "shortName": "Al-Nassr",
+    "crest": "https://media.api-sports.io/football/teams/2939.png"
+   },
+   "awayTeam": {
+    "id": "x2929",
+    "name": "Al-Ahli Jeddah",
+    "shortName": "Al-Ahli Jeddah",
+    "crest": "https://media.api-sports.io/football/teams/2929.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "api-football"
+  },
+  {
+   "id": "x1612314",
+   "utcDate": "2026-12-23T21:00:00+03:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "EGY",
+    "name": "الدوري المصري الممتاز",
+    "leagueId": 233
+   },
+   "category": "egypt",
+   "round": "Regular Season - 12",
+   "venue": "Borg El Arab Stadium",
+   "homeTeam": {
+    "id": "x1044",
+    "name": "Smouha SC",
+    "shortName": "Smouha SC",
+    "crest": "https://media.api-sports.io/football/teams/1044.png"
+   },
+   "awayTeam": {
+    "id": "x1036",
+    "name": "Pyramids FC",
+    "shortName": "Pyramids FC",
+    "crest": "https://media.api-sports.io/football/teams/1036.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "api-football"
+  },
+  {
+   "id": "x1612315",
+   "utcDate": "2026-12-23T21:00:00+03:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "EGY",
+    "name": "الدوري المصري الممتاز",
+    "leagueId": 233
+   },
+   "category": "egypt",
+   "round": "Regular Season - 12",
+   "venue": "Suez Canal Stadium",
+   "homeTeam": {
+    "id": "x1040",
+    "name": "Zamalek SC",
+    "shortName": "Zamalek SC",
+    "crest": "https://media.api-sports.io/football/teams/1040.png"
+   },
+   "awayTeam": {
+    "id": "x1039",
+    "name": "El Geish",
+    "shortName": "El Geish",
+    "crest": "https://media.api-sports.io/football/teams/1039.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
     }
    },
    "source": "api-football"
