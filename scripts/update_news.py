@@ -939,7 +939,8 @@ def generate_seo_files(items):
     latest = max((parse_dt(i.get("publishedAt")) for i in items), default=None)
     home_mod = (latest.astimezone(RIYADH).date().isoformat()
                 if latest else now.date().isoformat())
-    urls = [(f"{SITE_URL}/", home_mod, "1.0"), (f"{SITE_URL}/news/", home_mod, "0.9")]
+    urls = [(f"{SITE_URL}/", home_mod, "1.0"), (f"{SITE_URL}/news/", home_mod, "0.9"),
+            (f"{SITE_URL}/videos.html", home_mod, "0.9")]
     for _slug in ("about", "privacy", "contact", "terms"):
         urls.append((f"{SITE_URL}/{_slug}/", "2026-12-20", "0.5"))
     for item in items:
@@ -1010,6 +1011,12 @@ def load_existing():
 
 
 def main():
+    # فيديوهات الأهداف تُحدَّث مع نفس الدورة الساعية؛ فشلها لا يوقف الأخبار.
+    try:
+        import update_videos
+        update_videos.main()
+    except Exception as exc:
+        warn(f"تعذر تحديث فيديوهات الأهداف: {exc}")
     now = datetime.now(RIYADH)
     today = now.date()
     days = [today - timedelta(days=1), today, today + timedelta(days=1)]
