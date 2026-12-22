@@ -63,7 +63,7 @@ async function subscribe() {
     }
     const app = initializeApp(firebaseConfig, 'goalzone-push');
     const messaging = getMessaging(app);
-    const registration = await navigator.serviceWorker.register('firebase-messaging-sw.js');
+    const registration = await navigator.serviceWorker.register('sw.js');
     const token = await getToken(messaging, { vapidKey: VAPID_KEY, serviceWorkerRegistration: registration });
     if (!token) {
       setState('ما قدرناش نكمل الاشتراك، حاول تاني.', false);
@@ -77,7 +77,7 @@ async function subscribe() {
     }, { merge: true });
     localStorage.setItem('gz_push_token', token);
     onMessage(messaging, (payload) => {
-      const n = payload.notification || {};
+      const n = payload.data || payload.notification || {};
       if (Notification.permission === 'granted') {
         new Notification(n.title || 'GoalZone | نبض الملاعب', {
           body: n.body || '', icon: 'icon-192.png'
@@ -91,9 +91,11 @@ async function subscribe() {
   }
 }
 
-if (localStorage.getItem('gz_push_token') && 'Notification' in window
-    && Notification.permission === 'granted') {
+if ('Notification' in window && Notification.permission === 'granted') {
+  // تجديد صامت للتوكن مع كل زيارة: بيصلّح اشتراكات قديمة ماتت لما كان
+  // فيه عاملا خدمة بيبدّلوا بعض، وبيحدّث التوكن لو اتغيّر.
   setState('إشعارات الأهداف والنتائج والأخبار مفعّلة على الجهاز ده.', true);
+  subscribe();
 } else {
   setState('', false);
 }

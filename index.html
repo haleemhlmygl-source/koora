@@ -1336,15 +1336,7 @@ function refreshNotifBtn(){
     notifBtn.title = 'الإشعارات مفعّلة';
   }
 }
-notifBtn.addEventListener('click', async ()=>{
-  if(!('Notification' in window)){ return; }
-  if(Notification.permission === 'granted'){
-    alert('الإشعارات مفعّلة بالفعل. تابع فرقك من صفحة "متابعاتي" عشان توصلك تنبيهات أهدافها.');
-    return;
-  }
-  const perm = await Notification.requestPermission();
-  if(perm === 'granted') refreshNotifBtn();
-});
+/* زر الجرس بيتعامل معاه push.js (اشتراك FCM فعلي) */
 refreshNotifBtn();
 
 /* ===== Dark mode toggle ===== */
