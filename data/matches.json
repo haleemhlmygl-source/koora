@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T00:19:01.340904+03:00",
+ "generatedAt": "2026-12-22T18:31:22.317269+03:00",
  "source": "API-Football (خطة مجانية)",
  "matches": [
   {
@@ -269,8 +269,8 @@
   {
    "id": "x1612309",
    "utcDate": "2026-12-22T18:00:00+03:00",
-   "status": "TIMED",
-   "statusDetail": null,
+   "status": "IN_PLAY",
+   "statusDetail": 30,
    "competition": {
     "code": "EGY",
     "name": "الدوري المصري الممتاز",
@@ -278,7 +278,7 @@
    },
    "category": "egypt",
    "round": "Regular Season - 12",
-   "venue": null,
+   "venue": "Alexandria Stadium",
    "homeTeam": {
     "id": "x15731",
     "name": "Abu Qair Semad",
@@ -293,8 +293,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "source": "api-football"
@@ -302,8 +302,8 @@
   {
    "id": "x1612310",
    "utcDate": "2026-12-22T18:00:00+03:00",
-   "status": "TIMED",
-   "statusDetail": null,
+   "status": "IN_PLAY",
+   "statusDetail": 33,
    "competition": {
     "code": "EGY",
     "name": "الدوري المصري الممتاز",
@@ -326,8 +326,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "source": "api-football"
