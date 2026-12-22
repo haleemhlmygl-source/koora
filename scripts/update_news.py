@@ -85,6 +85,41 @@ TEAM_AR = {
     "AS Monaco FC": "موناكو", "Monaco": "موناكو", "SL Benfica": "بنفيكا",
     "Benfica": "بنفيكا", "FC Porto": "بورتو", "Porto": "بورتو",
     "Sporting CP": "سبورتينج لشبونة", "Celtic FC": "سلتيك", "Rangers FC": "رينجرز",
+    "Brighton & Hove Albion FC": "برايتون", "Brighton": "برايتون",
+    "Fulham FC": "فولهام", "Fulham": "فولهام", "West Ham United FC": "وست هام",
+    "West Ham": "وست هام", "Aston Villa FC": "أستون فيلا", "Aston Villa": "أستون فيلا",
+    "Everton FC": "إيفرتون", "Everton": "إيفرتون",
+    "Wolverhampton Wanderers FC": "وولفرهامبتون", "Wolves": "وولفرهامبتون",
+    "Crystal Palace FC": "كريستال بالاس", "Crystal Palace": "كريستال بالاس",
+    "Brentford FC": "برينتفورد", "Brentford": "برينتفورد",
+    "AFC Bournemouth": "بورنموث", "Bournemouth": "بورنموث",
+    "Nottingham Forest FC": "نوتينجهام فورست", "Nott'm Forest": "نوتينجهام فورست",
+    "Leicester City FC": "ليستر سيتي", "Ipswich Town FC": "إبسويتش تاون",
+    "Southampton FC": "ساوثهامبتون", "Leeds United FC": "ليدز يونايتد",
+    "Sunderland AFC": "سندرلاند", "Burnley FC": "بيرنلي",
+    "Girona FC": "جيرونا", "CA Osasuna": "أوساسونا", "Osasuna": "أوساسونا",
+    "RCD Mallorca": "مايوركا", "Mallorca": "مايوركا", "Getafe CF": "خيتافي",
+    "Getafe": "خيتافي", "Rayo Vallecano de Madrid": "رايو فايكانو",
+    "Rayo Vallecano": "رايو فايكانو", "RC Celta de Vigo": "سيلتا فيجو",
+    "Celta": "سيلتا فيجو", "RCD Espanyol de Barcelona": "إسبانيول",
+    "Espanyol": "إسبانيول", "Deportivo Alavés": "ألافيس", "Alavés": "ألافيس",
+    "Levante UD": "ليفانتي", "Elche CF": "إلتشي", "Real Oviedo": "ريال أوفييدو",
+    "Al Riyadh": "الرياض", "Al Okhdood": "الأخدود", "Damac": "ضمك",
+    "Al Raed": "الرائد", "Al Wehda": "الوحدة", "Al Khaleej": "الخليج",
+    "Al Najma": "النجمة", "Al Hazem": "الحزم", "NEOM SC": "نيوم", "Neom": "نيوم",
+    "Ceramica Cleopatra": "سيراميكا كليوباترا", "ENPPI": "إنبي",
+    "Tala'ea El Gaish": "طلائع الجيش", "Smouha": "سموحة",
+    "Al Ittihad Alexandria": "الاتحاد السكندري", "Ghazl El Mahalla": "غزل المحلة",
+    "Pharco": "فاركو", "Modern Sport": "مودرن سبورت",
+    "National Bank of Egypt": "البنك الأهلي", "Haras El Hodoud": "حرس الحدود",
+    "ZED FC": "زد", "Petrojet": "بتروجيت", "Wadi Degla": "وادي دجلة",
+    "Kahraba Ismailia": "كهرباء الإسماعيلية", "Al Mokawloon": "المقاولون العرب",
+    "SC Braga": "سبورتينج براجا", "Braga": "سبورتينج براجا",
+    "Académico de Viseu": "أكاديميكو فيسيو", "Acad. Viseu": "أكاديميكو فيسيو",
+    "Al Ahli Tripoli": "أهلي طرابلس", "MC Alger": "مولودية الجزائر",
+    "USM Alger": "اتحاد الجزائر", "CS Sfaxien": "الصفاقسي",
+    "Club Africain": "الإفريقي التونسي", "Simba SC": "سيمبا",
+    "Young Africans": "يانج أفريكانز", "Orlando Pirates": "أورلاندو بايرتس",
 }
 CAT_NAMES = {"egypt": "مصر", "saudi": "السعودية", "arab": "الكرة العربية",
              "africa": "أفريقيا", "europe": "أوروبا"}
@@ -111,9 +146,19 @@ def api_get(path):
 
 def team_ar(team):
     if not isinstance(team, dict):
-        return str(team or "")
-    return (TEAM_AR.get(team.get("shortName")) or TEAM_AR.get(team.get("name"))
-            or team.get("shortName") or team.get("name") or "")
+        return TEAM_AR.get(str(team or ""), str(team or ""))
+    for raw in (team.get("shortName"), team.get("name")):
+        if raw and raw in TEAM_AR:
+            return TEAM_AR[raw]
+    # تجريد لواحق/سوابق شائعة ثم إعادة البحث (FC/CF/SC/AFC...).
+    for raw in (team.get("name"), team.get("shortName")):
+        if not raw:
+            continue
+        stripped = re.sub(r"^(FC|SC|AC|AS|SS|RC|RCD|CA|UD|CD)\s+", "", str(raw))
+        stripped = re.sub(r"\s+(FC|CF|SC|AFC|CFC)$", "", stripped).strip()
+        if stripped in TEAM_AR:
+            return TEAM_AR[stripped]
+    return team.get("shortName") or team.get("name") or ""
 
 
 def parse_dt(raw):
@@ -195,7 +240,30 @@ def result_sentence(m):
     return f"تعادل {m['home']} مع {m['away']} بنتيجة {h}-{a}"
 
 
+MIN_ARTICLE_CHARS = 450
+
+
 def article(aid, title, category, paragraphs, now):
+    # حد أدنى لطول المقال: فقرات سياق عامة صادقة (بلا وقائع مخترعة)
+    # حتى لا تخرج صفحات رفيعة تضعف الفهرسة ومراجعة الإعلانات.
+    paragraphs = [p for p in paragraphs if p and p.strip()]
+    cat_name = CAT_NAMES.get(category, category)
+    fillers = [
+        f"ويأتي هذا ضمن متابعة GoalZone المستمرة لمنافسات {cat_name}، "
+        "حيث تُحدَّث النتائج والمواعيد والترتيب على الموقع أولًا بأول "
+        "بتوقيت الرياض، ويمكن الرجوع إلى صفحة المباريات لمعرفة آخر "
+        "ما انتهت إليه المواجهات وما هو قادم في الجدول.",
+        "وينشر GoalZone أي تطورات جديدة تخص هذا الملف فور توفرها هنا "
+        "على الموقع، إلى جانب تغطية أخبار مصر والسعودية والكرة العربية "
+        "والأفريقية والأوروبية وملخصات الأهداف من القنوات الرسمية.",
+    ]
+    total = sum(len(p) for p in paragraphs)
+    for filler in fillers:
+        if total >= MIN_ARTICLE_CHARS:
+            break
+        if filler not in paragraphs:
+            paragraphs.append(filler)
+            total += len(filler)
     excerpt = paragraphs[0]
     if len(excerpt) > 180:
         excerpt = excerpt[:180].rsplit(" ", 1)[0] + "…"
@@ -699,6 +767,35 @@ def fetch_rss_items(source):
     return items
 
 
+_AR_LATIN = {
+    "ا": "a", "أ": "a", "إ": "i", "آ": "a", "ب": "b", "ت": "t", "ث": "th",
+    "ج": "j", "ح": "h", "خ": "kh", "د": "d", "ذ": "th", "ر": "r", "ز": "z",
+    "س": "s", "ش": "sh", "ص": "s", "ض": "d", "ط": "t", "ظ": "z", "ع": "a",
+    "غ": "gh", "ف": "f", "ق": "q", "ك": "k", "ل": "l", "م": "m", "ن": "n",
+    "ه": "h", "ة": "a", "و": "w", "ي": "y", "ى": "a", "ؤ": "o", "ئ": "e",
+    "ء": "", "ـ": "",
+}
+_SLUG_STOP = {"في", "من", "إلى", "على", "عن", "مع", "بعد", "قبل", "عند",
+              "لدى", "بين", "غير", "أمام", "ضد", "اليوم", "غدًا", "أمس"}
+
+
+def descriptive_slug(title, key):
+    """رابط وصفي من العنوان (نقحرة عربية) + بصمة قصيرة لمنع التصادم."""
+    words = []
+    for raw in re.split(r"[^\w\u0600-\u06FF]+", title or ""):
+        if not raw or raw in _SLUG_STOP:
+            continue
+        latin = "".join(_AR_LATIN.get(ch, ch if ch.isascii() else "")
+                        for ch in raw.lower())
+        latin = re.sub(r"[^a-z0-9]", "", latin)
+        if len(latin) >= 2:
+            words.append(latin)
+        if len(words) >= 6:
+            break
+    base = "-".join(words)[:60].strip("-") or "football-news"
+    return f"{base}-{key[:6]}"
+
+
 def build_rewritten_articles(existing_items, now):
     """موجزات جديدة معاد صياغتها؛ تُبقى المحررة يدويًا كما هي."""
     known_keys = {i.get("dedupeKey") for i in existing_items if i.get("dedupeKey")}
@@ -740,6 +837,9 @@ def build_rewritten_articles(existing_items, now):
         title = rewrite_title(item["title"])
         if key in known_keys or title.lower() in known_titles:
             continue
+        # موجز بلا مادة كافية (عنوان فقط) لا يُنشر: صفحة رفيعة تضر أكثر مما تنفع.
+        if len(item.get("excerpt") or "") < 60:
+            continue
         category = item["category"]
         if taken.get(category, 0) >= caps.get(category, 2):
             continue
@@ -748,7 +848,8 @@ def build_rewritten_articles(existing_items, now):
         known_titles.add(title.lower())
         body = rewrite_body(item["title"], item["excerpt"], category)
         published_local = (published.astimezone(RIYADH) if published else now)
-        art = article(f"news-{key}", title, category, body, published_local)
+        art = article(descriptive_slug(title, key), title, category, body,
+                      published_local)
         art["kind"] = "rewritten"
         art["dedupeKey"] = key
         articles.append(art)
@@ -906,6 +1007,196 @@ def _article_page(item, related):
 """
 
 
+LEAGUES = [
+    {"slug": "saudi-league", "name": "الدوري السعودي", "aka": "دوري روشن السعودي",
+     "category": "saudi", "standings_code": None,
+     "keywords": ["روشن", "السعودي", "الهلال", "النصر", "الاتحاد", "الأهلي السعودي"],
+     "intro": "ترتيب الدوري السعودي دوري روشن ومواعيد ونتائج مباريات الهلال "
+              "والنصر والاتحاد والأهلي وبقية الفرق، مع أحدث أخبار الكرة السعودية "
+              "وملخصات الأهداف، بتحديث تلقائي كل ساعة على GoalZone نبض الملاعب."},
+    {"slug": "egypt-league", "name": "الدوري المصري", "aka": "الدوري المصري الممتاز",
+     "category": "egypt", "standings_code": None,
+     "keywords": ["المصري", "الأهلي", "الزمالك", "بيراميدز"],
+     "intro": "ترتيب الدوري المصري الممتاز ومواعيد ونتائج مباريات الأهلي "
+              "والزمالك وبيراميدز وبقية الفرق، مع أحدث أخبار الكرة المصرية "
+              "وملخصات الأهداف، بتحديث تلقائي كل ساعة على GoalZone نبض الملاعب."},
+    {"slug": "premier-league", "name": "الدوري الإنجليزي", "aka": "البريميرليج",
+     "category": "europe", "standings_code": "pl",
+     "keywords": ["الإنجليزي", "البريميرليج", "ليفربول", "أرسنال", "مانشستر"],
+     "intro": "ترتيب الدوري الإنجليزي البريميرليج ومواعيد ونتائج مباريات "
+              "ليفربول وأرسنال ومانشستر سيتي ومانشستر يونايتد وتشيلسي، مع أحدث "
+              "الأخبار وملخصات الأهداف، بتحديث تلقائي كل ساعة على GoalZone."},
+    {"slug": "la-liga", "name": "الدوري الإسباني", "aka": "الليجا",
+     "category": "europe", "standings_code": "pd",
+     "keywords": ["الإسباني", "الليجا", "برشلونة", "ريال مدريد", "أتلتيكو"],
+     "intro": "ترتيب الدوري الإسباني الليجا ومواعيد ونتائج مباريات برشلونة "
+              "وريال مدريد وأتلتيكو مدريد، مع أحدث الأخبار وملخصات الأهداف، "
+              "بتحديث تلقائي كل ساعة على GoalZone نبض الملاعب."},
+]
+
+
+def _load_json_file(path):
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def _league_page(league, items):
+    name, slug = league["name"], league["slug"]
+    url = f"{SITE_URL}/news/{slug}/"
+    title = f"ترتيب {name} ومواعيد ونتائج المباريات اليوم"
+    desc = league["intro"][:160]
+    sections = [f"<p>{_esc(league['intro'])}</p>"]
+    # الترتيب: من أحدث مقال ترتيب مولّد لهذا الدوري إن وجد.
+    code = league.get("standings_code")
+    if code:
+        standing = next((i for i in items
+                         if str(i.get("id") or "").startswith(f"standings-{code}-")),
+                        None)
+        if standing:
+            rows = "".join(f"<p>{_esc(p)}</p>"
+                           for p in (standing.get("body") or [])[:6])
+            sections.append(
+                f"<h2>ترتيب {name} اليوم</h2>{rows}"
+                f'<p><a href="../{article_slug(standing)}/">تفاصيل ترتيب {name} كاملة</a>'
+                f' · <a href="../../#/standings/{code.upper()}">جدول الترتيب المباشر</a></p>')
+    else:
+        sections.append(
+            f"<h2>ترتيب {name}</h2><p>تابع ترتيب {name} ونتائج الجولة أولًا بأول "
+            f'من <a href="../../#/matches">صفحة المباريات والنتائج المباشرة</a> '
+            "على GoalZone، حيث تُحدَّث المواعيد والنتائج تلقائيًا بتوقيت الرياض.</p>")
+    # أحدث المباريات/النتائج من بيانات المباريات المحلية.
+    matches = _load_json_file(EXTRA_MATCHES).get("matches") or []
+    league_matches = []
+    for m in matches:
+        comp = (m.get("competition") or {}).get("name") or ""
+        if m.get("category") == league["category"] or any(
+                k in comp for k in league["keywords"]):
+            n = normalize(m, default_category=league["category"])
+            if n:
+                league_matches.append(n)
+    league_matches.sort(key=lambda m: m["dt"], reverse=True)
+    if league_matches:
+        rows = []
+        for m in league_matches[:12]:
+            score = (f"{m['home_goals']}-{m['away_goals']}"
+                     if m["home_goals"] is not None else fmt_time(m["dt"]))
+            rows.append(f"<li>{_esc(m['home'])} {score} {_esc(m['away'])}"
+                        f" — {_esc(m['comp'])}، {fmt_day(riyadh_day(m['dt']))}</li>")
+        sections.append(f"<h2>مواعيد ونتائج مباريات {name}</h2><ul>"
+                        + "".join(rows) + "</ul>")
+    # أحدث الأخبار المرتبطة.
+    related = [i for i in items
+               if i.get("category") == league["category"]
+               and (league["category"] != "europe"
+                    or any(k in (i.get("title") or "") for k in league["keywords"]))][:10]
+    if related:
+        rows = "".join(
+            f'<li><a href="../{article_slug(i)}/">{_esc(i.get("title"))}</a></li>'
+            for i in related)
+        sections.append(f"<h2>أحدث أخبار {name}</h2><ul>{rows}</ul>")
+    # ملخصات فيديو.
+    videos = (_load_json_file(ROOT / "news" / "videos.json").get("items")
+              or _load_json_file(ROOT / "data" / "videos.json").get("items") or [])
+    league_videos = [v for v in videos
+                     if v.get("category") == league["category"]][:8]
+    if league_videos:
+        rows = "".join(f"<li>{_esc(v.get('title'))} — قناة {_esc(v.get('channel'))} الرسمية</li>"
+                       for v in league_videos)
+        sections.append(
+            f"<h2>ملخصات وأهداف {name}</h2><ul>{rows}</ul>"
+            '<p><a href="../../videos.html">شاهد ملخصات الأهداف في قسم الفيديوهات</a> '
+            "(تضمين رسمي من قنوات الدوريات على يوتيوب).</p>")
+    other = "".join(
+        f'<li><a href="../{o["slug"]}/">ترتيب {o["name"]} ومواعيد مبارياته</a></li>'
+        for o in LEAGUES if o["slug"] != slug)
+    sections.append(f"<h2>دوريات أخرى على GoalZone</h2><ul>{other}</ul>")
+    body = "\n".join(sections)
+    ld = {"@context": "https://schema.org", "@type": "WebPage",
+          "name": title, "description": desc, "url": url, "inLanguage": "ar",
+          "isPartOf": {"@type": "WebSite", "name": "GoalZone | نبض الملاعب",
+                       "url": f"{SITE_URL}/"}}
+    ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    return f"""<!DOCTYPE html>
+<!-- goalzone-generated-league -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b14">
+<title>{_esc(title)} | GoalZone نبض الملاعب</title>
+<meta name="description" content="{_esc(desc)}">
+<link rel="canonical" href="{url}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoalZone | نبض الملاعب">
+<meta property="og:title" content="{_esc(title)}">
+<meta property="og:description" content="{_esc(desc)}">
+<meta property="og:image" content="{OG_IMAGE}">
+<meta property="og:url" content="{url}">
+<meta property="og:locale" content="ar_AR">
+<script type="application/ld+json">{ld_json}</script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *{{margin:0;padding:0;box-sizing:border-box}}
+  body{{background:linear-gradient(180deg,#0a101f,#070b14 340px);color:#eef3ff;font-family:'Cairo',system-ui,sans-serif;padding:1.4rem 1rem 4rem;max-width:820px;margin:0 auto;min-height:100vh;line-height:1.9}}
+  a{{color:#2ee66b;text-decoration:none}} a:hover{{text-decoration:underline}}
+  header{{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.6rem}}
+  .brand{{font-weight:900;font-size:1.25rem;color:#eef3ff}} .brand span{{color:#2ee66b}}
+  nav a{{color:#93a3bf;font-weight:700;margin-inline-start:1rem}}
+  article{{background:linear-gradient(160deg,#141f33,#101827);border:1px solid rgba(148,175,220,.16);border-radius:20px;padding:1.6rem 1.4rem}}
+  h1{{font-size:1.55rem;line-height:1.65;font-weight:900;margin-bottom:.8rem}}
+  h2{{font-size:1.15rem;margin:1.4rem 0 .5rem;color:#2ee66b}}
+  p,li{{margin-bottom:.6rem}} li{{margin-inline-start:1.2rem}}
+  footer{{text-align:center;color:#93a3bf;margin-top:2rem;font-size:.85rem}}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6129201920835565" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-6129201920835565">
+</head>
+<body>
+<header>
+  <a class="brand" href="../../">Goal<span>Zone</span> | نبض الملاعب</a>
+  <nav><a href="../../">المباريات</a><a href="../">الأخبار</a><a href="../../videos.html">فيديوهات</a></nav>
+</header>
+<article>
+  <h1>{_esc(title)}</h1>
+{body}
+</article>
+<footer><a href="../../about/">من نحن</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../contact/">اتصل بنا</a> · <a href="../../terms/">شروط الاستخدام</a><br>جميع الحقوق محفوظة © GoalZone | نبض الملاعب</footer>
+</body>
+</html>
+"""
+
+
+def _inject_static_news(items):
+    """أحدث العناوين ثابتة في صفحة الأخبار نفسها حتى يراها الزاحف
+    دون انتظار JavaScript؛ تُحدَّث مع كل دورة ساعية."""
+    page = ROOT / "news" / "index.html"
+    try:
+        html_text = page.read_text(encoding="utf-8")
+    except OSError:
+        return 0
+    start, end = "<!-- gz-static-news:start -->", "<!-- gz-static-news:end -->"
+    if start not in html_text or end not in html_text:
+        return 0
+    cards = []
+    for item in items[:20]:
+        dt = parse_dt(item.get("publishedAt"))
+        date_ar = fmt_day(dt.astimezone(RIYADH).date()) if dt else ""
+        cards.append(
+            f'  <a href="{article_slug(item)}/" class="article-card">\n'
+            f'    <span class="date">{_esc(CAT_NAMES.get(item.get("category"), ""))}'
+            f' · {_esc(date_ar)}</span>\n'
+            f'    <h2>{_esc(item.get("title"))}</h2>\n'
+            f'    <p>{_esc(item.get("excerpt"))}</p>\n  </a>')
+    block = (start + "\n" + "\n".join(cards) + "\n  " + end)
+    new_text = re.sub(re.escape(start) + r".*?" + re.escape(end),
+                      lambda _m: block, html_text, flags=re.S)
+    return _write_if_changed(page, new_text)
+
+
 def generate_seo_files(items):
     """يولّد صفحات المقالات الثابتة وخرائط الموقع والأخبار وخلاصة RSS."""
     items = [i for i in items if i.get("id") and i.get("title")]
@@ -923,12 +1214,19 @@ def generate_seo_files(items):
                          key=_score, reverse=True)[:4]
         page = ROOT / "news" / article_slug(item) / "index.html"
         changed += _write_if_changed(page, _article_page(item, related))
+    # صفحات هبوط الدوريات + عناوين ثابتة في صفحة الأخبار (قابلة للزحف).
+    for league in LEAGUES:
+        page = ROOT / "news" / league["slug"] / "index.html"
+        changed += _write_if_changed(page, _league_page(league, items))
+    changed += _inject_static_news(items)
     # حذف صفحات مقالات خرجت من قائمة الاحتفاظ (علامة التوليد فقط).
     news_dir = ROOT / "news"
+    league_slugs = {league["slug"] for league in LEAGUES}
     if news_dir.is_dir():
         for child in news_dir.iterdir():
             page = child / "index.html"
-            if child.is_dir() and child.name not in ids and page.is_file():
+            if (child.is_dir() and child.name not in ids
+                    and child.name not in league_slugs and page.is_file()):
                 try:
                     if "goalzone-generated-article" in page.read_text(encoding="utf-8"):
                         shutil.rmtree(child)
@@ -941,6 +1239,8 @@ def generate_seo_files(items):
                 if latest else now.date().isoformat())
     urls = [(f"{SITE_URL}/", home_mod, "1.0"), (f"{SITE_URL}/news/", home_mod, "0.9"),
             (f"{SITE_URL}/videos.html", home_mod, "0.9")]
+    for league in LEAGUES:
+        urls.append((f"{SITE_URL}/news/{league['slug']}/", home_mod, "0.9"))
     for _slug in ("about", "privacy", "contact", "terms"):
         urls.append((f"{SITE_URL}/{_slug}/", "2026-12-20", "0.5"))
     for item in items:

@@ -108,9 +108,47 @@
     <button type="button" class="chip" data-cat="europe">أوروبا</button>
     <button type="button" class="chip" data-cat="arab">عربي</button>
   </div>
+  <input type="search" id="videoSearch" placeholder="ابحث في الملخصات: الهلال، الأهلي، ريال مدريد…"
+         aria-label="ابحث في فيديوهات الأهداف"
+         style="width:100%;padding:.8rem 1rem;margin:.4rem 0 1rem;border-radius:14px;border:1px solid rgba(148,175,220,.28);background:#101827;color:#eef3ff;font-family:inherit;font-weight:700;">
   <div class="grid" id="grid">
-    <div class="empty">جاري تحميل الفيديوهات…</div>
+    <div class="empty">ملخصات وأهداف الدوري السعودي والمصري والدوريات الأوروبية من القنوات الرسمية على يوتيوب، بتحديث تلقائي كل ساعة.</div>
   </div>
+  <section aria-label="أحدث ملخصات الأهداف">
+    <h2>أحدث ملخصات الأهداف</h2>
+    <ul id="staticVideos">
+    <!-- gz-static-videos:start -->
+      <li>أهداف مباراة | بترول أسيوط - م. السويس بتروجيت | 2/1 | في الجولة الـ 12 من دوري ORA — قناة ON Sport الرسمية على يوتيوب</li>
+      <li>1 Hour of Champions League Goals — قناة UEFA الرسمية على يوتيوب</li>
+      <li>BSF Goal of the Week nominees - RSL Matchweek 9 — قناة دوري روشن السعودي الرسمية على يوتيوب</li>
+      <li>ROMA-JUVENTUS 0-3 | EXTENDED HIGHLIGHTS | SERIE A 2026/27 — قناة Serie A الرسمية على يوتيوب</li>
+      <li>EVERY GOAL Scored By INTER So Far This Season | Serie A 2026/27 — قناة Serie A الرسمية على يوتيوب</li>
+      <li>TODOS LOS GOLES de la JORNADA 17 | LALIGA EA SPORTS 2026/27 — قناة LALIGA الرسمية على يوتيوب</li>
+      <li>ATALANTA-NAPOLI 2-2 | EXTENDED HIGHLIGHTS | SERIE A 2026/27 — قناة Serie A الرسمية على يوتيوب</li>
+      <li>Lazio is a GOAL MACHINE 🤯 | 3 Goals in 10 Minutes UNCUT | Serie A ENILIVE 2026/27 — قناة Serie A الرسمية على يوتيوب</li>
+      <li>ملخص مباراة أتلتيك بيلباو وريال بيتيس | الدوري الإسباني - الجولة 17#الدوري_الإسباني — قناة beIN SPORTS الرسمية على يوتيوب</li>
+      <li>ATHLETIC CLUB 2 - 1 REAL BETIS | RESUMEN LALIGA EA SPORTS — قناة LALIGA الرسمية على يوتيوب</li>
+      <li>ملخص المباراة: الاتحاد ضد الشباب 4-4 | الجولة 9 من دوري روشن السعودي — قناة رياضة ثمانية الرسمية على يوتيوب</li>
+      <li>أهداف المباراة: الاتحاد ضد الشباب 4-4 | الجولة 9 من دوري روشن السعودي — قناة رياضة ثمانية الرسمية على يوتيوب</li>
+      <li>التمريرة: كاراسكو 🧠 الهدف: مارتينيز 🇨🇴⚽ — قناة دوري روشن السعودي الرسمية على يوتيوب</li>
+      <li>هدف عالمي في قمة #الاتحاد_الشباب 🥶🇧🇪 — قناة دوري روشن السعودي الرسمية على يوتيوب</li>
+      <li>ملخص مباراة طرابزون سبور وكوجالي سبور | الدوري التركي الممتاز - الجولة 16 — قناة beIN SPORTS الرسمية على يوتيوب</li>
+      <li>ملخص المباراة: الرياض ضد الهلال 0-4 | الجولة 9 من دوري روشن السعودي — قناة رياضة ثمانية الرسمية على يوتيوب</li>
+      <li>أهداف المباراة: الرياض ضد الهلال 0-4 | الجولة 9 من دوري روشن السعودي — قناة رياضة ثمانية الرسمية على يوتيوب</li>
+      <li>EVERY GOAL Scored By Donyell Malen So Far This Season | Serie A 2026/27 — قناة Serie A الرسمية على يوتيوب</li>
+      <li>Juve put on a THREE-goal show in Rome! ⚪⚫🔥 — قناة Serie A الرسمية على يوتيوب</li>
+      <li>How Close Was This Haaland Goal 😱 — قناة Premier League الرسمية على يوتيوب</li>
+      <li>No Christmas Gifts From Hoffenheim! | UNION BERLIN - HOFFENHEIM | Highlights | MD 14 – Bundesliga — قناة Bundesliga الرسمية على يوتيوب</li>
+      <li>Back To Their Old Selves! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga — قناة Bundesliga الرسمية على يوتيوب</li>
+      <li>Leverkusen top at Christmas! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | Bundesliga — قناة Bundesliga الرسمية على يوتيوب</li>
+      <li>Wild 5-Goal Battle! | FC AUGSBURG - SC PADERBORN | Highlights | Matchday 14 – Bundesliga 2026/27 — قناة Bundesliga الرسمية على يوتيوب</li>
+    <!-- gz-static-videos:end -->
+    </ul>
+    <p>صفحات الدوريات: <a href="news/saudi-league/">الدوري السعودي</a> ·
+    <a href="news/egypt-league/">الدوري المصري</a> ·
+    <a href="news/premier-league/">الدوري الإنجليزي</a> ·
+    <a href="news/la-liga/">الدوري الإسباني</a></p>
+  </section>
   <div class="disclaimer">
     جميع الفيديوهات في هذه الصفحة ملك لأصحابها من الدوريات والناقلين الرسميين، وتُعرض هنا بالتضمين الرسمي من يوتيوب فقط دون تنزيل أو إعادة رفع، والمشاهدات تذهب لقنواتهم. قد يختلف توفر بعض الفيديوهات حسب البلد. لطلب إزالة أي فيديو تواصل معنا من صفحة <a href="contact/">اتصل بنا</a>.
   </div>
@@ -147,7 +185,12 @@ function relDate(iso){
 
 function render(){
   const grid = document.getElementById("grid");
-  const items = allVideos.filter(v => activeCat === "all" || v.category === activeCat);
+  const q = (document.getElementById("videoSearch").value || "").trim().toLowerCase();
+  const items = allVideos.filter(v => (activeCat === "all" || v.category === activeCat) &&
+    (!q || (v.title + " " + v.channel).toLowerCase().includes(q)));
+  document.querySelectorAll("#staticVideos li").forEach(li => {
+    li.style.display = (!q || li.textContent.toLowerCase().includes(q)) ? "" : "none";
+  });
   if(!items.length){
     grid.innerHTML = '<div class="empty">لا فيديوهات في هذا القسم الآن، جرّب قسمًا آخر.</div>';
     return;
@@ -172,6 +215,7 @@ function render(){
   });
 }
 
+document.getElementById("videoSearch").addEventListener("input", render);
 document.getElementById("filters").addEventListener("click", e => {
   const chip = e.target.closest(".chip"); if(!chip) return;
   document.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c === chip));
