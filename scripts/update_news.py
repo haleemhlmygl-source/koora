@@ -120,6 +120,12 @@ TEAM_AR = {
     "USM Alger": "اتحاد الجزائر", "CS Sfaxien": "الصفاقسي",
     "Club Africain": "الإفريقي التونسي", "Simba SC": "سيمبا",
     "Young Africans": "يانج أفريكانز", "Orlando Pirates": "أورلاندو بايرتس",
+    "Brighton Hove": "برايتون", "Ghazl El Mehalla": "غزل المحلة",
+    "El Mokawloon": "المقاولون العرب", "Enppi": "إنبي",
+    "Asyut Petrol": "بترول أسيوط", "Abu Qair Semad": "أبو قير للأسمدة",
+    "Olympic El Qanah": "القناة", "El Gaish": "طلائع الجيش",
+    "Al Masry Club": "المصري", "Ismaily SC": "الإسماعيلي",
+    "Al Ittihad": "الاتحاد", "Al Ahli Saudi": "الأهلي السعودي",
 }
 CAT_NAMES = {"egypt": "مصر", "saudi": "السعودية", "arab": "الكرة العربية",
              "africa": "أفريقيا", "europe": "أوروبا"}
