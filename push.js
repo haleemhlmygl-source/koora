@@ -78,10 +78,20 @@ async function subscribe() {
     localStorage.setItem('gz_push_token', token);
     onMessage(messaging, (payload) => {
       const n = payload.data || payload.notification || {};
+      // على أندرويد new Notification() لا يعمل؛ العرض لازم يكون من
+      // عامل الخدمة نفسه، خصوصًا والموقع مفتوح في المقدمة.
       if (Notification.permission === 'granted') {
-        new Notification(n.title || 'GoalZone | نبض الملاعب', {
-          body: n.body || '', icon: 'icon-192.png'
-        });
+        registration.showNotification(n.title || 'GoalZone | نبض الملاعب', {
+          body: n.body || '',
+          icon: 'icon-192.png',
+          badge: 'icon-192.png',
+          dir: 'rtl',
+          lang: 'ar',
+          tag: 'goalzone-' + Date.now(),
+          renotify: true,
+          vibrate: [200, 100, 200],
+          data: { url: n.url || './' }
+        }).catch(() => {});
       }
     });
     setState('تمام! هتوصلك إشعارات الأهداف والنتائج والأخبار المهمة لكل المباريات.', true);
