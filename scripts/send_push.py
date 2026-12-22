@@ -175,10 +175,11 @@ def list_tokens(token):
 
 def send(token, device_token, event):
     url = f"https://fcm.googleapis.com/v1/projects/{PROJECT}/messages:send"
+    # data-only: عامل الخدمة هو اللي بيعرض الإشعار مرة واحدة
+    # (وجود notification كان ممكن يعرضه مرتين).
     payload = {"message": {
         "token": device_token,
-        "notification": {"title": event["title"], "body": event["body"]},
-        "data": {"url": event["url"]},
+        "data": {"title": event["title"], "body": event["body"], "url": event["url"]},
         "webpush": {"fcm_options": {"link": "https://nabdkoora.pages.dev/" + event["url"].lstrip("./")}},
     }}
     http_json(url, token, payload)
@@ -192,6 +193,20 @@ def main():
               "حتى يُضاف السر في GitHub Actions.")
         return 0
     state = load_json(STATE, {"matches": {}, "news_ids": [], "sent": []})
+    if os.environ.get("TEST_PUSH") == "1":
+        token = access_token(json.loads(raw))
+        devices = list_tokens(token)
+        event = {"title": "🔔 إشعار تجريبي | GoalZone",
+                 "body": "الإشعارات شغالة! هتوصلك الأهداف والنتائج والأخبار المهمة.",
+                 "url": "./"}
+        ok = 0
+        for device in devices:
+            try:
+                send(token, device, event); ok += 1
+            except Exception as exc:
+                print(f"تحذير: فشل إرسال تجريبي لجهاز: {exc}")
+        print(f"إشعار تجريبي: مشتركون {len(devices)}، نجح {ok}")
+        return 0
     events, new_state = collect_events(now, state)
     today_key = now.date().isoformat()
     sent_today = sum(1 for s in new_state["sent"] if s.startswith(today_key))
