@@ -1011,6 +1011,12 @@ def load_existing():
 
 
 def main():
+    # فيديوهات الأهداف تُحدَّث مع نفس الدورة الساعية؛ فشلها لا يوقف الأخبار.
+    try:
+        import update_videos
+        update_videos.main()
+    except Exception as exc:
+        warn(f"تعذر تحديث فيديوهات الأهداف: {exc}")
     now = datetime.now(RIYADH)
     today = now.date()
     days = [today - timedelta(days=1), today, today + timedelta(days=1)]

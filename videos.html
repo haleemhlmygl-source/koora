@@ -179,9 +179,12 @@ document.getElementById("filters").addEventListener("click", e => {
   render();
 });
 
-fetch("data/videos.json", {cache:"no-cache"})
-  .then(r => { if(!r.ok) throw new Error(r.status); return r.json(); })
-  .then(data => {
+Promise.allSettled(["data/videos.json", "news/videos.json"].map(u =>
+    fetch(u, {cache:"no-cache"}).then(r => { if(!r.ok) throw new Error(r.status); return r.json(); })))
+  .then(results => {
+    const ok = results.filter(r => r.status === "fulfilled").map(r => r.value);
+    if(!ok.length) throw new Error("no videos data");
+    const data = ok.sort((a,b) => String(b.generatedAt||"").localeCompare(String(a.generatedAt||"")))[0];
     allVideos = (data.items || []).filter(v => v.embeddable !== false);
     if(data.generatedAt){
       document.getElementById("videosMeta").textContent =

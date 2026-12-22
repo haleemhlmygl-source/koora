@@ -204,11 +204,22 @@ def main():
     except (OSError, ValueError):
         pass
     if old_payload and old_payload.get("items") == items:
+        mirror = ROOT / "news" / "videos.json"
+        if not mirror.exists():
+            mirror.parent.mkdir(parents=True, exist_ok=True)
+            mirror.write_text(OUT.read_text(encoding="utf-8"),
+                              encoding="utf-8")
         print(f"فيديوهات الأهداف لم تتغير ({len(items)} فيديو).")
         return 0
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1),
-                   encoding="utf-8")
+    text = json.dumps(payload, ensure_ascii=False, indent=1)
+    OUT.write_text(text, encoding="utf-8")
+    # مرآة داخل news/: خطوة الحفظ في التحديث الساعي تحفظ مجلد news
+    # ولا تشمل data/videos.json بعد، فالمرآة تضمن وصول التحديث
+    # للموقع كل ساعة دون تعديل ملف الـWorkflow.
+    mirror = ROOT / "news" / "videos.json"
+    mirror.parent.mkdir(parents=True, exist_ok=True)
+    mirror.write_text(text, encoding="utf-8")
     cats = sorted({i["category"] for i in items})
     print(f"كتبنا {OUT} بعدد {len(items)} فيديو أهداف/ملخصات، "
           f"تصنيفات: {cats}، قنوات فاشلة: {failures or 'لا شيء'}.")
