@@ -69,10 +69,18 @@
     0,
     0
    ],
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "date": "2026-12-22"
   },
   "x1612310": {
+   "score": [
+    1,
+    2
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-22"
+  },
+  "x1612311": {
    "score": [
     0,
     0
@@ -80,14 +88,12 @@
    "status": "IN_PLAY",
    "date": "2026-12-22"
   },
-  "x1612311": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-22"
-  },
   "x1612312": {
-   "score": null,
-   "status": "TIMED",
+   "score": [
+    1,
+    0
+   ],
+   "status": "IN_PLAY",
    "date": "2026-12-22"
   },
   "567383": {
@@ -123,8 +129,11 @@
    "date": "2026-12-21"
   },
   "567384": {
-   "score": null,
-   "status": "TIMED",
+   "score": [
+    0,
+    0
+   ],
+   "status": "IN_PLAY",
    "date": "2026-12-22"
   },
   "567385": {
@@ -142,67 +151,68 @@
   "headline-2026-12-21",
   "live-2026-12-21",
   "live-2026-12-22",
-  "news-084ebf235c236931",
+  "news-04a49ecd9392ddf4",
+  "news-0838d58f005ca0b7",
+  "news-0928a8eb09793f93",
   "news-0c0e872da8aa2909",
-  "news-0ed0fee202d2abcd",
-  "news-0f46d5872f4ad82a",
   "news-119ce57f0737a85d",
+  "news-157a48c5175c87d7",
   "news-159720ae9f24e890",
-  "news-165328e30fd407c3",
+  "news-1627efb9a7078c80",
   "news-1c897005a3436be5",
-  "news-21e3bb82f7238cef",
-  "news-232b51b7887a7189",
+  "news-1eec555e30b61974",
   "news-2a78ea8b939756be",
   "news-2e14c188c56c0eed",
-  "news-2ef4d8404dd7dd1b",
-  "news-317fd477a3b56723",
   "news-333c748100b1bbd8",
   "news-35fe6b53c5a10a38",
   "news-3b4f88c4bbbbb297",
   "news-43a22f4fc4e8c193",
   "news-43ff1263ece8e31d",
   "news-445646a2c9720c4d",
+  "news-4605bdbc9fe9530d",
   "news-49124db0542af5bd",
   "news-4afe2c9a4f8f0d93",
+  "news-57007543d868eb5d",
   "news-57be5af93bce5927",
   "news-5e767c07e0d2e0c7",
-  "news-5ff96d42bf2ba354",
+  "news-64582b23dc5753a4",
   "news-656e5a33e78ca17c",
   "news-659b5f53a8469153",
   "news-67a638aa6ac907eb",
   "news-6bbb15d476f6cf45",
   "news-727a3a05475f965b",
   "news-744e0e8fa2dc5ed2",
-  "news-75af9222ad36ac25",
-  "news-75c594af27455c6b",
+  "news-7546cefc71457f10",
   "news-77b0a1faedceafc2",
-  "news-79be0c0f16f7947b",
-  "news-81fae5cc0d67f153",
+  "news-813908cb9f1b5704",
   "news-82752d6e7570c4aa",
-  "news-8433bf37b801bf65",
+  "news-8f6543bff9a9ec69",
   "news-907f849dd1efc092",
   "news-959fad077ec0f017",
   "news-95dc60488582936b",
-  "news-a0a774636dbe7c5f",
   "news-a5a2be3ae34623f9",
   "news-a612bdc5b1b1efe4",
-  "news-a8bd574ceddc8ef6",
-  "news-a9b0cbc50130b9e0",
+  "news-a92f817b01453632",
   "news-aa282df58734e905",
   "news-aed17f035dbe117e",
+  "news-b653832c9442f6df",
   "news-b7ed2c0105c6d638",
   "news-b9cc0c881080f718",
+  "news-b9e35fdb2e2a000e",
   "news-c409c974d6ebb4e2",
   "news-c601c755f2865dd4",
   "news-c69fe17967556f3f",
-  "news-c86f26d03b51aa2a",
+  "news-c6afc6a16d26eb8f",
   "news-c91fa7d75b95b2cc",
-  "news-cf25b904c4cb859f",
   "news-cfb32b4aee666e32",
-  "news-d7d6ed3f10367024",
+  "news-d5370f149b6763bd",
   "news-d8694b825ebcf625",
+  "news-da82171d4b71d558",
+  "news-de7596414e78602e",
+  "news-deb25e695ffe6260",
   "news-e1409810ffeffbfa",
   "news-e424a72045fcb7d9",
+  "news-e5654ffb61a1e160",
   "news-e84505a206408271",
   "news-ea91c9ee82c1aab9",
   "news-ef93a8ddd4fc0191",
@@ -212,9 +222,9 @@
   "news-f7a52e5e769805b5",
   "news-fb612c3870031051",
   "results-africa-2026-12-20",
+  "results-egypt-2026-12-22",
   "results-europe-2026-12-20",
   "results-europe-2026-12-21",
-  "results-saudi-2026-12-20",
   "results-saudi-2026-12-21",
   "standings-bl1-2026-12-21",
   "standings-bl1-2026-12-22",
@@ -232,7 +242,10 @@
   "2026-12-22T12:31:52.626888+03:00",
   "2026-12-22T14:26:21.415439+03:00",
   "2026-12-22T16:30:50.867839+03:00",
-  "2026-12-22T18:31:39.527864+03:00"
+  "2026-12-22T18:31:39.527864+03:00",
+  "2026-12-22T22:14:47.605245+03:00",
+  "2026-12-22T22:14:47.605245+03:00",
+  "2026-12-22T22:14:47.605245+03:00"
  ],
  "test_nonce": "test-2026-12-22-night2"
 }

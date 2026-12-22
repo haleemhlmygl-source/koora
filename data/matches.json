@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T20:09:00.224993+03:00",
+ "generatedAt": "2026-12-22T22:14:30.584407+03:00",
  "source": "API-Football (خطة مجانية)",
  "matches": [
   {
@@ -335,8 +335,8 @@
   {
    "id": "x1612311",
    "utcDate": "2026-12-22T21:00:00+03:00",
-   "status": "TIMED",
-   "statusDetail": null,
+   "status": "IN_PLAY",
+   "statusDetail": 46,
    "competition": {
     "code": "EGY",
     "name": "الدوري المصري الممتاز",
@@ -359,8 +359,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "source": "api-football"
@@ -368,8 +368,8 @@
   {
    "id": "x1612312",
    "utcDate": "2026-12-22T21:00:00+03:00",
-   "status": "TIMED",
-   "statusDetail": null,
+   "status": "IN_PLAY",
+   "statusDetail": 54,
    "competition": {
     "code": "EGY",
     "name": "الدوري المصري الممتاز",
@@ -392,8 +392,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "source": "api-football"

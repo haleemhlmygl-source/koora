@@ -1,6 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nabdkoora.pages.dev/news/live-2026-12-22/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T22:14:18.009193+03:00</news:publication_date>
+<news:title>نتائج المباريات المباشرة الآن: Braga ضد Acad. Viseu</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-22/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T22:14:18.009193+03:00</news:publication_date>
+<news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: سبورتينج لشبونة ضد Estoril Praia وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/news-b653832c9442f6df/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T21:41:20+03:00</news:publication_date>
+<news:title>من بلد رونالدو وأغضب ميسي.. من هو حكم مباراة النصر والأهلي في السوبر السعودي؟</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/news-8f6543bff9a9ec69/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T21:40:22+03:00</news:publication_date>
+<news:title>&quot;بابا نويل رافينيا&quot; وزوجته ينشران البهجة في البرازيل.. لفتة رائعة تتوج عامًا استثنائيًا</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/news-b9e35fdb2e2a000e/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T21:38:23+03:00</news:publication_date>
+<news:title>ميلان في مأزق.. عرض مغرٍ يهدد صفقة إندريك</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/news-1eec555e30b61974/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T21:26:22+03:00</news:publication_date>
+<news:title>إيرادات تاريخية وأرباح هزيلة.. الوجه الآخر لثروة ريال مدريد</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/news-0838d58f005ca0b7/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T21:18:55+03:00</news:publication_date>
+<news:title>&quot;نحن الضحية الكبرى&quot;، الهجوم الإسباني على المغرب يتصاعد وسط مخاوف من خسارة &quot;سباق المونديال&quot;</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/news-813908cb9f1b5704/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T21:09:59+03:00</news:publication_date>
+<news:title>قبل السوبر.. مدير لاتسيو يسخر من صدارة الدوري: نحن مستأجرون ونأمل ألا يطردونا!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/news-4605bdbc9fe9530d/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-22T21:06:59+03:00</news:publication_date>
+<news:title>من تدريبات الأهلي.. فيديو يحسم موقف ميندي في نهائي السوبر</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/results-egypt-2026-12-22/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -17,27 +89,11 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/news-f7b698f8da91a4e8/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-22T20:33:12+03:00</news:publication_date>
-<news:title>بيلينجهام يذرف الدموع في إنجلترا بحضور جدته.. فما السبب؟</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/news-7546cefc71457f10/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-22T20:21:01+03:00</news:publication_date>
 <news:title>اصطياد في الماء العكر؟.. واقعة برشلونة وسوسيداد تثير الجدل مجددا</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/live-2026-12-22/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-22T20:08:29.052698+03:00</news:publication_date>
-<news:title>نتائج المباريات المباشرة الآن: Abu Qair Semad ضد Wadi Degla، Asyut Petrol ضد Enppi</news:title>
 </news:news>
 </url>
 <url>
@@ -537,54 +593,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/news-084ebf235c236931/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-22T07:00:00+03:00</news:publication_date>
-<news:title>الزمالك يختتم استعداداته لمواجهة طلائع الجيش في الدوري</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/news-c86f26d03b51aa2a/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-22T06:30:00+03:00</news:publication_date>
-<news:title>بترول أسيوط يصطدم بالشرقية إنبي في صراع تحسين المراكز بالدوري</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/news-a9b0cbc50130b9e0/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-22T06:00:00+03:00</news:publication_date>
-<news:title>اليوم.. أبو قير للأسمدة يواجه وادي دجلة في الجولة 12 بالدوري</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/news-0ed0fee202d2abcd/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-22T06:00:00+03:00</news:publication_date>
-<news:title>رونالدو يتفوق بفارق كبير على ميسي في أهداف القدم الضعيفة.. وجوميز صاحب المفاجأة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/news-75af9222ad36ac25/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-22T05:30:00+03:00</news:publication_date>
-<news:title>ترتيب الدوري المصري.. بيراميدز في الصدارة والأهلي وصيفًا</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/news-a0a774636dbe7c5f/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-22T05:00:00+03:00</news:publication_date>
-<news:title>المصري يختتم استعداداته لمواجهة الجونة في الدوري</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/results-europe-2026-12-21/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -630,14 +638,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-22T00:18:51.381969+03:00</news:publication_date>
 <news:title>Al-Hilal Saudi FC يكتسح Al Riyadh 4-0 في دوري روشن السعودي</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-22/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-22T00:18:51.381969+03:00</news:publication_date>
-<news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Braga ضد Acad. Viseu وأبرز المواجهات</news:title>
 </news:news>
 </url>
 <url>
