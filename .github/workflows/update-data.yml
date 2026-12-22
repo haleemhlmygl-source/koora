@@ -42,6 +42,12 @@ jobs:
           pip install --quiet google-auth requests
           python3 scripts/send_push.py
 
+- name: النشر على قناة تليجرام
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: "@GoalZoneNabd"
+        run: python3 scripts/post_telegram.py
+
       - name: حفظ البيانات إذا تغيرت
         run: |
           git config user.name "goalzone-bot"
