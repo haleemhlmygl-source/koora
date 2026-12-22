@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v6';
+const CACHE_VERSION = 'v7';
 const CACHE_NAME = `goalzone-${CACHE_VERSION}`;
 const SHELL_FILES = ['./', './index.html', './manifest.json'];
 
@@ -71,12 +71,15 @@ const messaging = firebase.messaging();
 messaging.onBackgroundMessage((payload) => {
   const n = payload.notification || {};
   const data = payload.data || {};
-  self.registration.showNotification(data.title || n.title || 'GoalZone | نبض الملاعب', {
+  return self.registration.showNotification(data.title || n.title || 'GoalZone | نبض الملاعب', {
     body: data.body || n.body || '',
     icon: 'icon-192.png',
     badge: 'icon-192.png',
     dir: 'rtl',
     lang: 'ar',
+    tag: 'goalzone-' + Date.now(),
+    renotify: true,
+    vibrate: [200, 100, 200],
     data: { url: data.url || './' }
   });
 });

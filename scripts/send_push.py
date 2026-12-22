@@ -171,6 +171,9 @@ def list_tokens(token):
         value = (fields.get("token") or {}).get("stringValue")
         if value:
             tokens.append(value)
+            ua = (fields.get("ua") or {}).get("stringValue") or "?"
+            created = (fields.get("createdAt") or {}).get("timestampValue") or "?"
+            print(f"مشترك: ua={ua[:120]} createdAt={created}")
     return tokens
 
 
@@ -181,7 +184,8 @@ def send(token, device_token, event):
     payload = {"message": {
         "token": device_token,
         "data": {"title": event["title"], "body": event["body"], "url": event["url"]},
-        "webpush": {"fcm_options": {"link": "https://nabdkoora.pages.dev/" + event["url"].lstrip("./")}},
+        "webpush": {"headers": {"Urgency": "high", "TTL": "3600"},
+                    "fcm_options": {"link": "https://nabdkoora.pages.dev/" + event["url"].lstrip("./")}},
     }}
     http_json(url, token, payload)
 
