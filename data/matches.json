@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T00:24:09.175215+03:00",
+ "generatedAt": "2026-12-23T06:16:47.830244+03:00",
  "source": "API-Football (خطة مجانية)",
  "matches": [
   {
@@ -247,16 +247,16 @@
    "round": "Final",
    "venue": "Jaber Al Ahmad International Stadium",
    "homeTeam": {
-    "id": "x2939",
-    "name": "Al-Nassr",
-    "shortName": "Al-Nassr",
-    "crest": "https://media.api-sports.io/football/teams/2939.png"
-   },
-   "awayTeam": {
     "id": "x2929",
     "name": "Al-Ahli Jeddah",
     "shortName": "Al-Ahli Jeddah",
     "crest": "https://media.api-sports.io/football/teams/2929.png"
+   },
+   "awayTeam": {
+    "id": "x2939",
+    "name": "Al-Nassr",
+    "shortName": "Al-Nassr",
+    "crest": "https://media.api-sports.io/football/teams/2939.png"
    },
    "score": {
     "fullTime": {
