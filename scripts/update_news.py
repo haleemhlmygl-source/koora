@@ -1013,7 +1013,7 @@ def _article_page(item, related):
 <body>
 <header>
   <a class="brand" href="../../">Goal<span>Zone</span> | نبض الملاعب</a>
-  <nav><a href="../../">المباريات</a><a href="../">الأخبار</a></nav>
+  <nav><a href="../../">المباريات</a><a href="../">الأخبار</a><a href="../../live.html">شاهد مجانًا</a></nav>
 </header>
 <a class="back" href="../">← كل الأخبار</a>
 <article>
@@ -1211,7 +1211,7 @@ def _league_page(league, items):
 <body>
 <header>
   <a class="brand" href="../../">Goal<span>Zone</span> | نبض الملاعب</a>
-  <nav><a href="../../">المباريات</a><a href="../">الأخبار</a><a href="../../videos.html">فيديوهات</a></nav>
+  <nav><a href="../../">المباريات</a><a href="../">الأخبار</a><a href="../../videos.html">فيديوهات</a><a href="../../live.html">شاهد مجانًا</a></nav>
 </header>
 <article>
   <h1>{_esc(title)}</h1>
@@ -1292,7 +1292,8 @@ def generate_seo_files(items):
     home_mod = (latest.astimezone(RIYADH).date().isoformat()
                 if latest else now.date().isoformat())
     urls = [(f"{SITE_URL}/", home_mod, "1.0"), (f"{SITE_URL}/news/", home_mod, "0.9"),
-            (f"{SITE_URL}/videos.html", home_mod, "0.9")]
+            (f"{SITE_URL}/videos.html", home_mod, "0.9"),
+            (f"{SITE_URL}/live.html", home_mod, "0.9")]
     for league in LEAGUES:
         urls.append((f"{SITE_URL}/news/{league['slug']}/", home_mod, "0.9"))
     # صفحات الفرق الثابتة (teams/<slug>/): تبقى في الخريطة مع كل توليد ساعي.
