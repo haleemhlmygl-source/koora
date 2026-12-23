@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T06:16:47.830244+03:00",
+ "generatedAt": "2026-12-23T09:31:13.925093+03:00",
  "source": "API-Football (خطة مجانية)",
  "matches": [
   {
@@ -212,7 +212,7 @@
    },
    "category": "egypt",
    "round": "Regular Season - 12",
-   "venue": "Borg El Arab Stadium",
+   "venue": "New Suez Stadium",
    "homeTeam": {
     "id": "x1031",
     "name": "AL Masry",
