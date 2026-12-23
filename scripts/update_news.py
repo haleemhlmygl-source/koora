@@ -1021,6 +1021,11 @@ def _article_page(item, related):
   <h1>{_esc(title)}</h1>
   <div class="meta">GoalZone | نبض الملاعب · <time datetime="{_esc(published)}">{date_ar}</time> بتوقيت الرياض</div>
 {body_html}
+  <div class="gz-share-row" style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem">
+    <span style="font-weight:900">شارك الخبر:</span>
+    <a target="_blank" rel="noopener" style="background:#182640;border:1px solid rgba(148,175,220,.28);color:#eef3ff;border-radius:999px;padding:.3rem 1rem;font-weight:800;font-size:.85rem" href="https://wa.me/?text={_esc(title)}%20|%20GoalZone%20{url}">واتساب</a>
+    <a target="_blank" rel="noopener" style="background:#182640;border:1px solid rgba(148,175,220,.28);color:#eef3ff;border-radius:999px;padding:.3rem 1rem;font-weight:800;font-size:.85rem" href="https://t.me/share/url?url={url}&text={_esc(title)}">تيليجرام</a>
+  </div>
 </article>
 <section class="related">
   <h2>مواعيد ونتائج وترتيب على GoalZone</h2>
@@ -1037,6 +1042,7 @@ def _article_page(item, related):
   </ul>
 </section>
 <footer><a href="../../about/">من نحن</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../contact/">اتصل بنا</a> · <a href="../../terms/">شروط الاستخدام</a><br>جميع الحقوق محفوظة © GoalZone | نبض الملاعب</footer>
+<script src="../../extras.js" defer></script>
 </body>
 </html>
 """
@@ -1144,6 +1150,18 @@ def _league_page(league, items):
             f"<h2>ملخصات وأهداف {name}</h2><ul>{rows}</ul>"
             '<p><a href="../../videos.html">شاهد ملخصات الأهداف في قسم الفيديوهات</a> '
             "(تضمين رسمي من قنوات الدوريات على يوتيوب).</p>")
+    _league_teams = {
+        "saudi-league": [("al-hilal", "الهلال"), ("al-nassr", "النصر"), ("al-ittihad", "الاتحاد")],
+        "egypt-league": [("al-ahly", "الأهلي"), ("zamalek", "الزمالك")],
+        "premier-league": [("liverpool", "ليفربول"), ("manchester-city", "مانشستر سيتي"), ("arsenal", "أرسنال")],
+        "la-liga": [("real-madrid", "ريال مدريد"), ("barcelona", "برشلونة")],
+    }.get(slug, [])
+    if _league_teams:
+        _tlinks = " · ".join(
+            f'<a href="../../teams/{s}/">أخبار {n} ومواعيد مبارياته</a>'
+            for s, n in _league_teams)
+        sections.append(f"<h2>صفحات فرق {name}</h2><p>{_tlinks} · "
+                        '<a href="../../teams/">كل صفحات الفرق</a></p>')
     other = "".join(
         f'<li><a href="../{o["slug"]}/">ترتيب {o["name"]} ومواعيد مبارياته</a></li>'
         for o in LEAGUES if o["slug"] != slug)
@@ -1200,6 +1218,7 @@ def _league_page(league, items):
 {body}
 </article>
 <footer><a href="../../about/">من نحن</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../contact/">اتصل بنا</a> · <a href="../../terms/">شروط الاستخدام</a><br>جميع الحقوق محفوظة © GoalZone | نبض الملاعب</footer>
+<script src="../../extras.js" defer></script>
 </body>
 </html>
 """
@@ -1276,6 +1295,12 @@ def generate_seo_files(items):
             (f"{SITE_URL}/videos.html", home_mod, "0.9")]
     for league in LEAGUES:
         urls.append((f"{SITE_URL}/news/{league['slug']}/", home_mod, "0.9"))
+    # صفحات الفرق الثابتة (teams/<slug>/): تبقى في الخريطة مع كل توليد ساعي.
+    urls.append((f"{SITE_URL}/teams/", home_mod, "0.9"))
+    for _team_slug in ("al-ahly", "zamalek", "al-hilal", "al-nassr", "al-ittihad",
+                       "real-madrid", "barcelona", "liverpool",
+                       "manchester-city", "arsenal"):
+        urls.append((f"{SITE_URL}/teams/{_team_slug}/", home_mod, "0.9"))
     for _slug in ("about", "privacy", "contact", "terms"):
         urls.append((f"{SITE_URL}/{_slug}/", "2026-12-20", "0.5"))
     for item in items:

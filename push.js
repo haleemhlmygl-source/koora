@@ -78,6 +78,20 @@ async function subscribe() {
     localStorage.setItem('gz_push_token', token);
     onMessage(messaging, (payload) => {
       const n = payload.data || payload.notification || {};
+      // فلترة المباريات حسب المفضلة في المقدمة أيضًا (نفس منطق عامل الخدمة):
+      // بلا مفضلة يصل الكل، والأخبار لا تُفلتر.
+      if (n.kind === 'match') {
+        try {
+          const favs = JSON.parse(localStorage.getItem('gz_following') || '[]');
+          if (Array.isArray(favs) && favs.length) {
+            const wanted = new Set();
+            favs.forEach(t => { wanted.add(String(t.id).toLowerCase()); wanted.add(String(t.name || '').toLowerCase()); });
+            const hit = [n.homeId, n.awayId, n.home, n.away]
+              .some(v => v && wanted.has(String(v).toLowerCase()));
+            if (!hit) return;
+          }
+        } catch (e) { /* عند الشك نعرض الإشعار */ }
+      }
       // على أندرويد new Notification() لا يعمل؛ العرض لازم يكون من
       // عامل الخدمة نفسه، خصوصًا والموقع مفتوح في المقدمة.
       if (Notification.permission === 'granted') {
@@ -94,7 +108,7 @@ async function subscribe() {
         }).catch(() => {});
       }
     });
-    setState('تمام! هتوصلك إشعارات الأهداف والنتائج والأخبار المهمة لكل المباريات.', true);
+    setState('تمام! هتوصلك إشعارات الأهداف والنتائج والأخبار المهمة. لو اخترت فرقًا مفضلة، إشعارات المباريات هتكون لفرقك بس.', true);
   } catch (e) {
     console.error(e);
     setState('حصل خطأ أثناء تفعيل الإشعارات، حاول تاني.', false);
