@@ -50,15 +50,18 @@
   },
   "x1612313": {
    "score": [
-    1,
-    0
+    5,
+    2
    ],
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "date": "2026-12-23"
   },
   "x1660710": {
-   "score": null,
-   "status": "TIMED",
+   "score": [
+    1,
+    1
+   ],
+   "status": "IN_PLAY",
    "date": "2026-12-23"
   },
   "x1612314": {
@@ -93,10 +96,12 @@
   "2027-ryal-mdryd-la-yryd-tkrar-fb4f88",
   "270-dqyqa-alsmt-iysaksn-yksr-lana-964031",
   "adfawa-55-mlywna-aw-aaydwa-arawkhw-d6ee29",
+  "afdl-laab-njma-ryal-mdryd-wbrshlwna-24bb47",
   "alathad-alsawdy-yhsm-aljdl-hwl-hkm-aeb909",
   "albrazyly-lys-llbya-ryal-mdryd-yghlq-a3fcf5",
   "almsaeb-la-taty-frada-sdma-jdyda-9602f7",
   "altjdyd-lys-awlwya-rwdryjw-yjhz-mfajaa-ca509e",
+  "arakm-qryba-tlmyh-ghamd-mysy-yshal-4be641",
   "arawkhw-albrymyrlyj-yzhr-imkanyaty-wbrshlwna-byty-d3e86d",
   "ashbah-mwrynyw-hjwm-ktalwny-nary-mdrb-6f4996",
   "astya-almghrb-bsbb-brshlwna-ma-alqsa-0d7caa",
@@ -104,12 +109,14 @@
   "awdh-nqat-dafh-latsyw-yjbr-kyfw-cd452f",
   "awl-rd-rsmy-hl-tm-tghyyr-c911aa",
   "b100-mlywn-istrlyny-arsnal-yjhz-nfsh-d0e3a4",
+  "balfydyw-almghrb-wmsr-ydaman-hlm-alswdan-e9ccde",
+  "balfydyw-laab-alnsr-ydkhl-tarykh-alswbr-62bbb2",
   "balfydyw-wlyd-alfraj-yntqd-alathad-alsawdy-d2162a",
   "brshlwna-2026-arqam-astthnaeya-wstwa-mhlya-8ec71e",
   "brshlwna-yrfd-tkhfyd-sar-arawkhw-wyda-48d5e3",
   "bsbb-iyfan-twny-awly-watkynz-yda-6f02c5",
   "bshrt-jzaey-wiaara-manshstr-syty-aatab-edcdab",
-  "bswt-athb-wtlawa-khashaa-njm-mntkhb-44f4f4",
+  "drba-balyd-rqba-symakan-hl-asthq-c8afe6",
   "dylwr-ykshf-sbb-khlafh-blmady-wsr-ef28b5",
   "dyrby-alrja-walwdad-mhdd-bmdrjat-khalya-7aa94d",
   "fixtures-egypt-2026-12-22",
@@ -120,11 +127,11 @@
   "headline-2026-12-22",
   "hl-tkhwd-mwsmk-alakhyr-brshlwna-tshyzny-cd0810",
   "hl-tshl-mhla-rytsharlyswn-almhma-zmyl-fbb4ea",
+  "hl-yrhl-symywny-kamynyrw-yrd-brsala-19be53",
   "hl-yrhl-ynayr-iyfan-twny-yrhb-41fa3c",
   "hl-ythrk-ryal-mdryd-sryaa-nykw-da1f88",
   "hqyqa-mzaam-astbaad-brshlwna-dwry-abtal-70006f",
   "hyyrw-mwrynyw-synjh-mhmth-fynysyws-wnjm-55aa08",
-  "ighraat-malya-wtnazlat-tqlydya-aljzaer-tghry-544971",
   "inryky-yrd-hjmat-mwrynyw-wystbad-alawda-3ebfed",
   "jmahyr-brshlwna-ln-thbny-fynysyws-ywjh-bb5fcc",
   "kab-iyfwna-yshal-aldwry-almsry-wtrshyhat-474a90",
@@ -135,29 +142,24 @@
   "ljna-alhkam-tnshr-rayha-bshan-alhalat-608e90",
   "llmra-alsadsa-latsyw-btla-llswbr-aliytaly-17913f",
   "lm-tghlq-sfqa-adymy-tjdd-aljdl-2026ac",
+  "ma-hdth-lna-nsf-qrn-ymkn-d11738",
   "mbashr-mbaraa-alnsr-alahly-nhaey-kas-02328f",
   "mkhawf-jmahyr-alsyty-ttfaqm-rsala-aajla-d10662",
   "mlyar-ywrw-alawjaa-ryal-mdryd-aldhya-bf0aff",
   "mntkhb-msr-ysthdf-mhtrfyn-jdd-mwajhty-c65f24",
   "nbny-brshlwna-l50-aama-mqbla-labwrta-a86f47",
-  "news-04a49ecd9392ddf4",
   "news-0838d58f005ca0b7",
-  "news-0928a8eb09793f93",
-  "news-157a48c5175c87d7",
   "news-1eec555e30b61974",
   "news-4605bdbc9fe9530d",
-  "news-57007543d868eb5d",
-  "news-7546cefc71457f10",
   "news-813908cb9f1b5704",
   "news-b653832c9442f6df",
   "news-b9e35fdb2e2a000e",
   "news-d5370f149b6763bd",
-  "news-de7596414e78602e",
-  "news-deb25e695ffe6260",
-  "news-e5654ffb61a1e160",
   "nsf-qrn-alikhfaq-ab-tarykhy-thqyl-8bf17b",
+  "qrar-mna-alsyty-maryska-ywasl-ttbyq-da2905",
   "qwnya-sbwr-altrky-ystghna-almsry-mstfa-f7cf45",
   "ratb-balmlayyn-wmkafaa-khasa-tfasyl-aqd-bea46c",
+  "rdwa-lh-aljmyl-brshlwna-ytlqa-rsala-60e3ba",
   "results-egypt-2026-12-22",
   "results-europe-2026-12-21",
   "results-europe-2026-12-22",
@@ -178,6 +180,7 @@
   "tadylat-mhma-fyfa-yhdy-brshlwna-slaha-18a6f0",
   "tawyd-khyba-almwndyal-jatwzw-yjyb-btryqth-2bb0ef",
   "thrk-aajl-wtnazlat-mntkhb-aljzaer-yqdm-633de8",
+  "wst-aatradat-rwnaldw-hl-asthq-alahly-0fcc20",
   "yd-hnry-hrb-alswdan-tlbat-astthnaeya-fb9f90"
  ],
  "sent": [
@@ -200,7 +203,9 @@
   "2026-12-23T02:30:15.552656+03:00",
   "2026-12-23T02:30:15.552656+03:00",
   "2026-12-23T11:30:54.760846+03:00",
-  "2026-12-23T14:23:11.384242+03:00"
+  "2026-12-23T14:23:11.384242+03:00",
+  "2026-12-23T20:30:44.460219+03:00",
+  "2026-12-23T20:30:44.460219+03:00"
  ],
  "test_nonce": "test-2026-12-22-night2"
 }
