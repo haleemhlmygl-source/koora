@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nabdkoora.pages.dev/news/fixtures-saudi-2026-12-23/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-23T07:34:11.558059+03:00</news:publication_date>
+<news:title>مواعيد مباريات السعودية اليوم بتوقيت الرياض: Al-Ahli Jeddah ضد Al-Nassr وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/isaba-ashkhas-jra-khrwj-qtar-msarh-ee40f3/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-23T07:06:08+03:00</news:publication_date>
+<news:title>إصابة 5 أشخاص جراء خروج قطار عن مساره في طوكيو</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/anqth-latsyw-allhzat-alhasma-mandas-yfrd-83440d/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -102,14 +118,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-23T01:10:22.155563+03:00</news:publication_date>
 <news:title>مواعيد مباريات مصر اليوم بتوقيت الرياض: AL Masry ضد El Gouna FC وأبرز المواجهات</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/fixtures-saudi-2026-12-23/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-23T01:10:22.155563+03:00</news:publication_date>
-<news:title>مواعيد مباريات السعودية اليوم بتوقيت الرياض: Al-Nassr ضد Al-Ahli Jeddah وأبرز المواجهات</news:title>
 </news:news>
 </url>
 <url>
@@ -662,14 +670,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-22T13:40:00+03:00</news:publication_date>
 <news:title>حقيقة حصول الزمالك على قرض حسن بقيمة 50 مليون جنيه لحل الأزمة المالية</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/news-ea91c9ee82c1aab9/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-22T13:10:00+03:00</news:publication_date>
-<news:title>بيراميدز ملك أفريقيا في تصنيف الأندية.. والأهلي والزمالك ضمن الكبار</news:title>
 </news:news>
 </url>
 <url>
