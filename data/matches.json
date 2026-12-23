@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T09:31:13.925093+03:00",
+ "generatedAt": "2026-12-23T18:31:22.267815+03:00",
  "source": "API-Football (خطة مجانية)",
  "matches": [
   {
@@ -203,8 +203,8 @@
   {
    "id": "x1612313",
    "utcDate": "2026-12-23T18:00:00+03:00",
-   "status": "TIMED",
-   "statusDetail": null,
+   "status": "IN_PLAY",
+   "statusDetail": 31,
    "competition": {
     "code": "EGY",
     "name": "الدوري المصري الممتاز",
@@ -227,8 +227,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "source": "api-football"
