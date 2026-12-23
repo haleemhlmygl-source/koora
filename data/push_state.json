@@ -83,7 +83,6 @@
  "news_ids": [
   "2027-ryal-mdryd-la-yryd-tkrar-fb4f88",
   "afdl-laab-njma-ryal-mdryd-wbrshlwna-24bb47",
-  "alathad-alsawdy-yhsm-aljdl-hwl-hkm-aeb909",
   "almsaeb-la-taty-frada-sdma-jdyda-9602f7",
   "alnsr-yntza-alswbr-wrwnaldw-yqtrb-alalfya-8639b4",
   "althhb-lnady-althhb-rsala-khasa-wlyd-daf0d4",
@@ -95,7 +94,6 @@
   "astwrtna-ryal-mdryd-ytghna-bttwyj-krystyanw-2faa85",
   "astya-almghrb-bsbb-brshlwna-ma-alqsa-0d7caa",
   "awda-qryba-lsaka-wthdyd-msyr-mwskyra-f53006",
-  "awdh-nqat-dafh-latsyw-yjbr-kyfw-cd452f",
   "balfydyw-abda-ayha-alwghd-rd-srya-21f1e1",
   "balfydyw-akthr-nsf-ahdafh-iyfan-twny-c3bb43",
   "balfydyw-almghrb-wmsr-ydaman-hlm-alswdan-e9ccde",
@@ -106,7 +104,6 @@
   "brshlwna-2026-arqam-astthnaeya-wstwa-mhlya-8ec71e",
   "brshlwna-yfqd-mdafah-aldyrby-bqrar-ljna-caa060",
   "drba-balyd-rqba-symakan-hl-asthq-c8afe6",
-  "dylwr-ykshf-sbb-khlafh-blmady-wsr-ef28b5",
   "fixtures-egypt-2026-12-22",
   "fixtures-egypt-2026-12-23",
   "fixtures-egypt-2026-12-24",
@@ -119,10 +116,12 @@
   "hl-yrhl-ynayr-iyfan-twny-yrhb-41fa3c",
   "hqyqa-mzaam-astbaad-brshlwna-dwry-abtal-70006f",
   "hyyrw-mwrynyw-synjh-mhmth-fynysyws-wnjm-55aa08",
+  "hzyma-alswbr-tshal-alghdb-dawa-ahlawya-35019c",
   "inryky-yrd-hjmat-mwrynyw-wystbad-alawda-3ebfed",
   "jdwl-trtyb-aldwry-almsry-taadl-byramydz-eaca70",
   "kab-iyfwna-yshal-aldwry-almsry-wtrshyhat-474a90",
   "khalf-aadth-alshhyra-hktha-ahtfl-krystyanw-ea38d2",
+  "khsara-alswbr-alnsr-abw-alshamat-yqta-5caedf",
   "khsara-alswbr-alsawdy-iyfan-twny-yfaje-43a016",
   "khsr-alahly-ftdrr-alhlal-jmahyr-alnsr-64db16",
   "kwndy-wbalmr-thm-laab-barys-slsla-886ad8",
@@ -153,6 +152,7 @@
   "results-europe-2026-12-21",
   "results-europe-2026-12-22",
   "results-saudi-2026-12-23",
+  "reys-alnsr-rwnaldw-la-yzal-afdl-4d4d36",
   "rfd-alsyty-ajl-brshlwna-hl-ytkrr-030892",
   "rghm-alhkm-almntzr-manshstr-syty-yomn-24f039",
   "rghm-atfaqh-alsyty-brshlwna-yntzr-frsth-65496f",
@@ -200,7 +200,8 @@
   "2026-12-23T23:32:10.628957+03:00",
   "2026-12-23T23:32:10.628957+03:00",
   "2026-12-23T23:32:10.628957+03:00",
-  "2026-12-24T00:30:38.271899+03:00"
+  "2026-12-24T00:30:38.271899+03:00",
+  "2026-12-24T02:42:36.499998+03:00"
  ],
  "test_nonce": "test-2026-12-22-night2"
 }
