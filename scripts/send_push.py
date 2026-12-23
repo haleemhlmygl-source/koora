@@ -98,12 +98,18 @@ def collect_events(now, state):
                 "title": "⚽ هدف جديد!",
                 "body": f"{home} {sc[0]} - {sc[1]} {away}",
                 "url": "./#/matches",
+                "kind": "match", "home": home, "away": away,
+                "homeId": str((m.get("homeTeam") or {}).get("id") or ""),
+                "awayId": str((m.get("awayTeam") or {}).get("id") or ""),
             })
         elif status == "FINISHED" and prev.get("status") != "FINISHED":
             events.append({
                 "title": "🏁 انتهت المباراة",
                 "body": f"{home} {sc[0]} - {sc[1]} {away}",
                 "url": "./#/matches",
+                "kind": "match", "home": home, "away": away,
+                "homeId": str((m.get("homeTeam") or {}).get("id") or ""),
+                "awayId": str((m.get("awayTeam") or {}).get("id") or ""),
             })
     # تنظيف مباريات أقدم من 3 أيام من الحالة
     cutoff = (today - timedelta(days=3)).isoformat()
@@ -131,6 +137,7 @@ def collect_events(now, state):
             "title": "📰 خبر مهم | GoalZone",
             "body": (top.get("title") or "")[:140],
             "url": f"./news/{top['id']}/",
+            "kind": "news",
         })
     new_state = {
         "matches": new_state_matches,
@@ -183,7 +190,12 @@ def send(token, device_token, event):
     # (وجود notification كان ممكن يعرضه مرتين).
     payload = {"message": {
         "token": device_token,
-        "data": {"title": event["title"], "body": event["body"], "url": event["url"]},
+        # kind/home/away/homeId/awayId تتيح لعامل الخدمة فلترة إشعارات
+        # المباريات حسب فرق المستخدم المفضلة (الأخبار بلا فلترة).
+        "data": {"title": event["title"], "body": event["body"], "url": event["url"],
+                 "kind": event.get("kind", ""), "home": event.get("home", ""),
+                 "away": event.get("away", ""), "homeId": event.get("homeId", ""),
+                 "awayId": event.get("awayId", "")},
         "webpush": {"headers": {"Urgency": "high", "TTL": "3600"},
                     "fcm_options": {"link": "https://nabdkoora.pages.dev/" + event["url"].lstrip("./")}},
     }}
@@ -205,7 +217,7 @@ def main():
         devices = list_tokens(token)
         event = {"title": "🔔 إشعار تجريبي | GoalZone",
                  "body": "الإشعارات شغالة! هتوصلك الأهداف والنتائج والأخبار المهمة.",
-                 "url": "./"}
+                 "url": "./", "kind": "test"}
         ok = 0
         for device in devices:
             try:

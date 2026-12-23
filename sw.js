@@ -1,4 +1,5 @@
-const CACHE_VERSION = 'v7';
+const CACHE_VERSION = 'v8';
+const FAV_CACHE = 'goalzone-favorites'; // لا يُحذف عند التفعيل: فيه مفضلة المستخدم لفلترة الإشعارات
 const CACHE_NAME = `goalzone-${CACHE_VERSION}`;
 const SHELL_FILES = ['./', './index.html', './manifest.json'];
 
@@ -12,7 +13,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+      Promise.all(keys.filter((k) => k !== CACHE_NAME && k !== FAV_CACHE).map((k) => caches.delete(k)))
     )
   );
   self.clients.claim();
@@ -68,9 +69,42 @@ firebase.initializeApp({
   appId: '1:594107113928:web:12a50def1f6ef7ccb960fd'
 });
 const messaging = firebase.messaging();
-messaging.onBackgroundMessage((payload) => {
+// فلترة إشعارات المباريات حسب الفرق المفضلة: الصفحة تنسخ المفضلة إلى
+// Cache (extras.js) لأن عامل الخدمة لا يقرأ localStorage. من ليس لديه
+// مفضلة يصله الكل كما كان، وإشعارات الأخبار لا تُفلتر أبدًا.
+const GZ_TEAM_ALIASES = [
+  ['x1577','1029','al ahly','الأهلي'], ['x1040','1040','zamalek','zamalek sc','الزمالك'],
+  ['x2932','2932','al hilal','al-hilal','الهلال'], ['x2939','2939','al nassr','al-nassr','النصر'],
+  ['x2938','2938','al ittihad','al-ittihad','الاتحاد'],
+  ['86','real madrid','real madrid cf','ريال مدريد'], ['81','fc barcelona','barça','barcelona','برشلونة'],
+  ['64','liverpool','liverpool fc','ليفربول'], ['65','manchester city','manchester city fc','man city','مانشستر سيتي'],
+  ['57','arsenal','arsenal fc','أرسنال']
+];
+function gzCanon(value) {
+  const v = String(value == null ? '' : value).trim().toLowerCase();
+  if (!v) return '';
+  for (const group of GZ_TEAM_ALIASES) if (group.includes(v)) return group[0];
+  return v;
+}
+async function gzShouldShow(data) {
+  if (!data || data.kind !== 'match') return true; // أخبار/تجريبي/قديم: كما كان
+  try {
+    const cache = await caches.open(FAV_CACHE);
+    const res = await cache.match('/__gz_favorites.json');
+    if (!res) return true;
+    const favs = await res.json();
+    if (!Array.isArray(favs) || !favs.length) return true;
+    const wanted = new Set();
+    favs.forEach((t) => { wanted.add(gzCanon(t && t.id)); wanted.add(gzCanon(t && t.name)); });
+    wanted.delete('');
+    return [data.homeId, data.awayId, data.home, data.away]
+      .some((v) => wanted.has(gzCanon(v)));
+  } catch (e) { return true; } // عند أي شك نعرض، لا نكسر الإشعارات
+}
+messaging.onBackgroundMessage(async (payload) => {
   const n = payload.notification || {};
   const data = payload.data || {};
+  if (!(await gzShouldShow(data))) return;
   return self.registration.showNotification(data.title || n.title || 'GoalZone | نبض الملاعب', {
     body: data.body || n.body || '',
     icon: 'icon-192.png',
