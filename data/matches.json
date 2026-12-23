@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T20:30:27.344339+03:00",
+ "generatedAt": "2026-12-23T21:56:47.128629+03:00",
  "source": "API-Football (خطة مجانية)",
  "matches": [
   {
@@ -236,8 +236,8 @@
   {
    "id": "x1660710",
    "utcDate": "2026-12-23T19:00:00+03:00",
-   "status": "IN_PLAY",
-   "statusDetail": 72,
+   "status": "FINISHED",
+   "statusDetail": 90,
    "competition": {
     "code": "SAUSUPER",
     "name": "كأس السوبر السعودي",
@@ -261,7 +261,7 @@
    "score": {
     "fullTime": {
      "home": 1,
-     "away": 1
+     "away": 3
     }
    },
    "source": "api-football"
@@ -269,8 +269,8 @@
   {
    "id": "x1612314",
    "utcDate": "2026-12-23T21:00:00+03:00",
-   "status": "TIMED",
-   "statusDetail": null,
+   "status": "PAUSED",
+   "statusDetail": 45,
    "competition": {
     "code": "EGY",
     "name": "الدوري المصري الممتاز",
@@ -293,8 +293,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "source": "api-football"
@@ -302,8 +302,8 @@
   {
    "id": "x1612315",
    "utcDate": "2026-12-23T21:00:00+03:00",
-   "status": "TIMED",
-   "statusDetail": null,
+   "status": "PAUSED",
+   "statusDetail": 45,
    "competition": {
     "code": "EGY",
     "name": "الدوري المصري الممتاز",
@@ -326,8 +326,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "source": "api-football"
