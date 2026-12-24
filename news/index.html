@@ -91,6 +91,7 @@
   .article-card[data-cat="arab"]::before{background:linear-gradient(180deg,#a78bfa,#4c1d95);}
   .article-card:hover{transform:translateY(-3px);border-color:var(--accent);}
   #liveNews .article-card:first-child{background:radial-gradient(460px 220px at 90% -50px,rgba(46,230,107,.22),transparent 65%),linear-gradient(160deg,var(--card-3),var(--card));}
+  .card-cover{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:12px;margin-bottom:.7rem;display:block;background:#0a101f;}
   .article-card h2{font-size:1rem;font-weight:900;line-height:1.7;margin-bottom:.45rem;color:var(--ink);}
   #liveNews .article-card:first-child h2{font-size:1.2rem;}
   .article-card p{color:var(--text-dim);font-size:.85rem;line-height:1.85;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
@@ -394,6 +395,7 @@
       });
       box.innerHTML = list.length ? list.map(i => `
         <a href="${encodeURIComponent(i.id)}/" class="article-card" data-cat="${esc(i.category||'')}">
+          <img class="card-cover" src="../covers/${esc(i.id)}.jpg" alt="${esc(i.title)}" width="1200" height="630" loading="lazy" onerror="this.remove()">
           <span class="date"><span class="src-tag">GoalZone | نبض الملاعب</span>${esc(CAT_NAMES[i.category]||'')} · ${esc(fmtDate(i.publishedAt))}</span>
           <h2>${esc(i.title)}</h2>
           ${i.excerpt ? `<p>${esc(i.excerpt)}</p>` : ''}
