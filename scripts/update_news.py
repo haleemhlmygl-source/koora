@@ -1024,6 +1024,8 @@ def _article_page(item, related):
     if len(desc) > 160:
         desc = desc[:160].rsplit(" ", 1)[0] + "…"
     url = article_url(item)
+    cover = item.get("cover") or ""
+    cover_url = f"{SITE_URL}/{cover}" if cover else OG_IMAGE
     published = item.get("publishedAt") or item.get("date") or ""
     cat = CAT_NAMES.get(item.get("category"), "كرة القدم")
     paragraphs = item.get("body") or [item.get("excerpt") or ""]
@@ -1040,7 +1042,7 @@ def _article_page(item, related):
         "publisher": {"@type": "Organization", "name": "GoalZone | نبض الملاعب",
                       "logo": {"@type": "ImageObject",
                                "url": f"{SITE_URL}/icon-512.png"}},
-        "image": [OG_IMAGE], "articleSection": cat,
+        "image": [cover_url], "articleSection": cat,
         "keywords": f"أخبار {cat}، مواعيد المباريات، نتائج المباريات، {title}",
     }
     ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
@@ -1073,7 +1075,7 @@ def _article_page(item, related):
 <meta property="og:site_name" content="GoalZone | نبض الملاعب">
 <meta property="og:title" content="{_esc(title)}">
 <meta property="og:description" content="{_esc(desc)}">
-<meta property="og:image" content="{OG_IMAGE}">
+<meta property="og:image" content="{cover_url}">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="ar_AR">
 <meta property="article:published_time" content="{_esc(published)}">
@@ -1081,7 +1083,7 @@ def _article_page(item, related):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{_esc(title)}">
 <meta name="twitter:description" content="{_esc(desc)}">
-<meta name="twitter:image" content="{OG_IMAGE}">
+<meta name="twitter:image" content="{cover_url}">
 <script type="application/ld+json">{ld_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -1097,6 +1099,7 @@ def _article_page(item, related):
   .cat{{display:inline-block;background:rgba(46,230,107,.14);color:#2ee66b;border-radius:999px;padding:.1rem .8rem;font-weight:800;font-size:.8rem}}
   h1{{font-size:1.55rem;line-height:1.65;font-weight:900;margin:.8rem 0 .5rem}}
   .meta{{color:#93a3bf;font-size:.85rem;font-weight:700;margin-bottom:1.2rem}}
+  .cover{{width:100%;height:auto;border-radius:14px;margin-bottom:1.2rem;display:block}}
   article p{{margin-bottom:1rem;font-size:1.05rem}}
   .related{{margin-top:1.6rem;background:linear-gradient(160deg,#141f33,#101827);border:1px solid rgba(148,175,220,.16);border-radius:20px;padding:1.2rem 1.4rem}}
   .related h2{{font-size:1.1rem;margin-bottom:.6rem}} .related li{{margin:.45rem 1.1rem}} .related a:hover{{color:#2ee66b}}
@@ -1115,6 +1118,7 @@ def _article_page(item, related):
   <span class="cat">{_esc(cat)}</span>
   <h1>{_esc(title)}</h1>
   <div class="meta">GoalZone | نبض الملاعب · <time datetime="{_esc(published)}">{date_ar}</time> بتوقيت الرياض</div>
+  <img class="cover" src="../../{_esc(cover)}" alt="{_esc(title)}" width="1200" height="630" loading="eager">
 {body_html}
   <div class="gz-share-row" style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem">
     <span style="font-weight:900">شارك الخبر:</span>
@@ -1334,8 +1338,13 @@ def _inject_static_news(items):
     for item in items[:20]:
         dt = parse_dt(item.get("publishedAt"))
         date_ar = fmt_day(dt.astimezone(RIYADH).date()) if dt else ""
+        cover = item.get("cover") or ""
+        img = (f'    <img class="card-cover" src="../{_esc(cover)}" '
+               f'alt="{_esc(item.get("title"))}" width="1200" height="630" loading="lazy">\n'
+               if cover else "")
         cards.append(
             f'  <a href="{article_slug(item)}/" class="article-card">\n'
+            + img +
             f'    <span class="date">{_esc(CAT_NAMES.get(item.get("category"), ""))}'
             f' · {_esc(date_ar)}</span>\n'
             f'    <h2>{_esc(item.get("title"))}</h2>\n'
@@ -1349,6 +1358,11 @@ def _inject_static_news(items):
 def generate_seo_files(items):
     """يولّد صفحات المقالات الثابتة وخرائط الموقع والأخبار وخلاصة RSS."""
     items = [i for i in items if i.get("id") and i.get("title")]
+    try:
+        import news_covers
+        news_covers.ensure_covers(items)
+    except Exception as exc:
+        warn(f"تعذر توليد أغلفة الأخبار: {exc}")
     changed = 0
     ids = {article_slug(i) for i in items}
     def _title_words(it):
@@ -1443,12 +1457,15 @@ def generate_seo_files(items):
     for item in items[:30]:
         dt = parse_dt(item.get("publishedAt"))
         pub = dt.strftime("%a, %d %b %Y %H:%M:%S %z") if dt else ""
-        feed += ["<item>", f"<title>{_esc(item.get('title'))}</title>",
+        feed += (["<item>", f"<title>{_esc(item.get('title'))}</title>",
                  f"<link>{_esc(article_url(item))}</link>",
                  f'<guid isPermaLink="true">{_esc(article_url(item))}</guid>',
                  f"<description>{_esc(item.get('excerpt'))}</description>",
                  f"<category>{_esc(CAT_NAMES.get(item.get('category'), 'كرة القدم'))}</category>",
-                 f"<pubDate>{pub}</pubDate>", "</item>"]
+                 f"<pubDate>{pub}</pubDate>"] +
+                ([f'<enclosure url="{SITE_URL}/{_esc(item.get("cover"))}" '
+                  f'type="image/jpeg"/>'] if item.get("cover") else []) +
+                ["</item>"])
     feed += ["</channel></rss>"]
     changed += _write_if_changed(ROOT / "feed.xml", "\n".join(feed) + "\n")
     robots = ("User-agent: *\nAllow: /\n\n"
