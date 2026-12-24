@@ -624,15 +624,60 @@ async function apiGet(path, ttlMs = 60000){
   lastDataUpdate = new Date();
   return data;
 }
-// مباريات مصر/السعودية/أفريقيا/آسيا من ملف تولّده GitHub Actions كل ساعة.
+// مباريات مصر/السعودية/أفريقيا/آسيا من ملف تولّده GitHub Actions كل ساعة،
+// وفوقه نتائج حية من Worker goalzone-live (تتحدث كل دقيقة أثناء فتح الصفحة،
+// والمصدر نفسه محفوظ على الحافة 10 دقائق وقت الماتشات احترامًا لحد الخطة
+// المجانية). أي فشل في الـWorker يرجع بنا لملف الساعة كما هو دون كسر الصفحة.
+const LIVE_API = "https://goalzone-live.haleemhlmygl.workers.dev/live";
+let lastLiveById = {};
+function mergeLiveMatches(base, live, lastLive, nowMs){
+  const liveById = {};
+  (live || []).forEach(m => { liveById[m.id] = m; lastLive[m.id] = m; });
+  const seen = new Set();
+  const merged = (base || []).map(m => {
+    seen.add(m.id);
+    const l = liveById[m.id];
+    if(l){
+      if(m.status === 'FINISHED') return m; // لا نرجع بمباراة منتهية للمباشر
+      return {...m, status: l.status, statusDetail: l.statusDetail, score: l.score};
+    }
+    // مباراة كانت مباشرة واختفت من قائمة المباشر: انتهت غالبًا، فنثبّت آخر
+    // نتيجة عرفناها بدل ما تفضل «مباشر» لحد تحديث الساعة الجاي.
+    const prev = lastLive[m.id];
+    if(prev && (m.status === 'IN_PLAY' || m.status === 'PAUSED')
+       && (prev.statusDetail || 0) >= 85
+       && nowMs > new Date(m.utcDate).getTime() + 105 * 60000){
+      return {...m, status: 'FINISHED', statusDetail: prev.statusDetail, score: prev.score};
+    }
+    return m;
+  });
+  (live || []).forEach(m => { if(!seen.has(m.id)) merged.push(m); });
+  return merged;
+}
+async function loadLiveMatches(){
+  try{
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 4000);
+    const res = await fetch(LIVE_API, {signal: ctrl.signal});
+    clearTimeout(timer);
+    if(!res.ok) return null;
+    const data = await res.json();
+    return Array.isArray(data.matches) ? data.matches : null;
+  }catch(e){ return null; }
+}
 let extraMatchesCache = null, extraMatchesAt = 0, extraGeneratedAt = null;
 async function loadExtraMatches(){
   if(extraMatchesCache && Date.now() - extraMatchesAt < 60000) return extraMatchesCache;
   try{
-    const res = await fetch('data/matches.json', {cache:'no-cache'});
+    const [res, live] = await Promise.all([
+      fetch('data/matches.json', {cache:'no-cache'}),
+      loadLiveMatches(),
+    ]);
     if(!res.ok) throw new Error(res.status);
     const data = await res.json();
-    extraMatchesCache = data.matches || [];
+    extraMatchesCache = live
+      ? mergeLiveMatches(data.matches || [], live, lastLiveById, Date.now())
+      : (data.matches || []);
     extraGeneratedAt = data.generatedAt || null;
     extraMatchesAt = Date.now();
   }catch(e){
