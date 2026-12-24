@@ -151,7 +151,12 @@ def update_matches(now):
     """
     matches, seen = [], set()
     succeeded_days, failed_days = [], []
-    for offset in (-2, -1, 0):
+    # توفير حصة الخطة المجانية (100 طلب/يوم) لصالح Worker النتائج الحية:
+    # اليوم الحالي يُجلب كل ساعة، واليومان السابقان (نتائج منتهية لا تتغير
+    # عمليًا) يُعاد جلبهما 4 مرات يوميًا فقط، وتُحفظ بياناتهما من الملف
+    # الحالي في باقي الدورات. الاستهلاك: 24 + 8 = 32 طلبًا/يوم بدل 72.
+    offsets = (-2, -1, 0) if now.hour in (0, 6, 12, 18) else (0,)
+    for offset in offsets:
         day = (now + timedelta(days=offset)).strftime("%Y-%m-%d")
         try:
             fixtures = api_get(f"fixtures?date={day}&timezone=Asia/Riyadh")
@@ -177,17 +182,23 @@ def update_matches(now):
         warn("فشل مصدر المباريات لكل الأيام؛ أبقينا data/matches.json الحالي كما هو. "
              "تحقق من صلاحية مفتاح API_FOOTBALL_KEY وحالة الحساب.")
         return False
-    if failed_days:
-        # نجاح جزئي: نحتفظ بمباريات الأيام الفاشلة من الملف الحالي حتى لا تختفي.
+    # نحتفظ من الملف الحالي بمباريات الأيام التي لم تُجلب في هذه الدورة
+    # (فشل يوم، أو يوم سابق خارج دورات إعادة الجلب) حتى لا تختفي.
+    keep_days = set(failed_days) | {
+        (now + timedelta(days=o)).strftime("%Y-%m-%d")
+        for o in (-2, -1, 0) if o not in offsets
+    }
+    if keep_days:
         window = {(now + timedelta(days=o)).strftime("%Y-%m-%d") for o in (-2, -1, 0)}
         for m in load_existing_matches():
             try:
                 day = datetime.fromisoformat(m["utcDate"]).astimezone(RIYADH).strftime("%Y-%m-%d")
             except (KeyError, TypeError, ValueError):
                 continue
-            if day in failed_days and day in window and m.get("id") not in seen:
+            if day in keep_days and day in window and m.get("id") not in seen:
                 seen.add(m["id"])
                 matches.append(m)
+    if failed_days:
         warn(f"نجاح جزئي: حُدّثت أيام {succeeded_days} وأُبقيت بيانات {failed_days} السابقة.")
     matches.sort(key=lambda m: m["utcDate"])
     write_if_changed(MATCHES_OUT, {
