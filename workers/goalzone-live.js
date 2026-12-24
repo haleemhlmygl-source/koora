@@ -10,7 +10,7 @@
 //
 // Quota guard (API-Football Free = 100 requests/day, shared with the hourly
 // GitHub script):
-//   - One upstream request per refresh: fixtures?live=all (all leagues,
+//   - One upstream request per refresh: fixtures?date=<Riyadh today> (live=all is paid-plan only; the date query works on Free and returns today's live/finished/upcoming fixtures) (all leagues,
 //     filtered here to the site's coverage).
 //   - Edge Cache API: refresh at most every 10 min during the match window
 //     16:00-00:30 Asia/Riyadh (max ~51 upstream/day), every 2h outside it
@@ -120,9 +120,10 @@ function normalizeFixture(f) {
   };
 }
 
-async function fetchUpstream(env) {
+async function fetchUpstream(env) {   
+  const riyadhDate = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(0, 10);
   const res = await fetch(
-    "https://v3.football.api-sports.io/fixtures?live=all&timezone=Asia/Riyadh",
+    `https://v3.football.api-sports.io/fixtures?date=${riyadhDate}&timezone=Asia/Riyadh`,
     { headers: { "x-apisports-key": env.API_FOOTBALL_KEY } }
   );
   const data = await res.json().catch(() => null);
