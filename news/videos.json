@@ -1,16 +1,38 @@
 {
- "generatedAt": "2026-12-24T08:29:20.318295+03:00",
+ "generatedAt": "2026-12-24T08:54:38.233031+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
   {
-   "id": "5s7KpPrBinY",
-   "title": "Satisfying chipped goal in the snow!",
-   "channel": "UEFA",
-   "channelId": "UCyGa1YEx9ST66rYrJTGIKOw",
+   "id": "W_j2-BevSM8",
+   "title": "Mbappé mete goles de todos los colores",
+   "channel": "LALIGA",
+   "channelId": "UCTv-XvfzLX3i4IGWAm4sbmA",
    "category": "europe",
-   "publishedAt": "2026-12-23T12:00:25+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/5s7KpPrBinY/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=5s7KpPrBinY",
+   "publishedAt": "2026-12-23T13:00:00+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/W_j2-BevSM8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=W_j2-BevSM8",
+   "embeddable": true
+  },
+  {
+   "id": "4pS_giMvHoU",
+   "title": "The Highlight Hattrick of MD17 by Goalitos LALIGA!",
+   "channel": "LALIGA",
+   "channelId": "UCTv-XvfzLX3i4IGWAm4sbmA",
+   "category": "europe",
+   "publishedAt": "2026-12-23T03:00:23+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/4pS_giMvHoU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=4pS_giMvHoU",
+   "embeddable": true
+  },
+  {
+   "id": "dS-FLHsQazQ",
+   "title": "GOLES en MENOS DE 60 SEGUNDOS | LALIGA 2016 - 2026",
+   "channel": "LALIGA",
+   "channelId": "UCTv-XvfzLX3i4IGWAm4sbmA",
+   "category": "europe",
+   "publishedAt": "2026-12-22T19:00:14+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/dS-FLHsQazQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=dS-FLHsQazQ",
    "embeddable": true
   },
   {
