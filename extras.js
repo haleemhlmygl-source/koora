@@ -10,7 +10,7 @@
   // معطّلة بأمان: لا يُحمَّل أي سكربت تتبع حتى يملأ المالك التوكن من
   // لوحة Cloudflare ← Web Analytics ← إضافة موقع nabdkoora.pages.dev
   // ثم نسخ قيمة token من مقتطف القياس ولصقها هنا بين علامتي التنصيص.
-  var CF_ANALYTICS_TOKEN = '';
+  var CF_ANALYTICS_TOKEN = '63bc2e19acdc447fab947c504ae5a6b2';
   if (CF_ANALYTICS_TOKEN) {
     var beacon = document.createElement('script');
     beacon.defer = true;
