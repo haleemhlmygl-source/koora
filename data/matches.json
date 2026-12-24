@@ -1,139 +1,7 @@
 {
- "generatedAt": "2026-12-24T22:55:06.830296+03:00",
+ "generatedAt": "2026-12-25T00:30:31.172376+03:00",
  "source": "API-Football (خطة مجانية)",
  "matches": [
-  {
-   "id": "x1612309",
-   "utcDate": "2026-12-22T18:00:00+03:00",
-   "status": "FINISHED",
-   "statusDetail": 90,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "Regular Season - 12",
-   "venue": "Alexandria Stadium",
-   "homeTeam": {
-    "id": "x15731",
-    "name": "Abu Qair Semad",
-    "shortName": "Abu Qair Semad",
-    "crest": "https://media.api-sports.io/football/teams/15731.png"
-   },
-   "awayTeam": {
-    "id": "x1046",
-    "name": "Wadi Degla",
-    "shortName": "Wadi Degla",
-    "crest": "https://media.api-sports.io/football/teams/1046.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 0,
-     "away": 0
-    }
-   },
-   "source": "api-football"
-  },
-  {
-   "id": "x1612310",
-   "utcDate": "2026-12-22T18:00:00+03:00",
-   "status": "FINISHED",
-   "statusDetail": 90,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "Regular Season - 12",
-   "venue": "Asyut University Stadium",
-   "homeTeam": {
-    "id": "x18021",
-    "name": "Asyut Petrol",
-    "shortName": "Asyut Petrol",
-    "crest": "https://media.api-sports.io/football/teams/18021.png"
-   },
-   "awayTeam": {
-    "id": "x1037",
-    "name": "Enppi",
-    "shortName": "Enppi",
-    "crest": "https://media.api-sports.io/football/teams/1037.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 1,
-     "away": 2
-    }
-   },
-   "source": "api-football"
-  },
-  {
-   "id": "x1612311",
-   "utcDate": "2026-12-22T21:00:00+03:00",
-   "status": "FINISHED",
-   "statusDetail": 90,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "Regular Season - 12",
-   "venue": "Ghazl El Mahalla Stadium",
-   "homeTeam": {
-    "id": "x13819",
-    "name": "Ghazl El Mehalla",
-    "shortName": "Ghazl El Mehalla",
-    "crest": "https://media.api-sports.io/football/teams/13819.png"
-   },
-   "awayTeam": {
-    "id": "x1575",
-    "name": "El Mokawloon",
-    "shortName": "El Mokawloon",
-    "crest": "https://media.api-sports.io/football/teams/1575.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 1,
-     "away": 1
-    }
-   },
-   "source": "api-football"
-  },
-  {
-   "id": "x1612312",
-   "utcDate": "2026-12-22T21:00:00+03:00",
-   "status": "FINISHED",
-   "statusDetail": 90,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "Regular Season - 12",
-   "venue": "Suez Stadium",
-   "homeTeam": {
-    "id": "x15570",
-    "name": "National Bank of Egypt",
-    "shortName": "National Bank of Egypt",
-    "crest": "https://media.api-sports.io/football/teams/15570.png"
-   },
-   "awayTeam": {
-    "id": "x13822",
-    "name": "Olympic El Qanah",
-    "shortName": "Olympic El Qanah",
-    "crest": "https://media.api-sports.io/football/teams/13822.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 2,
-     "away": 2
-    }
-   },
-   "source": "api-football"
-  },
   {
    "id": "x1612313",
    "utcDate": "2026-12-23T18:00:00+03:00",
@@ -302,7 +170,7 @@
   {
    "id": "x1612317",
    "utcDate": "2026-12-24T21:00:00+03:00",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "statusDetail": 90,
    "competition": {
     "code": "EGY",
@@ -335,7 +203,7 @@
   {
    "id": "x1612318",
    "utcDate": "2026-12-24T21:00:00+03:00",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "statusDetail": 90,
    "competition": {
     "code": "EGY",

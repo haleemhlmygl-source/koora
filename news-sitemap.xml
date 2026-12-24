@@ -1,19 +1,115 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nabdkoora.pages.dev/news/results-egypt-2026-12-24/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-25T00:30:21.998498+03:00</news:publication_date>
+<news:title>نتائج مباريات مصر أمس الخميس 24 ديسمبر 2026: 1 مباراة و2 هدفًا</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/headline-2026-12-24/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-25T00:30:21.998498+03:00</news:publication_date>
+<news:title>الاتحاد يكتسح Masr 2-0 في الدوري المصري الممتاز</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-25/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-25T00:30:21.998498+03:00</news:publication_date>
+<news:title>مواعيد مباريات أوروبا غدًا بتوقيت الرياض: أستون فيلا ضد ليدز يونايتد وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/live-2026-12-25/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-25T00:30:21.998498+03:00</news:publication_date>
+<news:title>نتائج المباريات المباشرة الآن: سيراميكا كليوباترا ضد الأهلي، بتروجيت ضد Future FC</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-pd-2026-12-25/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-25T00:30:21.998498+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-25/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-25T00:30:21.998498+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 6 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-sa-2026-12-25/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-25T00:30:21.998498+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/albdyl-mdryd-intr-mylan-ysara-alshyatyn-a8f5cc/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-25T00:27:53+03:00</news:publication_date>
+<news:title>البديل من مدريد.. إنتر ميلان يصارع الشياطين على صخرة النصر</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/altryqa-almsrya-anfraja-sfqa-alhydawy-wbrshlwna-39561e/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-25T00:16:48+03:00</news:publication_date>
+<news:title>على الطريقة المصرية.. انفراجة في صفقة الحيداوي وبرشلونة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/rafaeyl-lyaw-yqady-waldh-nzaa-aaely-18a0af/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-24T23:53:25+03:00</news:publication_date>
+<news:title>رافائيل لياو يقاضي والده.. نزاع عائلي صادم على مليوني يورو</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/brkla-jza-qatla-alrja-yqhr-alwdad-400d3b/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-24T23:46:57+03:00</news:publication_date>
+<news:title>بركلة جزاء قاتلة.. الرجاء يقهر الوداد في الديربي البيضاوي</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/bn-shrqy-ynqth-alahly-fkh-syramyka-880ea8/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-24T23:44:35+03:00</news:publication_date>
+<news:title>بن شرقي ينقذ الأهلي من فخ سيراميكا كليوباترا</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/balfydyw-alahly-yrfd-hdya-byramydz-wynhy-2b71e8/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-24T23:07:37+03:00</news:publication_date>
+<news:title>بالفيديو.. الأهلي يرفض هدية بيراميدز ويُنهي سلسلة انتصاراته بـ&quot;ريمونتادا&quot; غير مكتملة</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/live-2026-12-24/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-24T22:55:01.487629+03:00</news:publication_date>
 <news:title>نتائج المباريات المباشرة الآن: سيراميكا كليوباترا ضد الأهلي، بتروجيت ضد Future FC</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/results-egypt-2026-12-24/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-24T22:55:01.487629+03:00</news:publication_date>
-<news:title>نتائج مباريات مصر اليوم الخميس 24 ديسمبر 2026: 1 مباراة و2 هدفًا</news:title>
 </news:news>
 </url>
 <url>
@@ -97,6 +193,14 @@
 </news:news>
 </url>
 <url>
+<loc>https://nabdkoora.pages.dev/news/lyla-ghab-anha-slah-trabzwn-sbwr-66ac26/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-24T20:52:18+03:00</news:publication_date>
+<news:title>في ليلة غاب عنها صلاح.. طرابزون سبور يضرب برباعية في كأس تركيا</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/iaara-am-kabws-ryal-mdryd-ytfe-6b5ebe/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -110,6 +214,14 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-24T20:39:32+03:00</news:publication_date>
 <news:title>عملاق إسباني يراقبه.. ياسر زبيري يقترب من قفزة كبرى</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/altathr-alawl-qmsan-alahly-ytaadl-syramyka-30b63a/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-24T20:31:10+03:00</news:publication_date>
+<news:title>التعثر الأول مع قمصان.. الأهلي يتعادل مع سيراميكا رغم تألق بن شرقي</news:title>
 </news:news>
 </url>
 <url>
@@ -521,70 +633,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/ljna-hkam-jdyda-wthqyq-aajl-alzmalk-6c1069/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-24T01:50:52+03:00</news:publication_date>
-<news:title>لجنة حكام جديدة وتحقيق عاجل.. الزمالك يعلن 5 مطالب قوية لاتحاد الكرة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/ryal-mdryd-amlaq-awrwby-yhne-krystyanw-dca728/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-24T01:45:51+03:00</news:publication_date>
-<news:title>بعد ريال مدريد.. عملاق أوروبي يهنئ كريستيانو بلقب السوبر السعودي</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/rghm-atfaqh-alsyty-brshlwna-yntzr-frsth-65496f/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-24T01:40:28+03:00</news:publication_date>
-<news:title>رغم اتفاقه مع السيتي.. برشلونة ينتظر فرصته للانقضاض على نجم أمريكا المتوهج</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/khsara-alswbr-alsawdy-iyfan-twny-yfaje-43a016/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-24T01:34:01+03:00</news:publication_date>
-<news:title>بعد خسارة السوبر السعودي.. إيفان توني يفاجئ جماهير الأهلي بقرار غير مُتوقع</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/hzyma-alswbr-tshal-alghdb-dawa-ahlawya-35019c/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-24T01:28:12+03:00</news:publication_date>
-<news:title>هزيمة السوبر تُشعل الغضب.. دعوة أهلاوية بإقالة بوسيتش</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/bhdwr-fynysyws-wfalfyrdy-mwrynyw-yqdm-wad-0402e3/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-24T01:05:36+03:00</news:publication_date>
-<news:title>بحضور فينيسيوس وفالفيردي.. مورينيو يقدم &quot;وعد 2027&quot; للجماهير</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/reys-alnsr-rwnaldw-la-yzal-afdl-4d4d36/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-24T01:04:39+03:00</news:publication_date>
-<news:title>رئيس النصر: رونالدو لا يزال أفضل لاعب في العالم</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/khsara-alswbr-alnsr-abw-alshamat-yqta-5caedf/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-24T00:59:48+03:00</news:publication_date>
-<news:title>بعد خسارة السوبر ضد النصر.. أبو الشامات يقطع وعدا لجماهير الأهلي</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/results-saudi-2026-12-23/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -670,30 +718,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-23T01:10:22.155563+03:00</news:publication_date>
 <news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-pd-2026-12-23/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-23T00:23:57.490804+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-23/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-23T00:23:57.490804+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 6 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-sa-2026-12-23/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-23T00:23:57.490804+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
 </news:news>
 </url>
 </urlset>
