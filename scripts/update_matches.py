@@ -130,12 +130,12 @@ def normalize_fixture(f):
     }
 
 
-def write_if_changed(path, payload, compare_key):
+def write_if_changed(path, payload, compare_key, force=False):
     try:
         old = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         old = None
-    if old is not None and old.get(compare_key) == payload.get(compare_key):
+    if not force and old is not None and old.get(compare_key) == payload.get(compare_key):
         print(f"{path.name}: لا تغيير، لا كتابة.")
         return False
     try:
@@ -240,11 +240,37 @@ SPORTSDB_LEAGUES = {
     5055: ("JOR", "الدوري الأردني للمحترفين", "arab", 387),
 }
 SPORTSDB_LIVE = {"1H", "2H", "HT", "ET", "P", "LIVE", "BT"}
+# المفتاح التجريبي 123 مشترك علنًا، وحدّه يُستهلك أيضًا من مستخدمين آخرين
+# على عناوين GitHub المشتركة؛ الرشقة السريعة ردّت 429 لأربعة دوريات في
+# تشغيل 26 ديسمبر 2026 رغم نجاح الاختبار المحلي. لذلك: تباعد ثابت بين
+# كل طلبين، وإعادة محاولة بتراجع متصاعد طويل، وتدوير ترتيب الدوريات كل
+# ساعة حتى لا تسقط دوريات الذيل دائمًا، وتخزين الجولة/الموسم لتقليل
+# الطلبات، ودمج بيانات الدوري السابق عند فشله بدل إسقاطه.
+SPORTSDB_MIN_INTERVAL = 8       # ثوانٍ بين أي طلبين متتاليين
+SPORTSDB_MAX_ATTEMPTS = 4       # محاولة أولى + 3 إعادات عند 429/الشبكة
+SPORTSDB_RETRY_WAITS = (30, 60, 90)
+SPORTSDB_STATE_MAX_AGE_HOURS = 6
+_sportsdb_last_request = 0.0
+
+
+def _sportsdb_pace():
+    global _sportsdb_last_request
+    wait = SPORTSDB_MIN_INTERVAL - (time.monotonic() - _sportsdb_last_request)
+    if wait > 0:
+        time.sleep(wait)
+    _sportsdb_last_request = time.monotonic()
 
 
 def sportsdb_get(path):
-    """طلب واحد من TheSportsDB مع تراجع واحد عند 429."""
-    for attempt in range(2):
+    """طلب من TheSportsDB بتباعد ثابت وإعادة محاولة بتراجع متصاعد.
+
+    عند 429 نحترم Retry-After إن وُجد (بسقف دقيقتين)، وإلا ننتظر
+    30 ثم 60 ثم 90 ثانية. أسوأ حالة لدوري واحد داخل دورة ساعية مقبولة،
+    وأفضل من إسقاط مباريات اليوم العربية كاملة.
+    """
+    last_error = None
+    for attempt in range(SPORTSDB_MAX_ATTEMPTS):
+        _sportsdb_pace()
         req = urllib.request.Request(
             f"{SPORTSDB_API}/{path}", headers={"User-Agent": "GoalZone/1.0"})
         try:
@@ -254,15 +280,27 @@ def sportsdb_get(path):
                 raise RuntimeError(f"TheSportsDB {path}: رد غير متوقع")
             return data.get("events") or []
         except urllib.error.HTTPError as exc:
-            if exc.code == 429 and attempt == 0:
-                time.sleep(20)
-                continue
-            raise RuntimeError(f"TheSportsDB {path}: HTTP {exc.code}") from None
+            last_error = RuntimeError(f"TheSportsDB {path}: HTTP {exc.code}")
+            if exc.code != 429 or attempt == SPORTSDB_MAX_ATTEMPTS - 1:
+                raise last_error from None
+            retry_after = exc.headers.get("Retry-After") if exc.headers else None
+            try:
+                wait = min(max(int(retry_after), 5), 120)
+            except (TypeError, ValueError):
+                wait = SPORTSDB_RETRY_WAITS[attempt]
+            warn(f"TheSportsDB {path}: HTTP 429، إعادة بعد {wait} ثانية "
+                 f"(محاولة {attempt + 2}/{SPORTSDB_MAX_ATTEMPTS})")
+            time.sleep(wait)
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
-            raise RuntimeError(f"TheSportsDB {path}: فشل اتصال ({exc})") from None
+            last_error = RuntimeError(f"TheSportsDB {path}: فشل اتصال ({exc})")
+            if attempt == SPORTSDB_MAX_ATTEMPTS - 1:
+                raise last_error from None
+            wait = SPORTSDB_RETRY_WAITS[attempt]
+            warn(f"TheSportsDB {path}: فشل اتصال، إعادة بعد {wait} ثانية")
+            time.sleep(wait)
         except ValueError:
             raise RuntimeError(f"TheSportsDB {path}: رد غير صالح (ليس JSON)") from None
-    return []
+    raise last_error or RuntimeError(f"TheSportsDB {path}: فشل غير معروف")
 
 
 def _sportsdb_score(value):
@@ -316,23 +354,75 @@ def normalize_sportsdb_event(e, league_meta, now):
     }
 
 
+def _load_sportsdb_state(now):
+    """الجولة/الموسم المعروفان من الدورة السابقة إن كانا حديثين.
+
+    يوفّر طلب eventsnextleague لكل دوري في أغلب الدورات (14 طلبًا بدل 21).
+    يُعاد الاكتشاف كل 6 ساعات، أو فورًا إذا انتهت كل مباريات الجولة
+    المخزنة، حتى لا نفقد انتقال الجولة.
+    """
+    try:
+        old = json.loads(MATCHES_OUT.read_text(encoding="utf-8"))
+        state = old.get("sportsdbState") or {}
+        saved_at = datetime.fromisoformat(state.get("savedAt"))
+    except (OSError, ValueError, TypeError, AttributeError):
+        return {}
+    if now - saved_at > timedelta(hours=SPORTSDB_STATE_MAX_AGE_HOURS):
+        return {}
+    leagues = state.get("leagues")
+    return leagues if isinstance(leagues, dict) else {}
+
+
+def _match_day(match):
+    return datetime.fromisoformat(match["utcDate"]).astimezone(
+        RIYADH).strftime("%Y-%m-%d")
+
+
 def update_matches_sportsdb(now):
     """بديل مؤقت: جولة كل دوري عربي الحالية والسابقة من TheSportsDB.
 
-    نحو 21 طلبًا في الدورة (7 دوريات × [أقرب مباراة + جولتان])، بعيد
-    عن حد 30 طلبًا/دقيقة. فشل دوري واحد لا يكسر الباقي. نحتفظ بنافذة
-    أمس..بعد غد بتوقيت الرياض حتى لا يمتلئ الملف بجولات قديمة/بعيدة.
+    تباعد 8 ثوانٍ بين الطلبات وإعادة عند 429 بتراجع 30/60/90 ثانية،
+    وتدوير ترتيب الدوريات بساعة اليوم، وتخزين الجولة/الموسم 6 ساعات
+    لتقليل الطلبات. فشل دوري بعد كل المحاولات لا يسقطه: تُدمج مبارياته
+    من الملف السابق داخل نافذة أمس..بعد غد الرياض وتُعلَّم في المصدر.
     """
-    matches, seen, ok_leagues = [], set(), []
+    matches, seen, ok_leagues, stale_leagues = [], set(), [], []
+    # نافذة الجلب كما كانت قبل الإصلاح (قبل أمس..بعد بعد غد) حتى لا نفقد
+    # مباريات قادمة قريبة كالإماراتي 29 ديسمبر؛ أما الدمج الاحتياطي من
+    # الملف السابق فيقتصر على أمس..بعد غد حتى لا نُحيي بيانات قديمة.
     window = {(now + timedelta(days=o)).strftime("%Y-%m-%d") for o in range(-2, 4)}
-    for league_id, meta in SPORTSDB_LEAGUES.items():
+    fallback_window = {(now + timedelta(days=o)).strftime("%Y-%m-%d")
+                       for o in range(-1, 3)}
+    previous = load_existing_matches()
+    cached_state = _load_sportsdb_state(now)
+    new_state = {}
+    league_items = list(SPORTSDB_LEAGUES.items())
+    rotation = now.hour % len(league_items)
+    league_items = league_items[rotation:] + league_items[:rotation]
+
+    def add(match):
+        key = (match["competition"]["code"], match["utcDate"],
+                match["homeTeam"]["name"], match["awayTeam"]["name"])
+        if match["id"] in seen or key in seen:
+            return False
+        seen.add(match["id"])
+        seen.add(key)
+        matches.append(match)
+        return True
+
+    for league_id, meta in league_items:
+        code = meta[0]
         try:
-            nxt = sportsdb_get(f"eventsnextleague.php?id={league_id}")
-            if not nxt:
-                warn(f"TheSportsDB {meta[1]}: لا مباراة قادمة لتحديد الجولة")
-                continue
-            current_round = int(nxt[0]["intRound"])
-            season = nxt[0].get("strSeason") or ""
+            cached = cached_state.get(code) or {}
+            current_round = cached.get("round")
+            season = cached.get("season") or ""
+            if not current_round or not season:
+                nxt = sportsdb_get(f"eventsnextleague.php?id={league_id}")
+                if not nxt:
+                    warn(f"TheSportsDB {meta[1]}: لا مباراة قادمة لتحديد الجولة")
+                    raise RuntimeError("لا مباراة قادمة لتحديد الجولة")
+                current_round = int(nxt[0]["intRound"])
+                season = nxt[0].get("strSeason") or ""
             league_matches = []
             for rnd in (current_round - 1, current_round):
                 if rnd < 1:
@@ -344,28 +434,67 @@ def update_matches_sportsdb(now):
                         m = normalize_sportsdb_event(e, meta, now)
                     except (KeyError, TypeError, ValueError, AttributeError):
                         continue
-                    day = datetime.fromisoformat(m["utcDate"]).astimezone(
-                        RIYADH).strftime("%Y-%m-%d")
-                    if day in window and m["id"] not in seen:
-                        seen.add(m["id"])
+                    if _match_day(m) in window:
                         league_matches.append(m)
-                time.sleep(1)
-            matches.extend(league_matches)
-            ok_leagues.append(meta[0])
+            # انتقال جولة أثناء عمر التخزين: إن انتهت كل مباريات الجولة
+            # الحالية المخزنة، اكتشف الجولة التالية الآن بدل انتظار 6 ساعات.
+            current = [m for m in league_matches
+                       if m.get("round") == f"الجولة {current_round}"]
+            if cached and current and all(
+                    m["status"] in ("FINISHED", "POSTPONED", "CANCELLED")
+                    for m in current):
+                nxt = sportsdb_get(f"eventsnextleague.php?id={league_id}")
+                if nxt and int(nxt[0]["intRound"]) != current_round:
+                    current_round = int(nxt[0]["intRound"])
+                    season = nxt[0].get("strSeason") or season
+                    events = sportsdb_get(
+                        f"eventsround.php?id={league_id}&r={current_round}&s={season}")
+                    for e in events:
+                        try:
+                            m = normalize_sportsdb_event(e, meta, now)
+                        except (KeyError, TypeError, ValueError, AttributeError):
+                            continue
+                        if _match_day(m) in window:
+                            league_matches.append(m)
+            added = sum(1 for m in league_matches if add(m))
+            ok_leagues.append(code)
+            new_state[code] = {"round": current_round, "season": season}
             print(f"TheSportsDB {meta[1]}: جولة {current_round}، "
-                  f"{len(league_matches)} مباراة في النافذة")
+                  f"{added} مباراة في النافذة")
         except (RuntimeError, KeyError, TypeError, ValueError) as exc:
             warn(f"TheSportsDB {meta[1]}: {exc}")
+            # دمج احتياطي: مباريات الدوري من الملف السابق داخل النافذة فقط،
+            # بلا تكرار وبلا إحياء مباريات خارج أمس..بعد غد.
+            kept = 0
+            for m in previous:
+                try:
+                    if (m["competition"]["code"] == code
+                            and _match_day(m) in fallback_window and add(m)):
+                        kept += 1
+                except (KeyError, TypeError, ValueError, AttributeError):
+                    continue
+            if kept:
+                stale_leagues.append(code)
+                if code in cached_state:
+                    new_state[code] = cached_state[code]
+                warn(f"TheSportsDB {meta[1]}: أبقينا {kept} مباراة سابقة "
+                     "بدل إسقاط الدوري")
     if not matches:
         warn("البديل المؤقت TheSportsDB لم يرجع مباريات؛ أبقينا الملف الحالي.")
         return False
     matches.sort(key=lambda m: m["utcDate"])
+    source = "TheSportsDB (بديل مؤقت)"
+    if stale_leagues:
+        source += f" + بيانات سابقة لدوريات فشل تحديثها: {', '.join(stale_leagues)}"
     write_if_changed(MATCHES_OUT, {
         "generatedAt": now.isoformat(),
-        "source": "TheSportsDB (بديل مؤقت)",
+        "source": source,
+        "staleLeagues": stale_leagues,
+        "sportsdbState": {"savedAt": now.isoformat(), "leagues": new_state},
         "matches": matches,
-    }, "matches")
-    print(f"البديل المؤقت: {len(matches)} مباراة من دوريات {ok_leagues}")
+    }, "matches", force=bool(stale_leagues))
+    print(f"البديل المؤقت: {len(matches)} مباراة، نجح {ok_leagues}، "
+          f"بيانات سابقة {stale_leagues}")
     return True
 
 
