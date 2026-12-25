@@ -48,6 +48,26 @@ def send(token, text, url, button="اقرأ على GoalZone"):
     return data["result"]["message_id"]
 
 
+def send_photo(token, photo_url, caption, url, button):
+    """منشور صورة واحد بزر يرجع لصفحة على موقع GoalZone."""
+    payload = {
+        "chat_id": CHANNEL,
+        "photo": photo_url,
+        "caption": caption,
+        "reply_markup": {"inline_keyboard": [[{"text": button, "url": url}]]},
+    }
+    req = urllib.request.Request(
+        f"https://api.telegram.org/bot{token}/sendPhoto",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    if not data.get("ok"):
+        raise RuntimeError(f"Telegram API: {data.get('description', 'unknown error')}")
+    return data["result"]["message_id"]
+
+
 def main():
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not token:
@@ -63,9 +83,25 @@ def main():
     state.setdefault("match_ids", [])
     state.setdefault("fixtures_date", "")
     state.setdefault("welcomed", False)
+    state.setdefault("hasad_2026_posted", False)
 
     posted = 0
     try:
+        # منشور خاص مرة واحدة بموافقة صاحب الموقع (2026-12-25):
+        # تقرير «حصاد 2026»، وعلامة الحالة تمنع تكراره في أي دورة تالية.
+        if not state["hasad_2026_posted"]:
+            send_photo(
+                token,
+                f"{SITE}/hasad-2026/cover.jpg",
+                "🏆 حصاد 2026 | تقرير خاص من GoalZone\n"
+                "عام عودة الغائبين: إسبانيا على عرش العالم، وباريس ملك أوروبا، "
+                "وأرسنال يعود بعد 22 عامًا، والنصر والزمالك في القمة عربيًا.\n"
+                "شاهد الفيديو واقرأ التقرير الكامل على موقعنا 👇",
+                f"{SITE}/hasad-2026/",
+                button="🎬 شاهد حصاد 2026",
+            )
+            state["hasad_2026_posted"] = True
+            posted += 1
         if not state["welcomed"]:
             send(
                 token,
