@@ -1,49 +1,9 @@
 {
  "matches": {
-  "x1612313": {
-   "score": [
-    5,
-    2
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-23"
-  },
-  "x1660710": {
-   "score": [
-    1,
-    3
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-23"
-  },
-  "x1612314": {
-   "score": [
-    0,
-    0
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-23"
-  },
-  "x1612315": {
-   "score": [
-    1,
-    0
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-23"
-  },
   "x1612316": {
    "score": [
     2,
     0
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-24"
-  },
-  "x1612317": {
-   "score": [
-    2,
-    2
    ],
    "status": "FINISHED",
    "date": "2026-12-24"
@@ -56,59 +16,78 @@
    "status": "FINISHED",
    "date": "2026-12-24"
   },
-  "x1628081": {
+  "x1612317": {
    "score": [
-    0,
-    1
+    2,
+    2
    ],
    "status": "FINISHED",
-   "date": "2026-12-25"
+   "date": "2026-12-24"
   },
-  "x1628084": {
-   "score": [
-    0,
-    1
-   ],
-   "status": "PAUSED",
-   "date": "2026-12-25"
-  },
-  "x1643086": {
-   "score": [
-    1,
-    0
-   ],
-   "status": "IN_PLAY",
-   "date": "2026-12-25"
-  },
-  "x1628083": {
+  "x1612319": {
    "score": null,
    "status": "TIMED",
-   "date": "2026-12-25"
+   "date": "2026-12-27"
   },
-  "x1649646": {
+  "x1612320": {
    "score": null,
    "status": "TIMED",
-   "date": "2026-12-25"
+   "date": "2026-12-27"
   },
-  "x1628080": {
+  "x1612321": {
    "score": null,
    "status": "TIMED",
-   "date": "2026-12-25"
+   "date": "2026-12-27"
   },
-  "x1643087": {
+  "x1612322": {
    "score": null,
    "status": "TIMED",
-   "date": "2026-12-25"
+   "date": "2026-12-28"
   },
-  "x1657502": {
+  "x1612323": {
    "score": null,
    "status": "TIMED",
-   "date": "2026-12-25"
+   "date": "2026-12-28"
   },
-  "x1611466": {
+  "x1612324": {
    "score": null,
    "status": "TIMED",
-   "date": "2026-12-25"
+   "date": "2026-12-28"
+  },
+  "x1643050": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-29"
+  },
+  "x1643054": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-29"
+  },
+  "x1612326": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-29"
+  },
+  "x1612325": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-29"
+  },
+  "x1643048": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-29"
+  },
+  "x1612328": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-29"
+  },
+  "x1612327": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-29"
   },
   "562026": {
    "score": null,
@@ -121,6 +100,16 @@
    "date": "2026-12-26"
   },
   "562025": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "560708": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-26"
+  },
+  "562036": {
    "score": null,
    "status": "SCHEDULED",
    "date": "2026-12-26"
@@ -150,14 +139,19 @@
    "status": "SCHEDULED",
    "date": "2026-12-26"
   },
-  "560708": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-26"
-  },
-  "562036": {
+  "562035": {
    "score": null,
    "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "562031": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "560709": {
+   "score": null,
+   "status": "TIMED",
    "date": "2026-12-26"
   },
   "562027": {
@@ -178,21 +172,6 @@
   "562029": {
    "score": null,
    "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
-  "562035": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
-  "562031": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
-  "560709": {
-   "score": null,
-   "status": "TIMED",
    "date": "2026-12-26"
   },
   "560710": {
@@ -251,12 +230,12 @@
   "hsad-alryada-aljzaerya-2026-injazat-aalmya-c022ce",
   "hsad-fyfa-2026-mntkhban-arbyan-alashra-e76da4",
   "jarsya-hqqt-hlm-altfwla-2026-wshara-f83d4e",
-  "jwaw-fylyks-bqmys-alhkm-yshal-aljdl-ca082f",
   "khthlth-hrwf-asmh-wansfh-alqda-hkaya-168e0a",
   "klasykw-dby-nzal-mlakma-yda-yamal-2e25bb",
   "live-2026-12-24",
   "live-2026-12-25",
   "live-2026-12-26",
+  "lmatha-khrj-iynyjw-martynyz-hsabat-alnsr-197cb1",
   "ln-akhthlk-wmstad-llmwt-njm-ryal-4f5d8e",
   "ln-yatzl-shfy-sawdy-yfjr-mfajaa-019126",
   "lys-indryk-ryal-mdryd-yrfd-rhyl-76c9cc",
