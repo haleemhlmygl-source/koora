@@ -30,7 +30,7 @@ jobs:
       - name: توليد أخبار GoalZone الداخلية وأغلفة الأخبار
         run: |
           pip install --quiet pillow
-          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core fonts-dejavu-core
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core fonts-noto-extra fonts-dejavu-core
           python3 scripts/update_news.py
 
       - name: تحديث مباريات مصر والسعودية وأفريقيا وآسيا
