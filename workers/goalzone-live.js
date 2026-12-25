@@ -62,8 +62,8 @@ const ALLOWED_ORIGINS = new Set([
   "https://haleemhlmygl-source.github.io",
 ]);
 
-const CACHE_KEY = "https://goalzone-live.internal/live-v3"; // v3: negative cache 2026-12-25
-const FAIL_CACHE_KEY = "https://goalzone-live.internal/live-v3-fail";
+const CACHE_KEY = "https://goalzone-live.internal/live-v4"; // v4: ESPN Saudi fallback 2026-12-26
+const FAIL_CACHE_KEY = "https://goalzone-live.internal/live-v4-fail";
 const WINDOW_TTL = 600; // 10 min inside the match window
 const OFF_TTL = 7200; // 2 h outside it
 const WINDOW_FAIL_TTL = 600; // negative cache: 10 min inside the window
@@ -140,7 +140,78 @@ function normalizeFixture(f) {
   };
 }
 
-async function fetchUpstream(env) {   
+
+// Temporary fallback (2026-12-26, owner-approved): API-Football account
+// suspended pending support review. ESPN's public scoreboard for the
+// Saudi Pro League (ksa.1) needs no key and carries live state/clock/
+// score. It is unofficial and may stop at any time; any failure falls
+// back silently to the hourly data/matches.json on the site. Only the
+// Saudi league is covered here; other Arab leagues come from the hourly
+// TheSportsDB fallback in scripts/update_matches.py.
+function normalizeEspnEvent(e) {
+  const comp = (e.competitions || [])[0];
+  if (!comp) return null;
+  const home = (comp.competitors || []).find((c) => c.homeAway === "home");
+  const away = (comp.competitors || []).find((c) => c.homeAway === "away");
+  if (!home || !away) return null;
+  const type = (comp.status && comp.status.type) || {};
+  let status = "TIMED";
+  if (type.state === "in") {
+    status = /HALFTIME/i.test(type.name || "") ? "PAUSED" : "IN_PLAY";
+  } else if (type.state === "post") {
+    status = /POSTPONED/i.test(type.name || "") ? "POSTPONED" : "FINISHED";
+  }
+  const clockText = (comp.status && comp.status.displayClock) || "";
+  const minute = parseInt(clockText, 10);
+  const score = (c) => {
+    const n = parseInt(c.score, 10);
+    return Number.isNaN(n) || type.state === "pre" ? null : n;
+  };
+  const team = (c) => ({
+    id: `e${c.team.id}`,
+    name: c.team.displayName || c.team.name || "",
+    shortName: c.team.displayName || c.team.name || "",
+    crest: c.team.logo || null,
+  });
+  return {
+    id: `e${e.id}`,
+    utcDate: e.date,
+    status,
+    statusDetail: status === "IN_PLAY" && !Number.isNaN(minute) ? minute : null,
+    competition: { code: "SAU", name: "دوري روشن السعودي", leagueId: 307 },
+    category: "saudi",
+    round: null,
+    venue: (comp.venue && comp.venue.fullName) || null,
+    homeTeam: team(home),
+    awayTeam: team(away),
+    score: { fullTime: { home: score(home), away: score(away) } },
+    source: "espn-live",
+  };
+}
+
+async function fetchEspnSaudi() {
+  const riyadhDate = new Date(Date.now() + 3 * 3600 * 1000)
+    .toISOString().slice(0, 10).replace(/-/g, "");
+  const res = await fetch(
+    `https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=${riyadhDate}`,
+    { headers: { "User-Agent": "GoalZone/1.0" } }
+  );
+  const data = await res.json().catch(() => null);
+  if (!res.ok || !data || !Array.isArray(data.events)) {
+    throw new Error(`espn_${res.status}`);
+  }
+  const matches = data.events
+    .map(normalizeEspnEvent)
+    .filter(Boolean)
+    .sort((a, b) => new Date(a.utcDate) - new Date(b.utcDate));
+  return {
+    generatedAt: new Date().toISOString(),
+    source: "ESPN Saudi live (Worker fallback)",
+    matches,
+  };
+}
+
+async function fetchApiFootball(env) {
   const riyadhDate = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(0, 10);
   const res = await fetch(
     `https://v3.football.api-sports.io/fixtures?date=${riyadhDate}&timezone=Asia/Riyadh`,
@@ -163,6 +234,19 @@ async function fetchUpstream(env) {
   };
 }
 
+async function fetchUpstream(env) {
+  // Primary source stays API-Football so it resumes automatically when
+  // the suspension is lifted; ESPN Saudi is only the temporary fallback.
+  if (env.API_FOOTBALL_KEY) {
+    try {
+      return await fetchApiFootball(env);
+    } catch (err) {
+      // fall through to ESPN
+    }
+  }
+  return fetchEspnSaudi();
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -176,14 +260,8 @@ export default {
     if (url.pathname !== "/live" || request.method !== "GET") {
       return jsonResponse(request, { error: "not_found", matches: [] }, 404);
     }
-    if (!env.API_FOOTBALL_KEY) {
-      return jsonResponse(
-        request,
-        { error: "missing_secret", matches: [] },
-        503,
-        { "Cache-Control": "no-store" }
-      );
-    }
+    // No API-Football secret is no longer fatal: the ESPN Saudi fallback
+    // needs no key, and the site still falls back to data/matches.json.
 
     const cache = caches.default;
     const cacheRequest = new Request(CACHE_KEY);
