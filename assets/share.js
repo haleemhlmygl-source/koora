@@ -1,5 +1,25 @@
+/* GoalZone | Google Analytics 4 (قياس الزوار).
+   هذا الملف هو الموضع المشترك الوحيد الذي يصل لكل الصفحات: الصفحات
+   الثابتة تحمّله مباشرة، وبقية الصفحات تحمّل extras.js الذي يحمّله
+   مرة واحدة. الحارس يضمن تهيئة واحدة فقط في الصفحة، والتحميل async
+   غير حاجب، ولا يمس الإعلانات أو تحليلات Cloudflare أو الإشعارات. */
+(function () {
+  'use strict';
+  if (window.__gzGaLoaded) return;
+  window.__gzGaLoaded = true;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-R0CWXCW8NN';
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  window.gtag = window.gtag || gtag;
+  gtag('js', new Date());
+  gtag('config', 'G-R0CWXCW8NN');
+})();
+
 /* GoalZone | زر مشاركة شامل لكل الصفحات ووسائل التواصل.
-   يعمل وحده دون مكتبات خارجية أو تتبع أو تسجيل دخول.
+   يعمل وحده دون مكتبات خارجية أو تسجيل دخول.
    على الهاتف يفتح مشاركة النظام الأصلية إن توفرت، وإلا قائمة عربية:
    واتساب، تيليجرام، إكس، فيسبوك، نسخ الرابط. */
 (function () {
