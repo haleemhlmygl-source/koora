@@ -1026,6 +1026,9 @@ def _article_page(item, related):
     url = article_url(item)
     cover = item.get("cover") or ""
     cover_url = f"{SITE_URL}/{cover}" if cover else OG_IMAGE
+    cover_img = (f'  <img class="cover" src="../../{_esc(cover)}" '
+                 f'alt="{_esc(title)}" width="1200" height="630" loading="eager">\n'
+                 if cover else "")
     published = item.get("publishedAt") or item.get("date") or ""
     cat = CAT_NAMES.get(item.get("category"), "كرة القدم")
     paragraphs = item.get("body") or [item.get("excerpt") or ""]
@@ -1118,8 +1121,7 @@ def _article_page(item, related):
   <span class="cat">{_esc(cat)}</span>
   <h1>{_esc(title)}</h1>
   <div class="meta">GoalZone | نبض الملاعب · <time datetime="{_esc(published)}">{date_ar}</time> بتوقيت الرياض</div>
-  <img class="cover" src="../../{_esc(cover)}" alt="{_esc(title)}" width="1200" height="630" loading="eager">
-{body_html}
+{cover_img}{body_html}
   <div class="gz-share-row" style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem">
     <span style="font-weight:900">شارك الخبر:</span>
     <a target="_blank" rel="noopener" style="background:#182640;border:1px solid rgba(148,175,220,.28);color:#eef3ff;border-radius:999px;padding:.3rem 1rem;font-weight:800;font-size:.85rem" href="https://wa.me/?text={_esc(title)}%20|%20GoalZone%20{url}">واتساب</a>
