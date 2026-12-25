@@ -1411,6 +1411,7 @@ def generate_seo_files(items):
         urls.append((f"{SITE_URL}/{_slug}/", "2026-12-20", "0.5"))
     urls.append((f"{SITE_URL}/editorial/", "2026-12-25", "0.6"))
     urls.append((f"{SITE_URL}/hasad-2026/", "2026-12-25", "0.8"))
+    urls.append((f"{SITE_URL}/boxing-day-2026/", "2026-12-26", "0.8"))
     urls.append((f"{SITE_URL}/guides/", "2026-12-25", "0.7"))
     for _guide in ("saudi-pro-league", "egyptian-premier-league",
                    "premier-league", "la-liga", "champions-league",
