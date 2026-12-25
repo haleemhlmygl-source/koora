@@ -19,6 +19,11 @@
 //     data/matches.json.
 //   - Upstream error / quota exhausted -> serve the stale cached copy when
 //     one exists (X-GZ-Stale: 1), else 502 JSON. The site never breaks.
+//   - Negative cache: a failed upstream call stores a timestamped failure
+//     marker (10 min inside the match window, 30 min outside it). While
+//     the marker is fresh, requests serve the stale copy or the same 502
+//     WITHOUT calling upstream again, so visitor traffic cannot burn the
+//     remaining daily quota retrying a known failure (e.g. 429).
 // Note: the Cache API is per Cloudflare colo, so the worst case scales with
 // the number of colos that receive traffic; this site's traffic is small and
 // mostly regional. A KV-backed global lock is the upgrade path if traffic
@@ -57,9 +62,12 @@ const ALLOWED_ORIGINS = new Set([
   "https://haleemhlmygl-source.github.io",
 ]);
 
-const CACHE_KEY = "https://goalzone-live.internal/live-v2"; // v2: Arab leagues added 2026-12-25
+const CACHE_KEY = "https://goalzone-live.internal/live-v3"; // v3: negative cache 2026-12-25
+const FAIL_CACHE_KEY = "https://goalzone-live.internal/live-v3-fail";
 const WINDOW_TTL = 600; // 10 min inside the match window
 const OFF_TTL = 7200; // 2 h outside it
+const WINDOW_FAIL_TTL = 600; // negative cache: 10 min inside the window
+const OFF_FAIL_TTL = 1800; // negative cache: 30 min outside it
 
 function corsHeaders(request) {
   const origin = request.headers.get("Origin") || "";
@@ -89,10 +97,17 @@ function riyadhMinutes(now) {
   return (utc + 180) % 1440;
 }
 
-function ttlSeconds(now) {
+function inMatchWindow(now) {
   const m = riyadhMinutes(now);
-  const inWindow = m >= 16 * 60 || m < 30; // 16:00-00:30 Riyadh
-  return inWindow ? WINDOW_TTL : OFF_TTL;
+  return m >= 16 * 60 || m < 30; // 16:00-00:30 Riyadh
+}
+
+function ttlSeconds(now) {
+  return inMatchWindow(now) ? WINDOW_TTL : OFF_TTL;
+}
+
+function failTtlSeconds(now) {
+  return inMatchWindow(now) ? WINDOW_FAIL_TTL : OFF_FAIL_TTL;
 }
 
 function normalizeFixture(f) {
@@ -172,6 +187,7 @@ export default {
 
     const cache = caches.default;
     const cacheRequest = new Request(CACHE_KEY);
+    const failRequest = new Request(FAIL_CACHE_KEY);
     const now = new Date();
     const ttl = ttlSeconds(now);
 
@@ -181,6 +197,28 @@ export default {
       if (Date.now() - fetchedAt < ttl * 1000) {
         const body = await cached.json();
         return jsonResponse(request, body, 200, { "X-GZ-Cache": "hit" });
+      }
+    }
+
+    // Negative cache: a recent upstream failure means do not call upstream
+    // again yet; serve the stale copy when one exists, else the same 502.
+    const failMarker = await cache.match(failRequest);
+    if (failMarker) {
+      const failedAt = Number(failMarker.headers.get("X-GZ-Failed-At") || 0);
+      if (Date.now() - failedAt < failTtlSeconds(now) * 1000) {
+        if (cached) {
+          const body = await cached.json();
+          return jsonResponse(request, body, 200, {
+            "X-GZ-Cache": "stale",
+            "X-GZ-Stale": "1",
+          });
+        }
+        return jsonResponse(
+          request,
+          { error: "upstream_unavailable", matches: [] },
+          502,
+          { "Cache-Control": "no-store" }
+        );
       }
     }
 
@@ -195,8 +233,20 @@ export default {
         },
       });
       ctx.waitUntil(cache.put(cacheRequest, stored));
+      ctx.waitUntil(cache.delete(failRequest));
       return jsonResponse(request, payload, 200, { "X-GZ-Cache": "miss" });
     } catch (err) {
+      // Remember the failure so following requests do not retry upstream
+      // (and burn quota) until the negative-cache TTL passes.
+      const marker = new Response(JSON.stringify({ failedAt: Date.now() }), {
+        headers: {
+          "Content-Type": "application/json; charset=utf-8",
+          // Freshness is judged by X-GZ-Failed-At, not this max-age.
+          "Cache-Control": "public, max-age=86400",
+          "X-GZ-Failed-At": String(Date.now()),
+        },
+      });
+      ctx.waitUntil(cache.put(failRequest, marker));
       if (cached) {
         const body = await cached.json();
         return jsonResponse(request, body, 200, {
