@@ -68,6 +68,21 @@ def send_photo(token, photo_url, caption, url, button):
     return data["result"]["message_id"]
 
 
+def url_live(url, content_type):
+    """True only when the live URL serves the expected content type.
+
+    Cloudflare Pages returns the homepage HTML fallback for missing paths,
+    so a bare 200 is not proof the binary asset is published yet.
+    """
+    try:
+        req = urllib.request.Request(url, method="HEAD",
+                                     headers={"User-Agent": "GoalZone-telegram-check"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return resp.status == 200 and content_type in resp.headers.get("Content-Type", "")
+    except Exception:
+        return False
+
+
 def main():
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not token:
@@ -84,6 +99,7 @@ def main():
     state.setdefault("fixtures_date", "")
     state.setdefault("welcomed", False)
     state.setdefault("hasad_2026_posted", False)
+    state.setdefault("boxing_day_2026_posted", False)
 
     posted = 0
     try:
@@ -101,6 +117,25 @@ def main():
                 button="🎬 شاهد حصاد 2026",
             )
             state["hasad_2026_posted"] = True
+            posted += 1
+        # منشور خاص مرة واحدة بموافقة صاحب الموقع (2026-12-25):
+        # تقرير «بوكسينج داي 2026»، وعلامة الحالة تمنع تكراره.
+        # لا يُرسل إلا بعد أن تصبح الصفحة حية بملفي الفيديو والغلاف.
+        if (not state["boxing_day_2026_posted"]
+                and url_live(f"{SITE}/boxing-day-2026/cover.jpg", "image/")
+                and url_live(f"{SITE}/boxing-day-2026/boxing-day-2026.mp4", "video/")):
+            send_photo(
+                token,
+                f"{SITE}/boxing-day-2026/cover.jpg",
+                "⚽ بوكسينج داي 2026 | الدوري الإنجليزي يعود\n"
+                "7 مباريات اليوم السبت، والمواعيد بتوقيت الرياض: الافتتاحية "
+                "أستون فيلا وليدز 3:30 عصرًا، وليفربول عند هال 8:30 مساءً، "
+                "وقمة نيوكاسل ومانشستر سيتي 11 مساءً.\n"
+                "شاهد الفيديو واقرأ المواعيد والتقرير الكامل على موقعنا 👇",
+                f"{SITE}/boxing-day-2026/",
+                button="🎬 شاهد بوكسينج داي",
+            )
+            state["boxing_day_2026_posted"] = True
             posted += 1
         if not state["welcomed"]:
             send(
