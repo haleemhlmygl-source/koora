@@ -110,7 +110,7 @@
    "status": "TIMED",
    "date": "2026-12-25"
   },
-  "562025": {
+  "562026": {
    "score": null,
    "status": "SCHEDULED",
    "date": "2026-12-26"
@@ -120,57 +120,7 @@
    "status": "TIMED",
    "date": "2026-12-26"
   },
-  "562026": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
-  "562035": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
-  "562031": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
-  "560709": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-26"
-  },
-  "562027": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
-  "562033": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
-  "560711": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-26"
-  },
-  "562029": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
-  "562030": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
-  "560708": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-26"
-  },
-  "562036": {
+  "562025": {
    "score": null,
    "status": "SCHEDULED",
    "date": "2026-12-26"
@@ -193,6 +143,56 @@
   "562034": {
    "score": null,
    "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "562030": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "560708": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-26"
+  },
+  "562036": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "562027": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "562033": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "560711": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-26"
+  },
+  "562029": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "562035": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "562031": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "560709": {
+   "score": null,
+   "status": "TIMED",
    "date": "2026-12-26"
   },
   "560710": {
@@ -268,9 +268,7 @@
   "rashm-krystyanw-jwnywr-bwstykwjlw-ystday-frqa-86fe97",
   "rd-yhsm-aljdl-hl-artda-jwaw-fb4872",
   "results-arab-2026-12-25",
-  "results-egypt-2026-12-23",
   "results-egypt-2026-12-24",
-  "results-saudi-2026-12-23",
   "reys-intr-yfdh-ayb-alfryq-wywdh-74a157",
   "rghm-hsd-almlayyn-albayrn-ytard-lantqadat-e816f8",
   "rghm-thfzat-mwrynyw-arqam-brnardw-sylfa-b039fb",
@@ -281,7 +279,9 @@
   "smt-ythyr-alghdb-alahly-bwsytsh-tht-2a801a",
   "sraa-albrymyrlyj-yshtal-alhlal-yfkr-rhyl-9c33cc",
   "standings-bl1-2026-12-25",
+  "standings-bl1-2026-12-26",
   "standings-fl1-2026-12-25",
+  "standings-fl1-2026-12-26",
   "standings-pd-2026-12-25",
   "standings-pd-2026-12-26",
   "standings-pl-2026-12-25",
