@@ -249,27 +249,25 @@ def result_sentence(m):
 MIN_ARTICLE_CHARS = 450
 
 
+# فقرات حشو قالبية كانت تُضاف قديمًا لرفع طول المقال؛ أُزيلت في
+# 2026-12-25 ضمن إصلاحات مراجعة AdSense (محتوى قليل القيمة مكرر).
+# تُحذف من المقالات المحفوظة أيضًا حتى لا تبقى في الصفحات الحالية.
+FILLER_PREFIXES = (
+    "ويتابع GoalZone تطورات هذا الملف",
+    "ويأتي هذا ضمن متابعة GoalZone المستمرة",
+    "وينشر GoalZone أي تطورات جديدة تخص هذا الملف",
+)
+
+
+def strip_filler(paragraphs):
+    return [p for p in (paragraphs or [])
+            if p and p.strip()
+            and not p.strip().startswith(FILLER_PREFIXES)]
+
+
 def article(aid, title, category, paragraphs, now):
-    # حد أدنى لطول المقال: فقرات سياق عامة صادقة (بلا وقائع مخترعة)
-    # حتى لا تخرج صفحات رفيعة تضعف الفهرسة ومراجعة الإعلانات.
-    paragraphs = [p for p in paragraphs if p and p.strip()]
-    cat_name = CAT_NAMES.get(category, category)
-    fillers = [
-        f"ويأتي هذا ضمن متابعة GoalZone المستمرة لمنافسات {cat_name}، "
-        "حيث تُحدَّث النتائج والمواعيد والترتيب على الموقع أولًا بأول "
-        "بتوقيت الرياض، ويمكن الرجوع إلى صفحة المباريات لمعرفة آخر "
-        "ما انتهت إليه المواجهات وما هو قادم في الجدول.",
-        "وينشر GoalZone أي تطورات جديدة تخص هذا الملف فور توفرها هنا "
-        "على الموقع، إلى جانب تغطية أخبار مصر والسعودية والكرة العربية "
-        "والأفريقية والأوروبية وملخصات الأهداف من القنوات الرسمية.",
-    ]
-    total = sum(len(p) for p in paragraphs)
-    for filler in fillers:
-        if total >= MIN_ARTICLE_CHARS:
-            break
-        if filler not in paragraphs:
-            paragraphs.append(filler)
-            total += len(filler)
+    # جسم المقال فقرات الخبر الحقيقية فقط، دون حشو مكرر.
+    paragraphs = strip_filler(paragraphs)
     excerpt = paragraphs[0]
     if len(excerpt) > 180:
         excerpt = excerpt[:180].rsplit(" ", 1)[0] + "…"
@@ -849,10 +847,6 @@ def rewrite_body(title, excerpt, category):
         paragraphs.append(paraphrase(sentence).rstrip(".") + ".")
     if not paragraphs:
         paragraphs.append(paraphrase(rewrite_title(title)).rstrip(".") + ".")
-    paragraphs.append(
-        f"ويتابع GoalZone تطورات هذا الملف ضمن تغطيته لمنافسات "
-        f"{CAT_NAMES.get(category, category)} أولًا بأول، وينشر أي جديد "
-        f"يخصه هنا على الموقع فور توفره.")
     return paragraphs
 
 
@@ -1031,7 +1025,7 @@ def _article_page(item, related):
                  if cover else "")
     published = item.get("publishedAt") or item.get("date") or ""
     cat = CAT_NAMES.get(item.get("category"), "كرة القدم")
-    paragraphs = item.get("body") or [item.get("excerpt") or ""]
+    paragraphs = strip_filler(item.get("body")) or [item.get("excerpt") or ""]
     body_html = "\n".join(f"      <p>{_esc(par)}</p>" for par in paragraphs if par)
     dt = parse_dt(published)
     date_ar = fmt_day(dt.astimezone(RIYADH).date()) if dt else _esc(item.get("date"))
@@ -1114,7 +1108,7 @@ def _article_page(item, related):
 <body>
 <header>
   <a class="brand" href="../../">Goal<span>Zone</span> | نبض الملاعب</a>
-  <nav><a href="../../">المباريات</a><a href="../">الأخبار</a><a href="../../live.html">شاهد مجانًا</a></nav>
+  <nav><a href="../../">المباريات</a><a href="../">الأخبار</a><a href="../../live.html">منصات رسمية</a></nav>
 </header>
 <a class="back" href="../">← كل الأخبار</a>
 <article>
@@ -1142,7 +1136,7 @@ def _article_page(item, related):
 {related_html}
   </ul>
 </section>
-<footer><a href="../../about/">من نحن</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../contact/">اتصل بنا</a> · <a href="../../terms/">شروط الاستخدام</a><br>جميع الحقوق محفوظة © GoalZone | نبض الملاعب</footer>
+<footer><a href="../../about/">من نحن</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../contact/">اتصل بنا</a> · <a href="../../terms/">شروط الاستخدام</a> · <a href="../../editorial/">السياسة التحريرية</a> · <a href="../../guides/">أدلة كرة القدم</a><br>جميع الحقوق محفوظة © GoalZone | نبض الملاعب</footer>
 <script src="../../extras.js" defer></script>
 </body>
 </html>
@@ -1312,13 +1306,13 @@ def _league_page(league, items):
 <body>
 <header>
   <a class="brand" href="../../">Goal<span>Zone</span> | نبض الملاعب</a>
-  <nav><a href="../../">المباريات</a><a href="../">الأخبار</a><a href="../../videos.html">فيديوهات</a><a href="../../live.html">شاهد مجانًا</a></nav>
+  <nav><a href="../../">المباريات</a><a href="../">الأخبار</a><a href="../../videos.html">فيديوهات</a><a href="../../live.html">منصات رسمية</a></nav>
 </header>
 <article>
   <h1>{_esc(title)}</h1>
 {body}
 </article>
-<footer><a href="../../about/">من نحن</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../contact/">اتصل بنا</a> · <a href="../../terms/">شروط الاستخدام</a><br>جميع الحقوق محفوظة © GoalZone | نبض الملاعب</footer>
+<footer><a href="../../about/">من نحن</a> · <a href="../../privacy/">سياسة الخصوصية</a> · <a href="../../contact/">اتصل بنا</a> · <a href="../../terms/">شروط الاستخدام</a> · <a href="../../editorial/">السياسة التحريرية</a> · <a href="../../guides/">أدلة كرة القدم</a><br>جميع الحقوق محفوظة © GoalZone | نبض الملاعب</footer>
 <script src="../../extras.js" defer></script>
 </body>
 </html>
@@ -1415,6 +1409,13 @@ def generate_seo_files(items):
         urls.append((f"{SITE_URL}/teams/{_team_slug}/", home_mod, "0.9"))
     for _slug in ("about", "privacy", "contact", "terms"):
         urls.append((f"{SITE_URL}/{_slug}/", "2026-12-20", "0.5"))
+    urls.append((f"{SITE_URL}/editorial/", "2026-12-25", "0.6"))
+    urls.append((f"{SITE_URL}/guides/", "2026-12-25", "0.7"))
+    for _guide in ("saudi-pro-league", "egyptian-premier-league",
+                   "premier-league", "la-liga", "champions-league",
+                   "africa-cup-of-nations", "standings-tiebreakers",
+                   "transfer-windows"):
+        urls.append((f"{SITE_URL}/guides/{_guide}/", "2026-12-25", "0.7"))
     for item in items:
         dt = parse_dt(item.get("publishedAt"))
         urls.append((article_url(item),
@@ -1515,6 +1516,9 @@ def main():
     old_items = [i for i in old_items_all
                  if i.get("kind") != "rewritten"
                  or is_sport_news(i.get("title") or "", i.get("excerpt") or "")]
+    for _old in old_items:
+        if _old.get("body"):
+            _old["body"] = strip_filler(_old["body"])
     purged = len(old_items_all) - len(old_items)
     if purged:
         warn(f"حذفنا {purged} مقالًا غير رياضي من أخبار GoalZone.")
