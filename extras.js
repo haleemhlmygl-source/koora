@@ -102,3 +102,16 @@
     deferred = null;
   });
 })();
+
+
+/* زر مشاركة شامل: يحمّل assets/share.js مرة واحدة في كل صفحة تضم extras.js
+   (الرئيسية، الأخبار ومقالاتها المولّدة، الفرق، الفيديوهات، المنصات الرسمية). */
+(function () {
+  if (window.__gzShareLoading) return;
+  window.__gzShareLoading = true;
+  var s = document.createElement('script');
+  var cur = document.currentScript && document.currentScript.src;
+  s.src = cur ? cur.replace(/extras\.js(\?.*)?$/, 'assets/share.js') : 'assets/share.js';
+  s.defer = true;
+  document.head.appendChild(s);
+})();
