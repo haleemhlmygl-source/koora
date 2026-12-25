@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nabdkoora.pages.dev/news/fixtures-egypt-2026-12-26/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T01:32:43.880367+03:00</news:publication_date>
+<news:title>مواعيد مباريات مصر غدًا بتوقيت الرياض: El Gouna ضد غزل المحلة وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/tryqa-lajamy-hl-ykwn-nwaf-alaqydy-020e08/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T01:29:26+03:00</news:publication_date>
+<news:title>على طريقة لاجامي.. هل يكون نواف العقيدي أحدث صفعات الهلال للنصر؟</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/lmatha-khrj-iynyjw-martynyz-hsabat-alnsr-197cb1/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -158,6 +174,14 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-25T22:27:01+03:00</news:publication_date>
 <news:title>بالفيديو.. لاعب سابق: النصر صاحب أكبر شعبية في الكويت.. والهلال فئة قليلة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/trtyb-aldwry-alinjlyzy-dwn-akhta-alfar-acd5f7/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-25T22:19:00+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإنجليزي دون أخطاء الفار.. مَن المستفيد الأكبر ومن الأكثر تضررا؟</news:title>
 </news:news>
 </url>
 <url>
@@ -649,22 +673,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/twfan-ahdaf-rafynya-yhdd-arsh-nymar-6624a6/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-25T02:22:39+03:00</news:publication_date>
-<news:title>طوفان أهداف رافينيا يهدد عرش نيمار وريفالدو في برشلونة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/antqad-mtab-msowl-alahly-alsabq-yzyd-fd9142/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-25T02:11:22+03:00</news:publication_date>
-<news:title>بعد انتقاد متعب.. مسؤول الأهلي السابق يزيد الجدل حول جراديشار</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/headline-2026-12-24/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -710,14 +718,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-24T22:55:01.487629+03:00</news:publication_date>
 <news:title>نتائج المباريات المباشرة الآن: سيراميكا كليوباترا ضد الأهلي، بتروجيت ضد Future FC</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/fixtures-egypt-2026-12-24/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-24T20:29:52.592071+03:00</news:publication_date>
-<news:title>مواعيد مباريات مصر اليوم بتوقيت الرياض: بتروجيت ضد Future FC وأبرز المواجهات</news:title>
 </news:news>
 </url>
 </urlset>
