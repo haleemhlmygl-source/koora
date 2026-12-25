@@ -496,7 +496,18 @@ const TEAM_AR = {"FC Barcelona":"برشلونة","Barça":"برشلونة","Real
   "Al Ahly":"الأهلي","Zamalek":"الزمالك","Pyramids":"بيراميدز","Al Masry":"المصري","Ismaily":"الإسماعيلي",
   "Al Hilal":"الهلال","Al Nassr":"النصر","Al Ittihad":"الاتحاد","Al Ahli":"الأهلي السعودي","Al Shabab":"الشباب",
   "Al Qadsiah":"القادسية","Al Taawoun":"التعاون","Al Fateh":"الفتح","Al Ettifaq":"الاتفاق","Al Fayha":"الفيحاء",
-  "Espérance de Tunis":"الترجي","Wydad AC":"الوداد","Raja CA":"الرجاء","Mamelodi Sundowns":"صن داونز","TP Mazembe":"مازيمبي"};
+  "Espérance de Tunis":"الترجي","Wydad AC":"الوداد","Raja CA":"الرجاء","Mamelodi Sundowns":"صن داونز","TP Mazembe":"مازيمبي",
+  "Shabab Al Ahli Dubai":"شباب الأهلي دبي","Shabab Al-Ahli":"شباب الأهلي دبي","Al Ain":"العين","Al Wasl":"الوصل",
+  "Al Wahda":"الوحدة الإماراتي","Al Jazira":"الجزيرة الإماراتي","Sharjah":"الشارقة","Baniyas":"بني ياس","Ajman":"عجمان",
+  "Ittihad Kalba":"اتحاد كلباء","Kalba":"اتحاد كلباء","Al Dhafra":"الظفرة","Khorfakkan":"خورفكان",
+  "USM Alger":"اتحاد العاصمة","MC Alger":"مولودية الجزائر","CR Belouizdad":"شباب بلوزداد","ES Setif":"وفاق سطيف",
+  "JS Kabylie":"شبيبة القبائل","CS Constantine":"النادي الرياضي القسنطيني","MC Oran":"مولودية وهران","Paradou AC":"نادي بارادو",
+  "AS FAR":"الجيش الملكي","RS Berkane":"نهضة بركان","FUS Rabat":"الفتح الرباطي","Kawkab Marrakech":"الكوكب المراكشي",
+  "MAS Fes":"المغرب الفاسي","OC Safi":"أولمبيك آسفي","Hassania Agadir":"حسنية أكادير","Ittihad Tanger":"اتحاد طنجة",
+  "Al Shorta":"الشرطة العراقي","Al Quwa Al Jawiya":"القوة الجوية","Al Zawraa":"الزوراء","Al Talaba":"الطلبة",
+  "Erbil":"أربيل","Zakho":"زاخو","Al Minaa":"الميناء","Karbala":"كربلاء","Al Karma":"الكرمة","Duhok":"دهوك",
+  "Al Wehdat":"الوحدات","Al Faisaly":"الفيصلي الأردني","Ramtha":"الرمثا","Al Hussein Irbid":"الحسين إربد",
+  "Shabab Al Ordun":"شباب الأردن","Al Salt":"السلط","Al Baqaa":"البقعة"};
 const POSITION_AR = {"Goalkeeper":"حارس مرمى","Defence":"دفاع","Defender":"مدافع","Centre-Back":"قلب دفاع",
   "Left-Back":"ظهير أيسر","Right-Back":"ظهير أيمن","Midfield":"وسط","Midfielder":"لاعب وسط",
   "Defensive Midfield":"وسط دفاعي","Central Midfield":"وسط مركزي","Attacking Midfield":"وسط هجومي",
@@ -878,7 +889,7 @@ async function renderArticle(id){
 
 // معيار المباراة المميزة: مباشرة أولًا، ثم أقرب قادمة، ثم أحدث منتهية؛
 // وعند التساوي تُفضَّل بطولات مصر والسعودية وأفريقيا ثم كبرى أوروبا.
-const COMP_WEIGHT = {EGY:5, SAU:5, CAFCL:4, CAFCC:4, AFCELITE:4, CL:4, PL:3, PD:3, SA:2, BL1:2, FL1:2};
+const COMP_WEIGHT = {EGY:5, SAU:5, CAFCL:4, CAFCC:4, AFCELITE:4, CL:4, PL:3, PD:3, UAE:3, ALG:3, MAR:3, SA:2, BL1:2, FL1:2, IRQ:2, JOR:2};
 const BIG_TEAMS = new Set(['FC Barcelona','Real Madrid CF','Liverpool FC','Manchester City FC','Manchester United FC','Arsenal FC','Chelsea FC','FC Bayern München','Paris Saint-Germain FC','Al Ahly','Zamalek','Al Hilal','Al Nassr']);
 function featuredScore(m){
   const w = (COMP_WEIGHT[m.competition?.code] || 1)
@@ -1061,7 +1072,7 @@ async function renderMatches(){
     </div>
     <div id="matchesList"><div class="empty"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري التحميل</div></div>
     <p style="font-size:.72rem;color:var(--text-dim);line-height:1.7;">
-      مباريات أوروبا مباشرة من مصدر البيانات، ومباريات مصر والسعودية وأفريقيا وآسيا العربية
+      مباريات أوروبا مباشرة من مصدر البيانات، ومباريات مصر والسعودية والدوريات العربية وأفريقيا وآسيا
       تُحدَّث تلقائيًا كل ساعة. الخطة المجانية لمصدر المباريات العربية لا تتيح مباريات الغد،
       لذا قد تظهر مباريات الغد الأوروبية فقط.
     </p>

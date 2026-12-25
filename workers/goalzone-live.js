@@ -36,6 +36,11 @@ const LEAGUES = {
   20: ["CAFCC", "كأس الكونفدرالية الأفريقية", "africa"],
   17: ["AFCELITE", "دوري أبطال آسيا للنخبة", "arab"],
   18: ["AFCTWO", "دوري أبطال آسيا 2", "arab"],
+  301: ["UAE", "الدوري الإماراتي للمحترفين", "arab"],
+  186: ["ALG", "الدوري الجزائري", "arab"],
+  200: ["MAR", "الدوري المغربي", "arab"],
+  542: ["IRQ", "دوري نجوم العراق", "arab"],
+  387: ["JOR", "الدوري الأردني للمحترفين", "arab"],
 };
 
 const STATUS_MAP = {
@@ -52,7 +57,7 @@ const ALLOWED_ORIGINS = new Set([
   "https://haleemhlmygl-source.github.io",
 ]);
 
-const CACHE_KEY = "https://goalzone-live.internal/live-v1";
+const CACHE_KEY = "https://goalzone-live.internal/live-v2"; // v2: Arab leagues added 2026-12-25
 const WINDOW_TTL = 600; // 10 min inside the match window
 const OFF_TTL = 7200; // 2 h outside it
 
