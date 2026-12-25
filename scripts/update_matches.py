@@ -8,8 +8,15 @@ data/matches.json كل ساعة (3 طلبات: آخر 3 أيام بتوقيت ا
 100 طلب/يوم و10 طلبات/دقيقة.
 
 المفتاح يُقرأ من متغير البيئة API_FOOTBALL_KEY (سر في GitHub Actions)
-ولا يُكتب في الكود أو الملفات المولّدة. بدون مفتاح يخرج السكربت بهدوء
-دون تغيير، حتى لا يفشل الـWorkflow قبل إضافة السر.
+ولا يُكتب في الكود أو الملفات المولّدة.
+
+بديل مؤقت (26 ديسمبر 2026، بموافقة صاحب الموقع): حساب API-Football
+موقوف بانتظار مراجعة الدعم، فإذا فشل المصدر الأساسي أو رد بإيقاف أو
+بلا مباريات، يرجع السكربت تلقائيًا إلى TheSportsDB بالمفتاح التجريبي
+العام الرسمي 123 (بلا حساب، حد 30 طلبًا/دقيقة) لجلب جولات الدوريات
+العربية السبعة. مسار API-Football يبقى الأساسي ويعود تلقائيًا عند
+رفع الإيقاف. بيانات TheSportsDB جماهيرية: مواعيد ونتائج نهائية،
+ولا تُعرض دقيقة لعب منه.
 """
 import json
 import os
@@ -186,8 +193,8 @@ def update_matches(now):
         print(f"{day}: {len(fixtures)} مباراة إجمالًا، {len(kept)} ضمن تغطيتنا")
         time.sleep(7)  # احترام حد 10 طلبات/دقيقة
     if not succeeded_days:
-        warn("فشل مصدر المباريات لكل الأيام؛ أبقينا data/matches.json الحالي كما هو. "
-             "تحقق من صلاحية مفتاح API_FOOTBALL_KEY وحالة الحساب.")
+        warn("فشل مصدر المباريات لكل الأيام (حساب موقوف أو مفتاح أو شبكة)؛ "
+             "سنحاول البديل المؤقت TheSportsDB.")
         return False
     # نحتفظ من الملف الحالي بمباريات الأيام التي لم تُجلب في هذه الدورة
     # (فشل يوم، أو يوم سابق خارج دورات إعادة الجلب) حتى لا تختفي.
@@ -207,12 +214,158 @@ def update_matches(now):
                 matches.append(m)
     if failed_days:
         warn(f"نجاح جزئي: حُدّثت أيام {succeeded_days} وأُبقيت بيانات {failed_days} السابقة.")
+    if not matches:
+        warn("API-Football لم يرجع مباريات ضمن تغطيتنا؛ سنحاول البديل المؤقت.")
+        return False
     matches.sort(key=lambda m: m["utcDate"])
     write_if_changed(MATCHES_OUT, {
         "generatedAt": now.isoformat(),
         "source": "API-Football (خطة مجانية)",
         "matches": matches,
     }, "matches")
+    return True
+
+
+
+# --- بديل مؤقت: TheSportsDB (مفتاح تجريبي عام رسمي، بلا حساب) ---
+SPORTSDB_API = "https://www.thesportsdb.com/api/v1/json/123"
+# معرف TheSportsDB -> (كودنا، الاسم العربي، التصنيف، معرف API-Football)
+SPORTSDB_LEAGUES = {
+    4668: ("SAU", "دوري روشن السعودي", "saudi", 307),
+    4829: ("EGY", "الدوري المصري الممتاز", "egypt", 233),
+    4678: ("UAE", "الدوري الإماراتي للمحترفين", "arab", 301),
+    4753: ("ALG", "الدوري الجزائري", "arab", 186),
+    4520: ("MAR", "الدوري المغربي", "arab", 200),
+    5056: ("IRQ", "دوري نجوم العراق", "arab", 542),
+    5055: ("JOR", "الدوري الأردني للمحترفين", "arab", 387),
+}
+SPORTSDB_LIVE = {"1H", "2H", "HT", "ET", "P", "LIVE", "BT"}
+
+
+def sportsdb_get(path):
+    """طلب واحد من TheSportsDB مع تراجع واحد عند 429."""
+    for attempt in range(2):
+        req = urllib.request.Request(
+            f"{SPORTSDB_API}/{path}", headers={"User-Agent": "GoalZone/1.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                data = json.load(resp)
+            if not isinstance(data, dict):
+                raise RuntimeError(f"TheSportsDB {path}: رد غير متوقع")
+            return data.get("events") or []
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429 and attempt == 0:
+                time.sleep(20)
+                continue
+            raise RuntimeError(f"TheSportsDB {path}: HTTP {exc.code}") from None
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            raise RuntimeError(f"TheSportsDB {path}: فشل اتصال ({exc})") from None
+        except ValueError:
+            raise RuntimeError(f"TheSportsDB {path}: رد غير صالح (ليس JSON)") from None
+    return []
+
+
+def _sportsdb_score(value):
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def normalize_sportsdb_event(e, league_meta, now):
+    code, comp_name, category, league_id = league_meta
+    ts = (e.get("strTimestamp") or "").strip()
+    kickoff = datetime.fromisoformat(ts).replace(tzinfo=timezone.utc)
+    home_score = _sportsdb_score(e.get("intHomeScore"))
+    away_score = _sportsdb_score(e.get("intAwayScore"))
+    raw_status = (e.get("strStatus") or "NS").strip().upper()
+    if raw_status in ("FT", "AET", "PEN", "AWD", "WO"):
+        status = "FINISHED"
+    elif raw_status in ("PST", "POSTPONED"):
+        status = "POSTPONED"
+    elif raw_status in ("CANC", "CANCELLED", "ABD"):
+        status = "CANCELLED"
+    elif raw_status in SPORTSDB_LIVE and kickoff <= now <= kickoff + timedelta(hours=3):
+        # حالة جماهيرية قد تتجمد (مباراة بقيت 2H بعد يومين)؛ لا نعرض
+        # "مباشر" إلا داخل نافذة المباراة، وبلا دقيقة لعب مخترعة.
+        status = "PAUSED" if raw_status in ("HT", "BT") else "IN_PLAY"
+    elif kickoff + timedelta(hours=3) < now and home_score is not None:
+        status = "FINISHED"
+    else:
+        status = "TIMED"
+    api_id = (e.get("idAPIfootball") or "").strip()
+    return {
+        "id": f"x{api_id}" if api_id else f"s{e.get('idEvent')}",
+        "utcDate": kickoff.isoformat(),
+        "status": status,
+        "statusDetail": None,
+        "competition": {"code": code, "name": comp_name, "leagueId": league_id},
+        "category": category,
+        "round": f"الجولة {e.get('intRound')}" if e.get("intRound") else None,
+        "venue": e.get("strVenue") or None,
+        "homeTeam": {"id": f"s{e.get('idHomeTeam')}",
+                     "name": e.get("strHomeTeam") or "",
+                     "shortName": e.get("strHomeTeam") or "",
+                     "crest": e.get("strHomeTeamBadge") or None},
+        "awayTeam": {"id": f"s{e.get('idAwayTeam')}",
+                     "name": e.get("strAwayTeam") or "",
+                     "shortName": e.get("strAwayTeam") or "",
+                     "crest": e.get("strAwayTeamBadge") or None},
+        "score": {"fullTime": {"home": home_score, "away": away_score}},
+        "source": "thesportsdb",
+    }
+
+
+def update_matches_sportsdb(now):
+    """بديل مؤقت: جولة كل دوري عربي الحالية والسابقة من TheSportsDB.
+
+    نحو 21 طلبًا في الدورة (7 دوريات × [أقرب مباراة + جولتان])، بعيد
+    عن حد 30 طلبًا/دقيقة. فشل دوري واحد لا يكسر الباقي. نحتفظ بنافذة
+    أمس..بعد غد بتوقيت الرياض حتى لا يمتلئ الملف بجولات قديمة/بعيدة.
+    """
+    matches, seen, ok_leagues = [], set(), []
+    window = {(now + timedelta(days=o)).strftime("%Y-%m-%d") for o in range(-2, 4)}
+    for league_id, meta in SPORTSDB_LEAGUES.items():
+        try:
+            nxt = sportsdb_get(f"eventsnextleague.php?id={league_id}")
+            if not nxt:
+                warn(f"TheSportsDB {meta[1]}: لا مباراة قادمة لتحديد الجولة")
+                continue
+            current_round = int(nxt[0]["intRound"])
+            season = nxt[0].get("strSeason") or ""
+            league_matches = []
+            for rnd in (current_round - 1, current_round):
+                if rnd < 1:
+                    continue
+                events = sportsdb_get(
+                    f"eventsround.php?id={league_id}&r={rnd}&s={season}")
+                for e in events:
+                    try:
+                        m = normalize_sportsdb_event(e, meta, now)
+                    except (KeyError, TypeError, ValueError, AttributeError):
+                        continue
+                    day = datetime.fromisoformat(m["utcDate"]).astimezone(
+                        RIYADH).strftime("%Y-%m-%d")
+                    if day in window and m["id"] not in seen:
+                        seen.add(m["id"])
+                        league_matches.append(m)
+                time.sleep(1)
+            matches.extend(league_matches)
+            ok_leagues.append(meta[0])
+            print(f"TheSportsDB {meta[1]}: جولة {current_round}، "
+                  f"{len(league_matches)} مباراة في النافذة")
+        except (RuntimeError, KeyError, TypeError, ValueError) as exc:
+            warn(f"TheSportsDB {meta[1]}: {exc}")
+    if not matches:
+        warn("البديل المؤقت TheSportsDB لم يرجع مباريات؛ أبقينا الملف الحالي.")
+        return False
+    matches.sort(key=lambda m: m["utcDate"])
+    write_if_changed(MATCHES_OUT, {
+        "generatedAt": now.isoformat(),
+        "source": "TheSportsDB (بديل مؤقت)",
+        "matches": matches,
+    }, "matches")
+    print(f"البديل المؤقت: {len(matches)} مباراة من دوريات {ok_leagues}")
     return True
 
 
@@ -265,15 +418,22 @@ def update_standings(now):
 
 
 def main():
-    if not KEY:
-        print("API_FOOTBALL_KEY غير موجود؛ تخطينا تحديث المباريات العربية/الأفريقية. "
-              "أضف السر في GitHub Actions لتفعيلها.")
-        return 0
     now = datetime.now(RIYADH)
-    try:
-        update_matches(now)
-    except Exception as exc:  # شبكة أمان أخيرة: لا نفشل الـWorkflow أبدًا بسبب المصدر
-        warn(f"فشل تحديث المباريات وأبقينا البيانات الحالية: {exc}")
+    done = False
+    if KEY:
+        try:
+            done = update_matches(now)
+        except Exception as exc:  # لا نفشل الـWorkflow أبدًا بسبب المصدر
+            warn(f"فشل API-Football: {exc}")
+    else:
+        print("API_FOOTBALL_KEY غير موجود؛ نستخدم البديل المؤقت TheSportsDB.")
+    if not done:
+        try:
+            done = update_matches_sportsdb(now)
+        except Exception as exc:
+            warn(f"فشل البديل المؤقت وأبقينا البيانات الحالية: {exc}")
+    if not done:
+        warn("لا مصدر مباريات نجح هذه الدورة؛ أبقينا data/matches.json كما هو.")
     # ترتيب الموسم الحالي غير متاح في الخطة المجانية (مواسم 2022-2024 فقط)؛
     # يُفعَّل يدويًا بـ --standings بعد الترقية لخطة مدفوعة.
     if "--standings" in sys.argv:
