@@ -33,9 +33,18 @@ def _slug(item):
 
 def _font(name, size):
     from PIL import ImageFont
-    for d in FONT_DIRS:
-        if (d / name).is_file():
-            return ImageFont.truetype(str(d / name), size)
+    # بدائل عند غياب وزن معين على خادم GitHub Actions (ExtraBold مثلًا)
+    fallbacks = {
+        "NotoSansArabic-ExtraBold.ttf": ["NotoSansArabic-Bold.ttf",
+                                         "NotoSansArabic-Regular.ttf"],
+        "NotoSansArabic-Bold.ttf": ["NotoSansArabic-Regular.ttf"],
+        "DejaVuSans-Bold.ttf": ["NotoSansArabic-Bold.ttf",
+                                "NotoSansArabic-Regular.ttf"],
+    }
+    for candidate in [name] + fallbacks.get(name, []):
+        for d in FONT_DIRS:
+            if (d / candidate).is_file():
+                return ImageFont.truetype(str(d / candidate), size)
     raise FileNotFoundError(name)
 
 
