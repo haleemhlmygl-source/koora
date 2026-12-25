@@ -40,6 +40,14 @@
    "status": "FINISHED",
    "date": "2026-12-24"
   },
+  "x1657501": {
+   "score": [
+    3,
+    2
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-24"
+  },
   "x1612318": {
    "score": [
     0,
@@ -51,14 +59,6 @@
   "x1612317": {
    "score": [
     2,
-    2
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-24"
-  },
-  "x1657501": {
-   "score": [
-    3,
     2
    ],
    "status": "FINISHED",
@@ -162,22 +162,22 @@
    "status": "TIMED",
    "date": "2026-12-27"
   },
-  "x1612320": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-27"
-  },
-  "x1612321": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-27"
-  },
   "x1657508": {
    "score": null,
    "status": "TIMED",
    "date": "2026-12-27"
   },
   "x1657507": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-27"
+  },
+  "x1612320": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-27"
+  },
+  "x1612321": {
    "score": null,
    "status": "TIMED",
    "date": "2026-12-27"
@@ -252,21 +252,6 @@
    "status": "SCHEDULED",
    "date": "2026-12-26"
   },
-  "562031": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
-  "560709": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-26"
-  },
-  "562027": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2026-12-26"
-  },
   "562033": {
    "score": null,
    "status": "SCHEDULED",
@@ -287,12 +272,17 @@
    "status": "SCHEDULED",
    "date": "2026-12-26"
   },
-  "562036": {
+  "562031": {
    "score": null,
    "status": "SCHEDULED",
    "date": "2026-12-26"
   },
-  "562032": {
+  "560709": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-26"
+  },
+  "562027": {
    "score": null,
    "status": "SCHEDULED",
    "date": "2026-12-26"
@@ -322,6 +312,16 @@
    "status": "TIMED",
    "date": "2026-12-26"
   },
+  "562036": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
+  "562032": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
   "560710": {
    "score": null,
    "status": "TIMED",
@@ -348,10 +348,8 @@
   "arqam-ayd-almylad-tnthr-manshstr-ywnaytd-1787d1",
   "azma-albth-ialamy-frnsy-yhajm-alandya-e4c4d6",
   "balfydyw-asam-alhdry-hadr-ahtfalat-alnsr-195f9e",
-  "balfydyw-hkm-yhtsb-32-dqyqa-wqta-2bbfda",
   "balfydyw-laab-sabq-alnsr-sahb-akbr-897b87",
   "bqyada-labwrta-ajtmaa-mrtqb-dby-lhsm-e2afaa",
-  "brshlwna-ykhtt-lqrar-sayd-mdryd-alklasykw-73547a",
   "brshlwna-yntzr-antaasha-malya-zmyl-yamal-814c59",
   "brshlwna-ystqbl-moshrat-mqlqa-bshan-laabh-e40bbb",
   "bshra-sara-ljmahyr-alnsr-bwstykwghlw-yqtrb-3245b2",
@@ -360,7 +358,9 @@
   "bwstykwjlw-yfrd-klmth-alnsr-ythrk-lthsyn-5ffd90",
   "bwtshytynw-lidara-alywnaytd-nryd-sfqat-mharbyn-962c79",
   "bynha-mntkhban-arbyan-akthr-10-mntkhbat-2a6af5",
+  "df-brshlwna-sqya-barys-hl-ndm-21261a",
   "fixtures-arab-2026-12-25",
+  "fixtures-arab-2026-12-26",
   "fixtures-egypt-2026-12-26",
   "fixtures-europe-2026-12-25",
   "fixtures-europe-2026-12-26",
@@ -371,6 +371,7 @@
   "hazard-lm-akn-aql-rwnaldw-lkn-a8989e",
   "headline-2026-12-24",
   "hl-hnak-yd-khfya-asttlaa-wasa-3aa938",
+  "hl-qrr-alahly-tjmydh-ibrahym-fayq-d56c4b",
   "hl-tktml-alsfqa-brshlwna-yfkr-dm-e89ebe",
   "hmza-abd-alkrym-ykhtar-wjhth-aljdyda-981bfd",
   "hsad-alkra-almsrya-2026-talq-almntkhb-fb987f",
@@ -379,7 +380,6 @@
   "jarsya-hqqt-hlm-altfwla-2026-wshara-f83d4e",
   "khthlth-hrwf-asmh-wansfh-alqda-hkaya-168e0a",
   "klasykw-dby-nzal-mlakma-yda-yamal-2e25bb",
-  "live-2026-12-24",
   "live-2026-12-25",
   "live-2026-12-26",
   "lmatha-khrj-iynyjw-martynyz-hsabat-alnsr-197cb1",
@@ -389,8 +389,8 @@
   "lys-yamal-rafynya-ykshf-allaab-alakthr-1b9125",
   "mfajaa-alnsr-yrfd-almmr-alshrfy-alhlal-79a187",
   "mfajaa-mdwya-kwalys-tfryt-alathad-sfqa-ff78ec",
+  "mhajm-isbanya-ahtmam-manshstr-ywnaytd-aldwry-58bd9f",
   "njm-arsnal-tawla-brshlwna-wmnafsa-shrsa-40f323",
-  "qma-asya-qaa-alswbr-qsa-shhr-fe7026",
   "rashm-krystyanw-jwnywr-bwstykwjlw-ystday-frqa-86fe97",
   "rd-yhsm-aljdl-hl-artda-jwaw-fb4872",
   "results-arab-2026-12-25",
