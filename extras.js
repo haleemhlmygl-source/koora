@@ -115,3 +115,6 @@
   s.defer = true;
   document.head.appendChild(s);
 })();
+
+/* GoalZone Plus */
+(function(){if(window.__gzPlusLoading)return;window.__gzPlusLoading=true;var s=document.createElement('script');var cur=document.currentScript&&document.currentScript.src;s.src=cur?cur.replace(/extras\.js(\?.*)?$/,'assets/gz-plus.js'):'assets/gz-plus.js';s.defer=true;document.head.appendChild(s)})();
