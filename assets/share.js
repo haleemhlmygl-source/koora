@@ -50,6 +50,9 @@
     'padding:.6rem 1rem;border-radius:999px;background:#16c784;color:#04120c;',
     'font:800 14px/1 "Cairo",system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.45);display:none}'
   ].join('');
+  if (/\/(matches|standings|transfers|players|teams-all|advertise)(\/|$)/.test(window.location.pathname)) {
+    css += 'body{padding-bottom:190px}.gz-share-btn{bottom:calc(18px + env(safe-area-inset-bottom,0px))!important;padding:.55rem .9rem!important;font-size:14px!important}.gz-share-menu,.gz-share-toast{bottom:calc(74px + env(safe-area-inset-bottom,0px))!important}';
+  }
 
   function shareData() {
     return {
