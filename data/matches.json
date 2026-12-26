@@ -1,14 +1,10 @@
 {
- "generatedAt": "2026-12-26T20:10:44.244686+03:00",
+ "generatedAt": "2026-12-26T21:01:36.484735+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-26T20:10:44.244686+03:00",
+  "savedAt": "2026-12-26T21:01:36.484735+03:00",
   "leagues": {
-   "JOR": {
-    "round": 13,
-    "season": "2026-2027"
-   },
    "SAU": {
     "round": 17,
     "season": "2026-2027"
@@ -31,6 +27,10 @@
    },
    "IRQ": {
     "round": 18,
+    "season": "2026-2027"
+   },
+   "JOR": {
+    "round": 13,
     "season": "2026-2027"
    }
   }
@@ -567,7 +567,7 @@
   {
    "id": "x1628087",
    "utcDate": "2026-12-26T15:30:00+00:00",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "statusDetail": null,
    "competition": {
     "code": "IRQ",
@@ -600,7 +600,7 @@
   {
    "id": "x1657503",
    "utcDate": "2026-12-26T16:00:00+00:00",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "statusDetail": null,
    "competition": {
     "code": "MAR",
@@ -666,7 +666,7 @@
   {
    "id": "x1611421",
    "utcDate": "2026-12-26T17:00:00+00:00",
-   "status": "IN_PLAY",
+   "status": "PAUSED",
    "statusDetail": null,
    "competition": {
     "code": "ALG",
