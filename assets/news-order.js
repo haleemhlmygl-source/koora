@@ -37,7 +37,7 @@
   function href(i, prefix) { return i.manual ? prefix + 'manual/?id=' + encodeURIComponent(i.manualId) : prefix + 'news/' + encodeURIComponent(i.id) + '/'; }
   function card(i, prefix, lead) {
     return '<a class="gz-order-card' + (lead ? ' gz-order-lead' : '') + '" href="' + href(i, prefix) + '">' +
-      (i.manual ? '' : '<img src="' + prefix + 'covers/' + esc(i.id) + '.jpg" alt="' + esc(i.title) + '" width="1200" height="630" loading="lazy" onerror="this.remove()">') +
+      ((i.manual && i.imageData) ? '<img src="' + esc(i.imageData) + '" alt="' + esc(i.title) + '" loading="lazy" onerror="this.remove()">' : i.manual ? '' : '<img src="' + prefix + 'covers/' + esc(i.id) + '.jpg" alt="' + esc(i.title) + '" width="1200" height="630" loading="lazy" onerror="this.remove()">') +
       '<span class="gz-order-meta">' + esc(CATS[i.category] || '') + ' · ' + esc(fmt(i.publishedAt)) + '</span>' +
       '<strong>' + esc(i.title) + '</strong>' +
       (i.excerpt ? '<span class="gz-order-ex">' + esc(i.excerpt) + '</span>' : '') + '</a>';
@@ -81,7 +81,7 @@
           return { id: 'manual-' + r.document.name.split('/').pop(), manual: true,
             manualId: r.document.name.split('/').pop(), title: v('title'),
             excerpt: String(v('body') || '').slice(0, 160), category: v('category') || 'arab',
-            publishedAt: v('publishAt') };
+            publishedAt: v('publishAt'), imageData: v('imageData') };
         }).filter(function (i) { return i.title && new Date(i.publishedAt).getTime() <= now; });
       }).catch(function () { return []; });
   }
