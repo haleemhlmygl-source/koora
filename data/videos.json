@@ -1,7 +1,29 @@
 {
- "generatedAt": "2026-12-26T21:01:19.395278+03:00",
+ "generatedAt": "2026-12-27T02:30:33.182034+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "jgV1WDgZWDo",
+   "title": "The best goals of the season so far ⚽🔥#laligaamerica #laligaeasports #laligahighlights",
+   "channel": "LALIGA",
+   "channelId": "UCTv-XvfzLX3i4IGWAm4sbmA",
+   "category": "europe",
+   "publishedAt": "2026-12-26T23:00:06+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/jgV1WDgZWDo/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=jgV1WDgZWDo",
+   "embeddable": true
+  },
+  {
+   "id": "kRPr3aHyYrw",
+   "title": "ملخص مباراة نيوكاسل يونايتد ومانشستر سيتي | الدوري الانجليزي الممتاز - الجولة 17",
+   "channel": "beIN SPORTS",
+   "channelId": "UCJUCcJUeh0Cz2xyKwkw5Q1w",
+   "category": "arab",
+   "publishedAt": "2026-12-26T22:10:53+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/kRPr3aHyYrw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=kRPr3aHyYrw",
+   "embeddable": true
+  },
   {
    "id": "F4upwU_ptYU",
    "title": "ملخص مباراة فولهام وبرايتون آند هوف ألبيون | الدوري الإنجليزي الممتاز - الجولة 17",
@@ -638,28 +660,6 @@
    "publishedAt": "2026-12-20T22:00:34+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/QxFm3IAXOl0/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=QxFm3IAXOl0",
-   "embeddable": true
-  },
-  {
-   "id": "9tjbiLqcyls",
-   "title": "Tzolis' First Goal For Arsenal Was SPECIAL 🥇👏",
-   "channel": "Premier League",
-   "channelId": "UCG5qGWdu8nIRZqJ_GgDwQ-w",
-   "category": "europe",
-   "publishedAt": "2026-12-20T22:00:02+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/9tjbiLqcyls/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=9tjbiLqcyls",
-   "embeddable": true
-  },
-  {
-   "id": "BFKuhw006yI",
-   "title": "ملخص مباراة خيتافي وليفانتي | الدوري الإسباني - الجولة 17",
-   "channel": "beIN SPORTS",
-   "channelId": "UCJUCcJUeh0Cz2xyKwkw5Q1w",
-   "category": "arab",
-   "publishedAt": "2026-12-20T20:23:32+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/BFKuhw006yI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=BFKuhw006yI",
    "embeddable": true
   }
  ]
