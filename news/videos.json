@@ -1,7 +1,18 @@
 {
- "generatedAt": "2026-12-26T12:31:51.132134+03:00",
+ "generatedAt": "2026-12-26T17:29:33.499734+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "N_7N44fYIk8",
+   "title": "EVERY GOAL Scored By Marcus Thuram So Far This Season | Serie A 2026/27",
+   "channel": "Serie A",
+   "channelId": "UCBJeMCIeLQos7wacox4hmLQ",
+   "category": "europe",
+   "publishedAt": "2026-12-26T14:00:23+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/N_7N44fYIk8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=N_7N44fYIk8",
+   "embeddable": true
+  },
   {
    "id": "Ig0Vyf5J3zc",
    "title": "INCREDIBLE Premier League Boxing Day Goals",
@@ -649,17 +660,6 @@
    "publishedAt": "2026-12-19T12:00:25+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/RqGNf4zBkXY/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=RqGNf4zBkXY",
-   "embeddable": true
-  },
-  {
-   "id": "RkvJgkjcwbw",
-   "title": "Superb skills, goals, celebrations and more 💫",
-   "channel": "UEFA",
-   "channelId": "UCyGa1YEx9ST66rYrJTGIKOw",
-   "category": "europe",
-   "publishedAt": "2026-12-19T11:00:35+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/RkvJgkjcwbw/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=RkvJgkjcwbw",
    "embeddable": true
   }
  ]
