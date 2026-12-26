@@ -833,6 +833,16 @@ window.addEventListener('hashchange', () => { const si=document.getElementById('
 async function renderHome(){
   app.innerHTML = `
     <div class="page-meta" id="homeMeta"><b>${esc(fmtDateAr(new Date().toISOString()))}</b> · بتوقيت الرياض · تحديث تلقائي للمباريات والأخبار</div>
+    <a href="ahly-super-withdrawal/" aria-label="عاجل: الأهلي يعتذر عن السوبر المصري — شاهد التقرير" style="display:block;position:relative;overflow:hidden;border-radius:24px;margin-bottom:1rem;text-decoration:none;box-shadow:var(--shadow-sm);border:1px solid rgba(220,38,38,.45);background:#0a101f;">
+      <img src="ahly-super-withdrawal/cover.svg" alt="غلاف تقرير عاجل: الأهلي يعتذر عن السوبر المصري" width="1200" height="675" loading="eager" style="display:block;width:100%;height:clamp(230px,58vw,340px);object-fit:cover;object-position:center 16%;">
+      <span style="position:absolute;top:.85rem;inset-inline-start:.85rem;display:inline-flex;align-items:center;gap:.45rem;background:#dc2626;color:#fff;font-weight:900;font-size:.95rem;padding:.32rem 1rem;border-radius:999px;box-shadow:0 6px 18px rgba(220,38,38,.45);"><span style="width:9px;height:9px;border-radius:50%;background:#fff;animation:gzBreakingPulse 1.4s ease-in-out infinite;"></span>عاجل</span>
+      <style>@keyframes gzBreakingPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.72)}}@media (prefers-reduced-motion:reduce){a[href="ahly-super-withdrawal/"] span span{animation:none!important}}</style>
+      <span style="position:absolute;inset-inline:0;bottom:0;display:block;padding:2.4rem 1.1rem 1rem;background:linear-gradient(to top,rgba(4,10,8,.97) 58%,rgba(4,10,8,.25) 82%,rgba(4,10,8,0));color:#fff;">
+        <span style="display:block;font-size:clamp(1.08rem,4.6vw,1.55rem);font-weight:900;line-height:1.5;">عاجل | الأهلي يعتذر عن السوبر المصري.. ليه؟ وهل العقوبة هي السبب؟</span>
+        <span style="display:block;font-size:clamp(.8rem,3.4vw,.96rem);line-height:1.7;color:rgba(255,255,255,.88);margin-top:.2rem;">نص البيان الرسمي وأسباب الاعتذار وتداعيات القرار على البطولة واتحاد الكرة</span>
+        <span style="display:inline-block;margin-top:.6rem;background:#22c55e;color:#04120a;font-weight:900;font-size:.92rem;padding:.48rem 1.1rem;border-radius:999px;">🎬 شاهد التقرير</span>
+      </span>
+    </a>
     <a href="hasad-2026/" aria-label="حصاد 2026: تقرير خاص بالفيديو — شاهد الفيديو" style="display:block;position:relative;overflow:hidden;border-radius:24px;margin-bottom:1rem;text-decoration:none;box-shadow:var(--shadow-sm);border:1px solid rgba(255,255,255,.08);">
       <img src="hasad-2026/cover.jpg" alt="غلاف تقرير حصاد 2026 — موسم لا يُنسى في كرة القدم" width="1200" height="630" loading="eager" style="display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;">
       <span style="position:absolute;inset-inline:0;bottom:0;display:block;padding:2.2rem 1.1rem .95rem;background:linear-gradient(to top,rgba(4,10,8,.94) 30%,rgba(4,10,8,0));color:#fff;">
