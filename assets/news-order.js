@@ -34,10 +34,10 @@
     try { return new Date(iso).toLocaleString('ar-EG', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Riyadh' }) + ' بتوقيت الرياض'; }
     catch (e) { return ''; }
   }
-  function href(i, prefix) { return prefix + 'news/' + encodeURIComponent(i.id) + '/'; }
+  function href(i, prefix) { return i.manual ? prefix + 'manual/?id=' + encodeURIComponent(i.manualId) : prefix + 'news/' + encodeURIComponent(i.id) + '/'; }
   function card(i, prefix, lead) {
     return '<a class="gz-order-card' + (lead ? ' gz-order-lead' : '') + '" href="' + href(i, prefix) + '">' +
-      '<img src="' + prefix + 'covers/' + esc(i.id) + '.jpg" alt="' + esc(i.title) + '" width="1200" height="630" loading="lazy" onerror="this.remove()">' +
+      (i.manual ? '' : '<img src="' + prefix + 'covers/' + esc(i.id) + '.jpg" alt="' + esc(i.title) + '" width="1200" height="630" loading="lazy" onerror="this.remove()">') +
       '<span class="gz-order-meta">' + esc(CATS[i.category] || '') + ' · ' + esc(fmt(i.publishedAt)) + '</span>' +
       '<strong>' + esc(i.title) + '</strong>' +
       (i.excerpt ? '<span class="gz-order-ex">' + esc(i.excerpt) + '</span>' : '') + '</a>';
@@ -61,8 +61,35 @@
   document.head.appendChild(css);
 
   var cache = null;
+  function loadManual() {
+    // أخبار صاحب الموقع اليدوية من لوحة التحكم: المنشور وحان موعده فقط.
+    // قواعد Firestore تمنع قراءة المسودات والمجدول أصلًا، وهذا فلتر إضافي.
+    var q = { structuredQuery: { from: [{ collectionId: 'manual_news' }],
+      where: { fieldFilter: { field: { fieldPath: 'status' }, op: 'EQUAL', value: { stringValue: 'published' } } },
+      orderBy: [{ field: { fieldPath: 'publishAt' }, direction: 'DESCENDING' }], limit: 20 } };
+    return fetch('https://firestore.googleapis.com/v1/projects/goalzone-40333/databases/(default)/documents:runQuery',
+      { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(q) })
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (rows) {
+        var now = Date.now();
+        return (rows || []).filter(function (r) { return r.document; }).map(function (r) {
+          var f = r.document.fields || {}, v = function (k) { var x = f[k] || {}; return x.stringValue || x.timestampValue || ''; };
+          return { id: 'manual-' + r.document.name.split('/').pop(), manual: true,
+            manualId: r.document.name.split('/').pop(), title: v('title'),
+            excerpt: String(v('body') || '').slice(0, 160), category: v('category') || 'arab',
+            publishedAt: v('publishAt') };
+        }).filter(function (i) { return i.title && new Date(i.publishedAt).getTime() <= now; });
+      }).catch(function () { return []; });
+  }
   function load() {
-    if (!cache) cache = fetch(base + 'data/news.json', { cache: 'no-cache' }).then(function (r) { return r.json(); });
+    if (!cache) cache = Promise.all([
+      fetch(base + 'data/news.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
+      loadManual()
+    ]).then(function (parts) {
+      var data = parts[0] || {};
+      data.items = (parts[1] || []).concat(data.items || []);
+      return data;
+    });
     return cache;
   }
 

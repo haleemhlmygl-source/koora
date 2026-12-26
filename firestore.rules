@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // المفضلة: كل مستخدم يقرأ ويكتب مستنده فقط
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+    // أخبار لوحة التحكم: الزائر يقرأ المنشور الذي حان موعده فقط،
+    // والكتابة والتعديل والحذف لصاحب الموقع وحده.
+    match /manual_news/{id} {
+      allow read: if resource.data.status == 'published'
+                  && resource.data.publishAt <= request.time;
+      allow read, write: if request.auth != null
+                  && request.auth.token.email == 'haleemhlmygl@gmail.com'
+                  && request.auth.token.email_verified == true;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

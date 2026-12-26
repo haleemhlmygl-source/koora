@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>لوحة تحكم GoalZone</title>
+<style>
+:root{color-scheme:dark;--bg:#0a0f1c;--card:#101827;--line:rgba(148,175,220,.22);--ink:#eef3ff;--dim:#9fb3c8;--green:#2ee66b;--red:#ff5a5a;--gold:#f5b60d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+.wrap{max-width:880px;margin:auto;padding:20px 16px 60px}h1{font-size:1.5rem;margin:.2rem 0}.sub{color:var(--dim);line-height:1.9}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:16px 0}
+label{display:block;font-weight:800;margin:14px 0 6px}input,textarea,select{width:100%;background:#0a0f1c;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;line-height:1.7}
+textarea{min-height:180px;resize:vertical}button{border:0;border-radius:999px;padding:12px 20px;font:inherit;font-weight:900;cursor:pointer}
+.primary{background:var(--green);color:#04150a}.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}.danger{background:rgba(255,90,90,.15);color:var(--red)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.grow{flex:1}.msg{white-space:pre-wrap;line-height:1.9;border-radius:12px;padding:12px;margin:12px 0;display:none}
+.msg.ok{display:block;background:rgba(46,230,107,.12)}.msg.err{display:block;background:rgba(255,90,90,.14)}.msg.warn{display:block;background:rgba(245,182,13,.14)}
+.item{border-top:1px solid var(--line);padding:14px 0}.item:first-child{border-top:0}.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.72rem;font-weight:900;background:rgba(46,230,107,.15);color:var(--green)}
+.badge.draft{background:rgba(245,182,13,.15);color:var(--gold)}.small{color:var(--dim);font-size:.82rem;line-height:1.8}a{color:var(--green)}
+[hidden]{display:none!important}.check{display:flex;gap:8px;align-items:center;font-weight:700}.check input{width:auto}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>لوحة تحكم GoalZone</h1>
+  <p class="sub">صفحة خاصة بصاحب الموقع. اكتب الخبر ودوس «انشر الآن» فيظهر في آخر أخبار الموقع، ويصل تيليجرام تلقائيًا خلال دقائق.</p>
+  <div id="msg" class="msg"></div>
+
+  <section id="loginCard" class="card">
+    <h2>تسجيل الدخول</h2>
+    <p class="sub">الدخول بحساب جوجل صاحب الموقع فقط: Haleemhlmygl@gmail.com</p>
+    <button id="loginBtn" class="primary" type="button">الدخول بحساب جوجل</button>
+  </section>
+
+  <section id="panel" hidden>
+    <div class="card row">
+      <div class="grow"><strong id="who"></strong><div class="small">أنت مسجل كصاحب الموقع.</div></div>
+      <button id="logoutBtn" class="ghost" type="button">تسجيل الخروج</button>
+    </div>
+
+    <form id="form" class="card">
+      <h2 id="formTitle">خبر جديد</h2>
+      <input id="editId" type="hidden">
+      <label for="title">عنوان الخبر</label>
+      <input id="title" required maxlength="180" placeholder="مثال: الأهلي يعلن...">
+      <label for="category">التصنيف</label>
+      <select id="category">
+        <option value="egypt">مصر</option><option value="saudi">السعودية</option>
+        <option value="arab">عربي</option><option value="africa">أفريقيا</option>
+        <option value="europe">أوروبا</option>
+      </select>
+      <label for="body">نص الخبر</label>
+      <textarea id="body" required maxlength="8000" placeholder="اكتب الخبر هنا..."></textarea>
+      <label for="publishAt">موعد النشر (اتركه فارغًا للنشر الآن)</label>
+      <input id="publishAt" type="datetime-local">
+      <p><label class="check"><input id="toTelegram" type="checkbox" checked> إرسال إلى قناة تيليجرام بعد النشر</label></p>
+      <div class="row">
+        <button class="primary" type="submit">انشر الآن</button>
+        <button id="draftBtn" class="ghost" type="button">احفظ مسودة</button>
+        <button id="cancelBtn" class="ghost" type="button" hidden>إلغاء التعديل</button>
+      </div>
+      <p class="small">المسودة لا تظهر للزوار. الخبر المجدول يظهر في الموقع في موعده، وتيليجرام يرسله بعد الموعد بدقائق.</p>
+    </form>
+
+    <section class="card">
+      <h2>أخباري اليدوية</h2>
+      <div id="list"><p class="sub">جاري التحميل...</p></div>
+    </section>
+  </section>
+</main>
+<script type="module">
+const ADMIN_EMAIL = 'haleemhlmygl@gmail.com';
+const $ = id => document.getElementById(id);
+const msg = (text, kind='ok') => { const m=$('msg'); m.textContent=text; m.className='msg '+kind; window.scrollTo({top:0,behavior:'smooth'}); };
+
+// إعدادات Firebase العامة موجودة أصلًا في auth.js بالموقع؛ نقرأها وقت التشغيل
+// حتى لا نكرر أي قيمة في ملف جديد.
+async function loadConfig(){
+  const txt = await (await fetch('../auth.js', {cache:'no-cache'})).text();
+  const pick = k => (txt.match(new RegExp(k+"\\s*:\\s*'([^']+)'"))||[])[1];
+  const cfg = {apiKey:pick('apiKey'),authDomain:pick('authDomain'),projectId:pick('projectId'),
+    storageBucket:pick('storageBucket'),messagingSenderId:pick('messagingSenderId'),appId:pick('appId')};
+  if(!cfg.apiKey || !cfg.projectId) throw new Error('config');
+  return cfg;
+}
+const {initializeApp} = await import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js');
+const {getAuth,onAuthStateChanged,GoogleAuthProvider,signInWithPopup,signOut} =
+  await import('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js');
+const {getFirestore,collection,addDoc,doc,updateDoc,deleteDoc,onSnapshot,query,orderBy,serverTimestamp,Timestamp} =
+  await import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js');
+const app = initializeApp(await loadConfig());
+const auth = getAuth(app); auth.languageCode='ar';
+const db = getFirestore(app);
+let unsub = null, items = [];
+
+$('loginBtn').onclick = async () => {
+  try { await signInWithPopup(auth, new GoogleAuthProvider()); }
+  catch(e){ msg('تعذر تسجيل الدخول. جرّب تاني، ولو النافذة اتقفلت اسمح بالنوافذ المنبثقة.','err'); }
+};
+$('logoutBtn').onclick = () => signOut(auth);
+
+onAuthStateChanged(auth, user => {
+  const isAdmin = user && (user.email||'').toLowerCase() === ADMIN_EMAIL;
+  $('loginCard').hidden = !!isAdmin;
+  $('panel').hidden = !isAdmin;
+  if(user && !isAdmin){
+    msg('الحساب ده مش صاحب الموقع، فمش هيقدر ينشر. سجّل خروج وادخل بحساب Haleemhlmygl@gmail.com','err');
+    signOut(auth); return;
+  }
+  if(!isAdmin){ if(unsub) unsub(); return; }
+  $('who').textContent = user.email;
+  if(unsub) unsub();
+  unsub = onSnapshot(query(collection(db,'manual_news'), orderBy('createdAt','desc')), snap => {
+    items = snap.docs.map(d => ({id:d.id, ...d.data()}));
+    render();
+  }, err => {
+    $('list').innerHTML = '<p class="sub">لسه خطوة تفعيل واحدة ناقصة في Firebase (قواعد الأمان). الخبر مش هيتنشر قبلها، وده مقصود للأمان.</p>';
+    msg('اللوحة جاهزة، لكن قواعد أمان Firestore لسه ما اتفعّلتش، فالنشر واقف بأمان.','warn');
+  });
+});
+
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function when(ts){ try{return ts.toDate().toLocaleString('ar-EG',{timeZone:'Asia/Riyadh',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+' الرياض';}catch(e){return '';} }
+function render(){
+  if(!items.length){ $('list').innerHTML='<p class="sub">لا توجد أخبار يدوية بعد.</p>'; return; }
+  $('list').innerHTML = items.map(i => {
+    const live = i.status==='published' && i.publishAt && i.publishAt.toMillis() <= Date.now();
+    const state = i.status==='draft' ? '<span class="badge draft">مسودة</span>'
+      : live ? '<span class="badge">منشور</span>' : '<span class="badge draft">مجدول</span>';
+    return `<div class="item">${state} <strong>${esc(i.title)}</strong>
+      <div class="small">${esc(i.category||'')} · ${when(i.publishAt||i.createdAt)}${live?` · <a href="../manual/?id=${encodeURIComponent(i.id)}" target="_blank" rel="noopener">فتح الخبر</a>`:''}</div>
+      <div class="row" style="margin-top:8px">
+        <button class="ghost" type="button" data-edit="${i.id}">تعديل</button>
+        <button class="danger" type="button" data-del="${i.id}">حذف</button>
+      </div></div>`;
+  }).join('');
+  $('list').querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>startEdit(b.dataset.edit));
+  $('list').querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
+    if(!confirm('تحذف الخبر ده نهائيًا من الموقع؟')) return;
+    try{ await deleteDoc(doc(db,'manual_news',b.dataset.del)); msg('اتحذف الخبر.'); }
+    catch(e){ msg('تعذر الحذف.','err'); }
+  });
+}
+function startEdit(id){
+  const i = items.find(x=>x.id===id); if(!i) return;
+  $('editId').value=id; $('title').value=i.title||''; $('body').value=i.body||'';
+  $('category').value=i.category||'egypt'; $('toTelegram').checked=i.toTelegram!==false;
+  $('publishAt').value='';
+  $('formTitle').textContent='تعديل خبر'; $('cancelBtn').hidden=false;
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+$('cancelBtn').onclick=()=>{ $('form').reset(); $('editId').value=''; $('toTelegram').checked=true;
+  $('formTitle').textContent='خبر جديد'; $('cancelBtn').hidden=true; };
+
+async function save(status){
+  const title=$('title').value.trim(), body=$('body').value.trim();
+  if(!title||!body){ msg('اكتب العنوان ونص الخبر الأول.','err'); return; }
+  const whenInput=$('publishAt').value;
+  const publishAt = status==='draft' ? Timestamp.now()
+    : whenInput ? Timestamp.fromDate(new Date(whenInput)) : Timestamp.now();
+  const data={title,body,category:$('category').value,status,publishAt,
+    toTelegram:$('toTelegram').checked,updatedAt:serverTimestamp()};
+  try{
+    const id=$('editId').value;
+    if(id) await updateDoc(doc(db,'manual_news',id),data);
+    else await addDoc(collection(db,'manual_news'),{...data,createdAt:serverTimestamp()});
+    $('form').reset(); $('editId').value=''; $('toTelegram').checked=true;
+    $('formTitle').textContent='خبر جديد'; $('cancelBtn').hidden=true;
+    msg(status==='draft' ? 'اتحفظت مسودة، ومش ظاهرة للزوار.'
+      : publishAt.toMillis()>Date.now() ? 'اتجدول الخبر، وهيظهر في موعده.'
+      : 'اتنشر الخبر على الموقع، وتيليجرام هيوصله خلال دقائق.');
+  }catch(e){
+    msg('النشر واقف بأمان: قواعد أمان Firestore لسه محتاجة تفعيل مرة واحدة من صاحب الحساب.','warn');
+  }
+}
+$('form').onsubmit=e=>{e.preventDefault();save('published');};
+$('draftBtn').onclick=()=>save('draft');
+</script>
+</body>
+</html>
