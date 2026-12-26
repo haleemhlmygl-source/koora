@@ -1,0 +1,25 @@
+name: Manual news to Telegram
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send manual news to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 scripts/post_manual_telegram.py
+      - name: Save sent state
+        run: |
+          if [ -n "$(git status --porcelain data/manual_telegram_state.json)" ]; then
+            git config user.name "goalzone-bot"
+            git config user.email "actions@github.com"
+            git add data/manual_telegram_state.json
+            git commit -m "Mark manual news sent to Telegram"
+            git push
+          fi
