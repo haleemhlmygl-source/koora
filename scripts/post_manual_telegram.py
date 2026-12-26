@@ -22,9 +22,15 @@ SITE = "https://nabdkoora.pages.dev"
 def fetch_published():
     body = json.dumps({"structuredQuery": {
         "from": [{"collectionId": "manual_news"}],
-        "where": {"fieldFilter": {"field": {"fieldPath": "status"},
-                                  "op": "EQUAL",
-                                  "value": {"stringValue": "published"}}},
+        "where": {"compositeFilter": {"op": "AND", "filters": [
+            {"fieldFilter": {"field": {"fieldPath": "status"},
+                             "op": "EQUAL",
+                             "value": {"stringValue": "published"}}},
+            {"fieldFilter": {"field": {"fieldPath": "publishAt"},
+                             "op": "LESS_THAN_OR_EQUAL",
+                             "value": {"timestampValue":
+                                       datetime.now(timezone.utc)
+                                       .isoformat().replace("+00:00", "Z")}}}]}},
         "orderBy": [{"field": {"fieldPath": "publishAt"},
                      "direction": "DESCENDING"}],
         "limit": 20}}).encode()
