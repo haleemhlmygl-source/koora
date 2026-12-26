@@ -118,3 +118,6 @@
 
 /* GoalZone Plus */
 (function(){if(window.__gzPlusLoading)return;window.__gzPlusLoading=true;var s=document.createElement('script');var cur=document.currentScript&&document.currentScript.src;s.src=cur?cur.replace(/extras\.js(\?.*)?$/,'assets/gz-plus.js'):'assets/gz-plus.js';s.defer=true;document.head.appendChild(s)})();
+
+/* GoalZone: ترتيب الأخبار */
+(function(){if(window.__gzNewsOrderLoading)return;window.__gzNewsOrderLoading=true;var s=document.createElement('script');var cur=document.currentScript&&document.currentScript.src;s.src=cur?cur.replace(/extras\.js(\?.*)?$/,'assets/news-order.js'):'assets/news-order.js';s.defer=true;document.head.appendChild(s)})();
