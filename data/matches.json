@@ -1,18 +1,10 @@
 {
- "generatedAt": "2026-12-26T06:31:10.521794+03:00",
+ "generatedAt": "2026-12-26T08:32:56.394234+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-26T06:31:10.521794+03:00",
+  "savedAt": "2026-12-26T08:32:56.394234+03:00",
   "leagues": {
-   "JOR": {
-    "round": 12,
-    "season": "2026-2027"
-   },
-   "SAU": {
-    "round": 17,
-    "season": "2026-2027"
-   },
    "EGY": {
     "round": 13,
     "season": "2026-2027"
@@ -31,6 +23,14 @@
    },
    "IRQ": {
     "round": 18,
+    "season": "2026-2027"
+   },
+   "JOR": {
+    "round": 12,
+    "season": "2026-2027"
+   },
+   "SAU": {
+    "round": 17,
     "season": "2026-2027"
    }
   }
@@ -763,7 +763,7 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1612319",
+   "id": "x1612320",
    "utcDate": "2026-12-27T15:00:00+00:00",
    "status": "TIMED",
    "statusDetail": null,
@@ -774,18 +774,18 @@
    },
    "category": "egypt",
    "round": "الجولة 13",
-   "venue": "Khaled Bichara Stadium",
+   "venue": "Petrosport Stadium",
    "homeTeam": {
-    "id": "s139845",
-    "name": "El Gouna",
-    "shortName": "El Gouna",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png"
+    "id": "s139841",
+    "name": "ENPPI",
+    "shortName": "ENPPI",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png"
    },
    "awayTeam": {
-    "id": "s140794",
-    "name": "Ghazl El Mahalla",
-    "shortName": "Ghazl El Mahalla",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png"
+    "id": "s140796",
+    "name": "National Bank of Egypt",
+    "shortName": "National Bank of Egypt",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png"
    },
    "score": {
     "fullTime": {
@@ -829,39 +829,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1612320",
-   "utcDate": "2026-12-27T18:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "الجولة 13",
-   "venue": "Petrosport Stadium",
-   "homeTeam": {
-    "id": "s139841",
-    "name": "ENPPI",
-    "shortName": "ENPPI",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png"
-   },
-   "awayTeam": {
-    "id": "s140796",
-    "name": "National Bank of Egypt",
-    "shortName": "National Bank of Egypt",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1612321",
    "utcDate": "2026-12-27T18:00:00+00:00",
    "status": "TIMED",
@@ -885,6 +852,39 @@
     "name": "Al Masry",
     "shortName": "Al Masry",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1612324",
+   "utcDate": "2026-12-27T18:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "EGY",
+    "name": "الدوري المصري الممتاز",
+    "leagueId": 233
+   },
+   "category": "egypt",
+   "round": "الجولة 13",
+   "venue": "30 June Stadium",
+   "homeTeam": {
+    "id": "s139838",
+    "name": "Pyramids",
+    "shortName": "Pyramids",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png"
+   },
+   "awayTeam": {
+    "id": "s138997",
+    "name": "Zamalek",
+    "shortName": "Zamalek",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png"
    },
    "score": {
     "fullTime": {
@@ -994,6 +994,39 @@
    "source": "thesportsdb"
   },
   {
+   "id": "x1612319",
+   "utcDate": "2026-12-28T15:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "EGY",
+    "name": "الدوري المصري الممتاز",
+    "leagueId": 233
+   },
+   "category": "egypt",
+   "round": "الجولة 13",
+   "venue": "Khaled Bichara Stadium",
+   "homeTeam": {
+    "id": "s139845",
+    "name": "El Gouna",
+    "shortName": "El Gouna",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png"
+   },
+   "awayTeam": {
+    "id": "s140794",
+    "name": "Ghazl El Mahalla",
+    "shortName": "Ghazl El Mahalla",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
    "id": "x1612322",
    "utcDate": "2026-12-28T15:00:00+00:00",
    "status": "TIMED",
@@ -1060,7 +1093,7 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1612324",
+   "id": "x1612325",
    "utcDate": "2026-12-28T18:00:00+00:00",
    "status": "TIMED",
    "statusDetail": null,
@@ -1071,18 +1104,51 @@
    },
    "category": "egypt",
    "round": "الجولة 13",
-   "venue": "30 June Stadium",
+   "venue": "Suez Stadium",
    "homeTeam": {
-    "id": "s139838",
-    "name": "Pyramids",
-    "shortName": "Pyramids",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png"
+    "id": "s156494",
+    "name": "El Qanah",
+    "shortName": "El Qanah",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png"
    },
    "awayTeam": {
-    "id": "s138997",
-    "name": "Zamalek",
-    "shortName": "Zamalek",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png"
+    "id": "s149410",
+    "name": "Petrojet",
+    "shortName": "Petrojet",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1612327",
+   "utcDate": "2026-12-28T18:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "EGY",
+    "name": "الدوري المصري الممتاز",
+    "leagueId": 233
+   },
+   "category": "egypt",
+   "round": "الجولة 13",
+   "venue": "Cairo International Stadium",
+   "homeTeam": {
+    "id": "s138995",
+    "name": "Al Ahly",
+    "shortName": "Al Ahly",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png"
+   },
+   "awayTeam": {
+    "id": "s139839",
+    "name": "Al Ittihad Alexandria",
+    "shortName": "Al Ittihad Alexandria",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png"
    },
    "score": {
     "fullTime": {
@@ -1192,39 +1258,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1612325",
-   "utcDate": "2026-12-29T15:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "الجولة 13",
-   "venue": "Suez Stadium",
-   "homeTeam": {
-    "id": "s156494",
-    "name": "El Qanah",
-    "shortName": "El Qanah",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png"
-   },
-   "awayTeam": {
-    "id": "s149410",
-    "name": "Petrojet",
-    "shortName": "Petrojet",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1643048",
    "utcDate": "2026-12-29T15:45:00+00:00",
    "status": "TIMED",
@@ -1281,39 +1314,6 @@
     "name": "Ceramica Cleopatra",
     "shortName": "Ceramica Cleopatra",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1612327",
-   "utcDate": "2026-12-29T18:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "الجولة 13",
-   "venue": "Cairo International Stadium",
-   "homeTeam": {
-    "id": "s138995",
-    "name": "Al Ahly",
-    "shortName": "Al Ahly",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png"
-   },
-   "awayTeam": {
-    "id": "s139839",
-    "name": "Al Ittihad Alexandria",
-    "shortName": "Al Ittihad Alexandria",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png"
    },
    "score": {
     "fullTime": {
