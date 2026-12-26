@@ -1,16 +1,12 @@
 {
- "generatedAt": "2026-12-26T19:30:07.484703+03:00",
+ "generatedAt": "2026-12-26T20:10:44.244686+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-26T19:30:07.484703+03:00",
+  "savedAt": "2026-12-26T20:10:44.244686+03:00",
   "leagues": {
-   "IRQ": {
-    "round": 18,
-    "season": "2026-2027"
-   },
    "JOR": {
-    "round": 12,
+    "round": 13,
     "season": "2026-2027"
    },
    "SAU": {
@@ -31,6 +27,10 @@
    },
    "MAR": {
     "round": 12,
+    "season": "2026-2027"
+   },
+   "IRQ": {
+    "round": 18,
     "season": "2026-2027"
    }
   }
@@ -534,7 +534,7 @@
   {
    "id": "x1649647",
    "utcDate": "2026-12-26T15:00:00+00:00",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "statusDetail": null,
    "competition": {
     "code": "JOR",
@@ -558,7 +558,7 @@
    },
    "score": {
     "fullTime": {
-     "home": 0,
+     "home": 1,
      "away": 1
     }
    },
@@ -567,7 +567,7 @@
   {
    "id": "x1628087",
    "utcDate": "2026-12-26T15:30:00+00:00",
-   "status": "PAUSED",
+   "status": "IN_PLAY",
    "statusDetail": null,
    "competition": {
     "code": "IRQ",
@@ -592,7 +592,7 @@
    "score": {
     "fullTime": {
      "home": 1,
-     "away": 0
+     "away": 1
     }
    },
    "source": "thesportsdb"
@@ -633,7 +633,7 @@
   {
    "id": "x1628088",
    "utcDate": "2026-12-26T16:30:00+00:00",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "statusDetail": null,
    "competition": {
     "code": "IRQ",
@@ -657,8 +657,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     }
    },
    "source": "thesportsdb"
@@ -666,7 +666,7 @@
   {
    "id": "x1611421",
    "utcDate": "2026-12-26T17:00:00+00:00",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "statusDetail": null,
    "competition": {
     "code": "ALG",
@@ -690,8 +690,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "source": "thesportsdb"
@@ -1225,6 +1225,39 @@
    "source": "thesportsdb"
   },
   {
+   "id": "x1649652",
+   "utcDate": "2026-12-29T13:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "JOR",
+    "name": "الدوري الأردني للمحترفين",
+    "leagueId": 387
+   },
+   "category": "arab",
+   "round": "الجولة 13",
+   "venue": "Al-Hassan Stadium",
+   "homeTeam": {
+    "id": "s156692",
+    "name": "Al-Arabi Irbid",
+    "shortName": "Al-Arabi Irbid",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/96ad9u1786985546.png"
+   },
+   "awayTeam": {
+    "id": "s142130",
+    "name": "Al-Hussein Irbid",
+    "shortName": "Al-Hussein Irbid",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/ijbwwm1753204799.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
    "id": "x1612326",
    "utcDate": "2026-12-29T15:00:00+00:00",
    "status": "TIMED",
@@ -1281,6 +1314,39 @@
     "name": "Ajman",
     "shortName": "Ajman",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1649648",
+   "utcDate": "2026-12-29T16:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "JOR",
+    "name": "الدوري الأردني للمحترفين",
+    "leagueId": 387
+   },
+   "category": "arab",
+   "round": "الجولة 13",
+   "venue": "King Abdullah II Stadium",
+   "homeTeam": {
+    "id": "s141297",
+    "name": "Al-Wehdat",
+    "shortName": "Al-Wehdat",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/82f0fc1617889632.png"
+   },
+   "awayTeam": {
+    "id": "s139507",
+    "name": "Al-Jazeera Club",
+    "shortName": "Al-Jazeera Club",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/6yt0y51753204931.png"
    },
    "score": {
     "fullTime": {

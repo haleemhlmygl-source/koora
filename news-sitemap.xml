@@ -1,35 +1,107 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
-<loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-26/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T19:29:57.876489+03:00</news:publication_date>
-<news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Hull City ضد ليفربول وأبرز المواجهات</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2026-12-26/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T19:29:57.876489+03:00</news:publication_date>
-<news:title>مواعيد مباريات الكرة العربية اليوم بتوقيت الرياض: Al-Faisaly Amman ضد Al-Baqa&#x27;a وأبرز المواجهات</news:title>
+<news:publication_date>2026-12-26T20:10:34.191691+03:00</news:publication_date>
+<news:title>مواعيد مباريات الكرة العربية اليوم بتوقيت الرياض: Zakho ضد Duhok وأبرز المواجهات</news:title>
 </news:news>
 </url>
 <url>
 <loc>https://nabdkoora.pages.dev/news/live-2026-12-26/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T19:29:57.876489+03:00</news:publication_date>
-<news:title>نتائج المباريات المباشرة الآن: Naft Maysan ضد Al-Gharraf، QPR ضد Bristol City</news:title>
+<news:publication_date>2026-12-26T20:10:34.191691+03:00</news:publication_date>
+<news:title>نتائج المباريات المباشرة الآن: Al-Faisaly Amman ضد Al-Baqa&#x27;a، Newroz ضد Al-Karkh</news:title>
 </news:news>
 </url>
 <url>
 <loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-26/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T19:29:57.876489+03:00</news:publication_date>
+<news:publication_date>2026-12-26T20:10:34.191691+03:00</news:publication_date>
 <news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 4 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/results-europe-2026-12-26/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T20:10:34.191691+03:00</news:publication_date>
+<news:title>نتائج مباريات أوروبا اليوم السبت 26 ديسمبر 2026: 17 مباراة و40 هدفًا</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/headline-2026-12-26/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T20:10:34.191691+03:00</news:publication_date>
+<news:title>برايتون يكتسح فولهام 4-0 في الدوري الإنجليزي</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/results-arab-2026-12-26/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T20:10:34.191691+03:00</news:publication_date>
+<news:title>نتائج مباريات الكرة العربية اليوم السبت 26 ديسمبر 2026: 1 مباراة و2 هدفًا</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/qrar-bla-tfasyl-mfajaa-ahlawya-trbk-0bd18c/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T19:58:22+03:00</news:publication_date>
+<news:title>قرار بلا تفاصيل.. مفاجأة أهلاوية تربك حسابات السوبر المصري</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/sdma-kbra-alathad-mhdd-bkhsara-byrjwyn-39488b/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T19:48:09+03:00</news:publication_date>
+<news:title>صدمة كبرى.. الاتحاد مهدد بخسارة بيرجوين مجانًا!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/alahdath-almthyra-rabta-alandya-taaqb-alahly-6f42e9/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T19:47:36+03:00</news:publication_date>
+<news:title>بعد الأحداث المثيرة.. رابطة الأندية تعاقب الأهلي والزمالك وسيراميكا</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/shbak-alghrym-altqlydy-tntzr-mta-ysl-327c30/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T19:45:54+03:00</news:publication_date>
+<news:title>شباك الغريم التقليدي تنتظر.. متى يصل رونالدو إلى الهدف رقم 1000؟</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/wst-ahtmam-awrwby-wasa-njm-almghrb-85743c/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T19:40:49+03:00</news:publication_date>
+<news:title>وسط اهتمام أوروبي واسع.. نجم المغرب يرفض التجديد مع تشيلسي</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/sfqa-lyfrbwl-almntzra-mfajaa-tnsf-kl-30ef7c/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T19:33:06+03:00</news:publication_date>
+<news:title>صفقة ليفربول المنتظرة.. مفاجأة تنسف كل التكهنات!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-26/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T19:29:57.876489+03:00</news:publication_date>
+<news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Hull City ضد ليفربول وأبرز المواجهات</news:title>
 </news:news>
 </url>
 <url>
@@ -73,6 +145,22 @@
 </news:news>
 </url>
 <url>
+<loc>https://nabdkoora.pages.dev/news/rhyl-am-bqa-njm-alryal-yhsm-998442/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T18:29:49+03:00</news:publication_date>
+<news:title>رحيل أم بقاء؟ نجم الريال يحسم قراره قبل الميركاتو الشتوي</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/as-talq-slah-almlk-almsry-yfrd-57c943/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T18:05:45+03:00</news:publication_date>
+<news:title>&quot;آس&quot; عن تألق صلاح: الملك المصري يفرض هيمنته على تركيا</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/ighra-frnsa-wamwal-alaraq-tryqan-mkhtlfan-e787b4/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -86,22 +174,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-26T17:39:14+03:00</news:publication_date>
 <news:title>ما سر عدم إقالة بوسيتش من الأهلي بعد خسارة السوبر؟</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/results-europe-2026-12-26/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T17:29:34.632258+03:00</news:publication_date>
-<news:title>نتائج مباريات أوروبا اليوم السبت 26 ديسمبر 2026: 3 مباراة و6 هدفًا</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/headline-2026-12-26/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T17:29:34.632258+03:00</news:publication_date>
-<news:title>أستون فيلا يكتسح ليدز يونايتد 2-0 في الدوري الإنجليزي</news:title>
 </news:news>
 </url>
 <url>
@@ -593,70 +665,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/tsrf-ghryb-laab-aldwry-alaraqy-6dc251/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-25T22:35:20+03:00</news:publication_date>
-<news:title>تصرف &quot;غريب&quot; من لاعب في الدوري العراقي</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/fyran-twrys-yghlq-bab-alshaeaat-lm-7b06c2/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-25T22:34:28+03:00</news:publication_date>
-<news:title>فيران توريس يغلق باب الشائعات: لم أندم على مغادرة برشلونة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/balfydyw-laab-sabq-alnsr-sahb-akbr-897b87/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-25T22:27:01+03:00</news:publication_date>
-<news:title>بالفيديو.. لاعب سابق: النصر صاحب أكبر شعبية في الكويت.. والهلال فئة قليلة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/trtyb-aldwry-alinjlyzy-dwn-akhta-alfar-acd5f7/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-25T22:19:00+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإنجليزي دون أخطاء الفار.. مَن المستفيد الأكبر ومن الأكثر تضررا؟</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/slah-ythwl-mdrb-lyaqa-trabzwn-sbwr-ca946f/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-25T21:57:12+03:00</news:publication_date>
-<news:title>صلاح يتحول إلى مدرب لياقة في طرابزون سبور.. من الضحية؟</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/sdaa-jdyd-brshlwna-bsbb-tyr-shtyjn-4f7473/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-25T21:48:38+03:00</news:publication_date>
-<news:title>صداع جديد في برشلونة بسبب تير شتيجن</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/balfydyw-asam-alhdry-hadr-ahtfalat-alnsr-195f9e/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-25T21:48:17+03:00</news:publication_date>
-<news:title>بالفيديو.. عصام الحضري حاضر في احتفالات النصر بالسوبر السعودي</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/rashm-krystyanw-jwnywr-bwstykwjlw-ystday-frqa-86fe97/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-25T21:28:27+03:00</news:publication_date>
-<news:title>على رأسهم كريستيانو جونيور.. بوستيكوجلو يستدعي &quot;فرقة من الشباب&quot; قبل المواجهة الآسيوية</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2026-12-25/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -710,14 +718,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-25T00:30:21.998498+03:00</news:publication_date>
 <news:title>مواعيد مباريات أوروبا غدًا بتوقيت الرياض: أستون فيلا ضد ليدز يونايتد وأبرز المواجهات</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-pd-2026-12-25/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-25T00:30:21.998498+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
 </news:news>
 </url>
 </urlset>
