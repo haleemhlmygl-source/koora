@@ -206,6 +206,8 @@
   .mid{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:82px;}
   .mid .score{font-weight:900;font-size:1.28rem;color:var(--ink);line-height:1;font-variant-numeric:tabular-nums;direction:ltr;}
   .mid .time{font-size:1rem;font-weight:900;color:var(--cyan);direction:ltr;font-variant-numeric:tabular-nums;}
+  .mid .kickoff{display:inline-flex;align-items:center;gap:4px;font-size:.72rem;font-weight:800;color:var(--cyan);direction:ltr;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .mid .kickoff i{font-size:.62rem;color:var(--gold);}
   .mid .mdate{font-size:.62rem;color:var(--text-dim);white-space:nowrap;}
   .status-tag{display:inline-flex;align-items:center;gap:5px;font-size:.64rem;font-weight:900;padding:3px 10px;border-radius:999px;}
   .status-tag.live{background:rgba(251,77,94,.16);color:var(--red);}
@@ -607,8 +609,13 @@ function midHtml(m){
   const cls = statusClass(m);
   const liveMin = (m.status==='IN_PLAY' && m.statusDetail) ? ` ${m.statusDetail}'` : '';
   const dateLine = `<span class="mdate">${esc(fmtDateAr(m.utcDate))}</span>`;
+  // ساعة الانطلاق بتوقيت الرياض ظاهرة دائمًا جنب كل مباراة،
+  // منتهية أو مباشرة أو قادمة، ولا تخفيها النتيجة أو الحالة.
+  const kickoff = matchTime(m)
+    ? `<span class="kickoff" title="ساعة الانطلاق بتوقيت الرياض"><i class="fa-solid fa-clock"></i>${matchTime(m)}</span>`
+    : '';
   if(score){
-    return `<div class="mid"><div class="score">${score}</div><span class="status-tag ${cls}">${statusMap[m.status]||m.status}${liveMin}</span>${dateLine}</div>`;
+    return `<div class="mid"><div class="score">${score}</div>${kickoff}<span class="status-tag ${cls}">${statusMap[m.status]||m.status}${liveMin}</span>${dateLine}</div>`;
   }
   return `<div class="mid"><div class="time">${matchTime(m)}</div><span class="status-tag ${cls}">${statusMap[m.status]||'لم تبدأ'}</span>${dateLine}</div>`;
 }
