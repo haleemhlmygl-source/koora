@@ -65,7 +65,11 @@
     // أخبار صاحب الموقع اليدوية من لوحة التحكم: المنشور وحان موعده فقط.
     // قواعد Firestore تمنع قراءة المسودات والمجدول أصلًا، وهذا فلتر إضافي.
     var q = { structuredQuery: { from: [{ collectionId: 'manual_news' }],
-      where: { fieldFilter: { field: { fieldPath: 'status' }, op: 'EQUAL', value: { stringValue: 'published' } } },
+      where: { compositeFilter: { op: 'AND', filters: [
+        { fieldFilter: { field: { fieldPath: 'status' }, op: 'EQUAL', value: { stringValue: 'published' } } },
+        { fieldFilter: { field: { fieldPath: 'publishAt' }, op: 'LESS_THAN_OR_EQUAL',
+          value: { timestampValue: new Date().toISOString() } } }
+      ] } },
       orderBy: [{ field: { fieldPath: 'publishAt' }, direction: 'DESCENDING' }], limit: 20 } };
     return fetch('https://firestore.googleapis.com/v1/projects/goalzone-40333/databases/(default)/documents:runQuery',
       { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(q) })
