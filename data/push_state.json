@@ -252,6 +252,11 @@
    "status": "SCHEDULED",
    "date": "2026-12-26"
   },
+  "562029": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2026-12-26"
+  },
   "562035": {
    "score": null,
    "status": "SCHEDULED",
@@ -280,11 +285,6 @@
   "560711": {
    "score": null,
    "status": "TIMED",
-   "date": "2026-12-26"
-  },
-  "562029": {
-   "score": null,
-   "status": "SCHEDULED",
    "date": "2026-12-26"
   },
   "562034": {

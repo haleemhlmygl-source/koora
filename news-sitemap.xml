@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nabdkoora.pages.dev/news/fixtures-egypt-2026-12-26/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-26T08:40:50.319083+03:00</news:publication_date>
+<news:title>مواعيد مباريات مصر غدًا بتوقيت الرياض: إنبي ضد البنك الأهلي وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/faeq-blqya-amyr-ttardh-hkaya-aghna-757a9e/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -62,14 +70,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-26T01:44:31+03:00</news:publication_date>
 <news:title>هل قرر الأهلي تجميده؟.. إبراهيم فايق: إمام عاشور يتمرد بسبب العرض السعودي</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/fixtures-egypt-2026-12-26/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T01:32:43.880367+03:00</news:publication_date>
-<news:title>مواعيد مباريات مصر غدًا بتوقيت الرياض: El Gouna ضد غزل المحلة وأبرز المواجهات</news:title>
 </news:news>
 </url>
 <url>
