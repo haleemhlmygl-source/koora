@@ -9,6 +9,8 @@ import json
 import os
 import sys
 import urllib.request
+import base64
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -57,7 +59,7 @@ def fetch_published():
             due = False
         if due and f.get("toTelegram", {}).get("booleanValue", True):
             out.append({"id": doc["name"].split("/")[-1],
-                        "title": v("title"), "body": v("body")})
+                        "title": v("title"), "body": v("body"), "imageData": v("imageData")})
     return out
 
 
@@ -68,6 +70,24 @@ def send(token, text):
         f"https://api.telegram.org/bot{token}/sendMessage", data=data,
         headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r).get("ok", False)
+
+
+def send_photo(token, image_data, caption):
+    try:
+        raw = base64.b64decode(image_data.split(",", 1)[1])
+    except Exception:
+        return False
+    boundary = "gz" + uuid.uuid4().hex
+    parts = []
+    for name, value in [("chat_id", "@GoalZoneNabd"), ("caption", caption[:1024])]:
+        parts.append(f"--{boundary}\r\nContent-Disposition: form-data; name=\"{name}\"\r\n\r\n{value}\r\n".encode())
+    parts.append(f"--{boundary}\r\nContent-Disposition: form-data; name=\"photo\"; filename=\"news.jpg\"\r\nContent-Type: image/jpeg\r\n\r\n".encode() + raw + b"\r\n")
+    parts.append(f"--{boundary}--\r\n".encode())
+    req = urllib.request.Request(
+        f"https://api.telegram.org/bot{token}/sendPhoto", data=b"".join(parts),
+        headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
+    with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r).get("ok", False)
 
 
@@ -90,7 +110,8 @@ def main():
             continue
         text = (f"📰 {item['title']}\n\n{item['body'][:600]}\n\n"
                 f"اقرأ على GoalZone: {SITE}/manual/?id={item['id']}")
-        if send(token, text):
+        ok = send_photo(token, item["imageData"], text) if item.get("imageData") else send(token, text)
+        if ok:
             sent.append(item["id"])
             changed = True
             print(f"أُرسل: {item['title']}")

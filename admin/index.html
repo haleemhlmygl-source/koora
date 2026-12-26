@@ -17,7 +17,7 @@ textarea{min-height:180px;resize:vertical}button{border:0;border-radius:999px;pa
 .msg.ok{display:block;background:rgba(46,230,107,.12)}.msg.err{display:block;background:rgba(255,90,90,.14)}.msg.warn{display:block;background:rgba(245,182,13,.14)}
 .item{border-top:1px solid var(--line);padding:14px 0}.item:first-child{border-top:0}.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.72rem;font-weight:900;background:rgba(46,230,107,.15);color:var(--green)}
 .badge.draft{background:rgba(245,182,13,.15);color:var(--gold)}.small{color:var(--dim);font-size:.82rem;line-height:1.8}a{color:var(--green)}
-[hidden]{display:none!important}.check{display:flex;gap:8px;align-items:center;font-weight:700}.check input{width:auto}
+[hidden]{display:none!important}.preview{width:100%;max-height:320px;object-fit:cover;border-radius:14px;margin-top:10px;border:1px solid var(--line)}.check{display:flex;gap:8px;align-items:center;font-weight:700}.check input{width:auto}
 </style>
 </head>
 <body>
@@ -49,6 +49,10 @@ textarea{min-height:180px;resize:vertical}button{border:0;border-radius:999px;pa
         <option value="arab">عربي</option><option value="africa">أفريقيا</option>
         <option value="europe">أوروبا</option>
       </select>
+      <label for="image">صورة الخبر (اختياري)</label>
+      <input id="image" type="file" accept="image/jpeg,image/png,image/webp,image/gif">
+      <img id="imagePreview" class="preview" alt="معاينة صورة الخبر" hidden>
+      <div class="row" style="margin-top:8px"><button id="removeImageBtn" class="ghost" type="button" hidden>حذف الصورة</button><span id="imageInfo" class="small"></span></div>
       <label for="body">نص الخبر</label>
       <textarea id="body" required maxlength="8000" placeholder="اكتب الخبر هنا..."></textarea>
       <label for="publishAt">موعد النشر (اتركه فارغًا للنشر الآن)</label>
@@ -119,6 +123,38 @@ onAuthStateChanged(auth, user => {
   });
 });
 
+let imageData='';
+function setImage(data,info=''){
+  imageData=data||'';
+  const img=$('imagePreview');
+  img.hidden=!imageData; if(imageData) img.src=imageData; else img.removeAttribute('src');
+  $('removeImageBtn').hidden=!imageData;
+  $('imageInfo').textContent=info;
+}
+async function compressImage(file){
+  if(!file.type.startsWith('image/')) throw new Error('type');
+  if(file.size>15*1024*1024) throw new Error('size');
+  const bmp=await createImageBitmap(file);
+  let scale=Math.min(1,1200/bmp.width,1200/bmp.height);
+  for(let attempt=0;attempt<8;attempt++){
+    const w=Math.max(1,Math.round(bmp.width*scale)),h=Math.max(1,Math.round(bmp.height*scale));
+    const c=document.createElement('canvas');c.width=w;c.height=h;
+    const x=c.getContext('2d');x.fillStyle='#0a0f1c';x.fillRect(0,0,w,h);x.drawImage(bmp,0,0,w,h);
+    for(const q of [0.82,0.72,0.62,0.52,0.42]){
+      const data=c.toDataURL('image/jpeg',q);
+      if(data.length<=620000) return {data,kb:Math.round(data.length*0.75/1024),w,h};
+    }
+    scale*=0.8;
+  }
+  throw new Error('compress');
+}
+$('image').onchange=async e=>{
+  const file=e.target.files&&e.target.files[0]; if(!file)return;
+  $('imageInfo').textContent='جاري تجهيز الصورة...';
+  try{const r=await compressImage(file);setImage(r.data,`الصورة جاهزة: ${r.w}×${r.h} · حوالي ${r.kb} كيلوبايت بعد الضغط`);}
+  catch(err){setImage('');e.target.value='';msg('الصورة دي مش مناسبة. اختار صورة JPG أو PNG أو WebP أقل من 15 ميجا.','err');}
+};
+$('removeImageBtn').onclick=()=>{setImage('');$('image').value='';};
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function when(ts){ try{return ts.toDate().toLocaleString('ar-EG',{timeZone:'Asia/Riyadh',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+' الرياض';}catch(e){return '';} }
 function render(){
@@ -127,7 +163,7 @@ function render(){
     const live = i.status==='published' && i.publishAt && i.publishAt.toMillis() <= Date.now();
     const state = i.status==='draft' ? '<span class="badge draft">مسودة</span>'
       : live ? '<span class="badge">منشور</span>' : '<span class="badge draft">مجدول</span>';
-    return `<div class="item">${state} <strong>${esc(i.title)}</strong>
+    return `<div class="item">${i.imageData?`<img src="${i.imageData}" alt="" style="width:100%;max-height:180px;object-fit:cover;border-radius:12px;margin-bottom:8px">`:''}${state} <strong>${esc(i.title)}</strong>
       <div class="small">${esc(i.category||'')} · ${when(i.publishAt||i.createdAt)}${live?` · <a href="../manual/?id=${encodeURIComponent(i.id)}" target="_blank" rel="noopener">فتح الخبر</a>`:''}</div>
       <div class="row" style="margin-top:8px">
         <button class="ghost" type="button" data-edit="${i.id}">تعديل</button>
@@ -144,12 +180,12 @@ function render(){
 function startEdit(id){
   const i = items.find(x=>x.id===id); if(!i) return;
   $('editId').value=id; $('title').value=i.title||''; $('body').value=i.body||'';
-  $('category').value=i.category||'egypt'; $('toTelegram').checked=i.toTelegram!==false;
+  $('category').value=i.category||'egypt'; setImage(i.imageData||'',i.imageData?'دي صورة الخبر الحالية، اختار صورة جديدة لتبديلها.':''); $('image').value=''; $('toTelegram').checked=i.toTelegram!==false;
   $('publishAt').value='';
   $('formTitle').textContent='تعديل خبر'; $('cancelBtn').hidden=false;
   window.scrollTo({top:0,behavior:'smooth'});
 }
-$('cancelBtn').onclick=()=>{ $('form').reset(); $('editId').value=''; $('toTelegram').checked=true;
+$('cancelBtn').onclick=()=>{ $('form').reset(); setImage(''); $('editId').value=''; $('toTelegram').checked=true;
   $('formTitle').textContent='خبر جديد'; $('cancelBtn').hidden=true; };
 
 async function save(status){
@@ -158,13 +194,13 @@ async function save(status){
   const whenInput=$('publishAt').value;
   const publishAt = status==='draft' ? Timestamp.now()
     : whenInput ? Timestamp.fromDate(new Date(whenInput)) : Timestamp.now();
-  const data={title,body,category:$('category').value,status,publishAt,
+  const data={title,body,category:$('category').value,status,publishAt,imageData:imageData||'',
     toTelegram:$('toTelegram').checked,updatedAt:serverTimestamp()};
   try{
     const id=$('editId').value;
     if(id) await updateDoc(doc(db,'manual_news',id),data);
     else await addDoc(collection(db,'manual_news'),{...data,createdAt:serverTimestamp()});
-    $('form').reset(); $('editId').value=''; $('toTelegram').checked=true;
+    $('form').reset(); setImage(''); $('editId').value=''; $('toTelegram').checked=true;
     $('formTitle').textContent='خبر جديد'; $('cancelBtn').hidden=true;
     msg(status==='draft' ? 'اتحفظت مسودة، ومش ظاهرة للزوار.'
       : publishAt.toMillis()>Date.now() ? 'اتجدول الخبر، وهيظهر في موعده.'
