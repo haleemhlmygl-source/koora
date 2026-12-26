@@ -38,7 +38,7 @@
   function card(i, prefix, lead) {
     return '<a class="gz-order-card' + (lead ? ' gz-order-lead' : '') + '" href="' + href(i, prefix) + '">' +
       ((i.manual && i.imageData) ? '<img src="' + esc(i.imageData) + '" alt="' + esc(i.title) + '" loading="lazy" onerror="this.remove()">' : i.manual ? '' : '<img src="' + prefix + 'covers/' + esc(i.id) + '.jpg" alt="' + esc(i.title) + '" width="1200" height="630" loading="lazy" onerror="this.remove()">') +
-      '<span class="gz-order-meta">' + esc(CATS[i.category] || '') + ' · ' + esc(fmt(i.publishedAt)) + '</span>' +
+      '<span class="gz-order-meta">' + (i.manual ? 'من تحرير الموقع · ' : '') + esc(CATS[i.category] || '') + ' · ' + esc(fmt(i.publishedAt)) + '</span>' +
       '<strong>' + esc(i.title) + '</strong>' +
       (i.excerpt ? '<span class="gz-order-ex">' + esc(i.excerpt) + '</span>' : '') + '</a>';
   }
@@ -121,9 +121,11 @@
         list.forEach(function (i) { if (out.length < n && !used[i.id]) { used[i.id] = 1; out.push(i); } });
         return out;
       }
+      var manual = take(real.filter(function (i) { return i.manual; }), 4);
       var lead = take(real, 1);
       var latest = take(real, 4);
       var html = '';
+      if (manual.length) html += '<div class="gz-order-sec"><h3>من تحرير الموقع</h3><div class="gz-order-grid">' + manual.map(function (i) { return card(i, ''); }).join('') + '</div></div>';
       if (lead.length) html += '<div class="gz-order-sec"><h3>الخبر الرئيسي</h3><div class="gz-order-grid">' + card(lead[0], '', true) + '</div></div>';
       if (latest.length) html += '<div class="gz-order-sec"><h3>آخر الأخبار</h3><div class="gz-order-grid">' + latest.map(function (i) { return card(i, ''); }).join('') + '</div></div>';
       [['egypt', 'أخبار مصر'], ['saudi', 'أخبار السعودية'], ['arab', 'أخبار عربية'], ['europe', 'أخبار أوروبا']].forEach(function (c) {
@@ -170,7 +172,10 @@
           var real = parts.real.filter(function (i) {
             return (cat === 'all' || i.category === cat || (cat === 'arab' && (i.category === 'egypt' || i.category === 'saudi'))) && match(i);
           });
+          var manual = (cat === 'all' && !q) ? real.filter(function (i) { return i.manual; }).slice(0, 4) : [];
+          if (manual.length) { var mids = {}; manual.forEach(function (i) { mids[i.id] = 1; }); real = real.filter(function (i) { return !mids[i.id]; }); }
           var lead = real.slice(0, 1), rest = real.slice(1, 21);
+          if (manual.length) html += '<div class="gz-order-sec" style="grid-column:1/-1"><h3>من تحرير الموقع</h3><div class="gz-order-grid">' + manual.map(function (i) { return card(i, '../'); }).join('') + '</div></div>';
           if (lead.length) html += '<div class="gz-order-sec" style="grid-column:1/-1"><h3>الخبر الرئيسي</h3><div class="gz-order-grid">' + card(lead[0], '../', true) + '</div></div>';
           if (rest.length) html += '<div class="gz-order-sec" style="grid-column:1/-1"><h3>آخر الأخبار</h3><div class="gz-order-grid">' + rest.map(function (i) { return card(i, '../'); }).join('') + '</div></div>';
           if (!real.length) html = '<div class="article-card"><p>لا توجد أخبار في هذا التصنيف حاليًا.</p></div>';
