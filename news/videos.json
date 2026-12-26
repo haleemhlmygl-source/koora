@@ -1,7 +1,18 @@
 {
- "generatedAt": "2026-12-26T02:53:02.686742+03:00",
+ "generatedAt": "2026-12-26T12:31:51.132134+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "Ig0Vyf5J3zc",
+   "title": "INCREDIBLE Premier League Boxing Day Goals",
+   "channel": "Premier League",
+   "channelId": "UCG5qGWdu8nIRZqJ_GgDwQ-w",
+   "category": "europe",
+   "publishedAt": "2026-12-26T09:01:23+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Ig0Vyf5J3zc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Ig0Vyf5J3zc",
+   "embeddable": true
+  },
   {
    "id": "0qZ4BE_uK6w",
    "title": "ملعب ON - مين جاب اهداف الأهلي في ماتش الرجاء الأخير",
@@ -649,17 +660,6 @@
    "publishedAt": "2026-12-19T11:00:35+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/RkvJgkjcwbw/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=RkvJgkjcwbw",
-   "embeddable": true
-  },
-  {
-   "id": "km2CQZ48jb0",
-   "title": "Aaron Bouwman wins Goal of the Day for Matchday 6!",
-   "channel": "UEFA",
-   "channelId": "UCyGa1YEx9ST66rYrJTGIKOw",
-   "category": "europe",
-   "publishedAt": "2026-12-18T18:00:31+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/km2CQZ48jb0/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=km2CQZ48jb0",
    "embeddable": true
   }
  ]
