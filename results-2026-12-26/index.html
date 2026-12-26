@@ -32,7 +32,7 @@ h1{font-size:clamp(1.45rem,5.4vw,2.05rem);line-height:1.55;font-weight:900;margi
 .lead{color:#c9d6f2;font-size:1.05rem;margin-bottom:1rem}
 .updated{color:#93a3bf;font-size:.9rem;font-weight:700;margin-bottom:1.2rem}
 figure.cover img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(46,230,107,.35);box-shadow:0 14px 34px rgba(0,0,0,.45)}
-.video-slot{margin:1.2rem 0 .7rem;border:1px dashed rgba(46,230,107,.5);border-radius:16px;background:rgba(46,230,107,.06);padding:1.4rem 1rem;text-align:center;color:#c9d6f2;font-weight:800}
+.video-embed{position:relative;margin:1.2rem 0 .7rem;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 h2{font-size:1.22rem;margin:1.7rem 0 .55rem;color:#2ee66b;line-height:1.6}
 p{margin-bottom:.9rem;font-size:1.04rem}
 .match{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.6rem;background:rgba(255,255,255,.04);border:1px solid rgba(148,175,220,.18);border-radius:14px;padding:.7rem .9rem;margin-bottom:.55rem}
@@ -62,8 +62,7 @@ footer a{color:#93a3bf;font-weight:700;margin:0 .45rem}footer a:hover{color:#2ee
 <p class="lead">كل نتائج السبت في تقرير واحد وعلى مهلنا: أبرزها فوز مانشستر سيتي على نيوكاسل 2-1 في آخر مباريات اليوم، ورباعية برايتون في فولهام، ونتائج الكورة العربية في الجزائر والمغرب والعراق والأردن.</p>
 <p class="updated">تقرير خاص · السبت 26 ديسمبر 2026 · GoalZone | نبض الملاعب</p>
 <figure class="cover"><img src="cover.svg" alt="غلاف تقرير نتائج مباريات السبت 26 ديسمبر 2026" width="1200" height="675" loading="eager"></figure>
-<!-- YOUTUBE_EMBED_PLACEHOLDER: يُستبدل هذا القسم بتضمين فيديو يوتيوب عند وصول رابط الفيديو -->
-<div class="video-slot" id="youtube-embed-slot">🎬 تقرير الفيديو بالعامية المصرية يُنشر هنا قريبًا، ومتاح على قناة تيليجرام GoalZone</div>
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/hgTNz1CWxZw" title="نتائج مباريات السبت كاملة | حصاد 26 ديسمبر 2026" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 
 <h2>مصر والسعودية</h2>
 <p>السبت كان إجازة في الدوريين: الدوري المصري جولته الـ13 تبدأ الأحد 27 ديسمبر وأهم مبارياتها بيراميدز والزمالك، ودوري روشن السعودي يرجع الخميس 31 ديسمبر بالجولة الـ17.</p>
