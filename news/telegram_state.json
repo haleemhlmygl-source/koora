@@ -280,7 +280,10 @@
   "mhyt-fynysyws-arsnal-kwalys-twasl-lm-2dfb24",
   "hsm-mwqf-bwnw-dyrby-alnsr-68dce7",
   "almghrb-mrma-altsryhat-alisbanya-mdryd-trfa-2a5ddb",
-  "akthr-mma-ytlbh-alahly-ard-khrafy-935665"
+  "akthr-mma-ytlbh-alahly-ard-khrafy-935665",
+  "fixtures-arab-2026-12-27",
+  "fixtures-egypt-2026-12-27",
+  "fixtures-europe-2026-12-27"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -391,7 +394,9 @@
   "x1628087",
   "x1657503",
   "x1628088",
-  "x1611421"
+  "x1611421",
+  "x1611466",
+  "x1657504"
  ],
  "fixtures_date": "2026-12-26",
  "welcomed": true,
