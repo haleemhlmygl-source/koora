@@ -876,8 +876,16 @@ def rewrite_body(title, excerpt, category):
         total += len(sentence)
     if not chosen:
         chosen.append(paraphrase(rewrite_title(title)).rstrip(".") + ".")
-    # فقرات متعددة: جملتان في كل فقرة.
-    return [" ".join(chosen[i:i + 2]) for i in range(0, len(chosen), 2)]
+    # فقرات متعددة: جملتان في كل فقرة، والجملة الطويلة جدًا تُقسم عند
+    # الفواصل حتى لا يظهر المقال فقرة واحدة عملاقة.
+    paras = [" ".join(chosen[i:i + 2]) for i in range(0, len(chosen), 2)]
+    if len(paras) == 1 and len(paras[0]) > 450:
+        clauses = [c.strip() for c in paras[0].split("،") if len(c.strip()) > 30]
+        if len(clauses) >= 3:
+            third = max(1, len(clauses) // 3)
+            paras = ["، ".join(clauses[i:i + third]).rstrip(".") + "."
+                     for i in range(0, len(clauses), third)]
+    return paras
 
 
 def repair_body(paragraphs):
@@ -934,6 +942,57 @@ def fetch_rss_items(source):
     return items
 
 
+
+def fetch_article_text(link):
+    """نص المقال الكامل من صفحة المصدر داخليًا (JSON-LD أو فقرات الصفحة).
+
+    يُستخدم فقط لاستكمال خبر ناقص؛ لا يظهر الرابط أو اسم المصدر للزائر،
+    والنص يُعاد صياغته في rewrite_body بجمل مختارة لا نسخًا حرفيًا طويلًا.
+    """
+    try:
+        req = urllib.request.Request(link, headers={
+            "User-Agent": "Mozilla/5.0 (compatible; GoalZone-NewsBot/1.0)"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            raw = resp.read(900_000).decode("utf-8", "ignore")
+    except Exception:
+        return ""
+    # JSON-LD articleBody هو الأنظف إن وُجد.
+    for block in re.findall(
+            r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>',
+            raw, re.S | re.I):
+        try:
+            data = json.loads(block)
+        except ValueError:
+            continue
+        stack = data if isinstance(data, list) else [data]
+        while stack:
+            node = stack.pop()
+            if isinstance(node, dict):
+                body = node.get("articleBody")
+                if isinstance(body, str) and len(body) > 400:
+                    return clean_rss_text(body)[:6000]
+                stack.extend(node.values())
+            elif isinstance(node, list):
+                stack.extend(node)
+    # فقرات الصفحة: فقرات عربية طويلة فقط، بلا قوائم وروابط جانبية.
+    paras = []
+    for frag in re.findall(r"<p[^>]*>(.*?)</p>", raw, re.S | re.I):
+        text = clean_rss_text(frag)
+        if len(text) >= 80 and sum("\u0600" <= c <= "\u06ff" for c in text) > 40:
+            if text not in paras:
+                paras.append(text)
+    return " ".join(paras)[:6000]
+
+
+def _body_len(body):
+    return sum(len(p) for p in (body or []))
+
+
+def _is_complete(item):
+    """خبر معروض كامل: حد أدنى من الحروف وفقرات متعددة."""
+    body = item.get("body") or []
+    return _body_len(body) >= MIN_ARTICLE_CHARS and len(body) >= 2
+
 _AR_LATIN = {
     "ا": "a", "أ": "a", "إ": "i", "آ": "a", "ب": "b", "ت": "t", "ث": "th",
     "ج": "j", "ح": "h", "خ": "kh", "د": "d", "ذ": "th", "ر": "r", "ز": "z",
@@ -974,7 +1033,7 @@ def build_rewritten_articles(existing_items, now):
             items = fetch_rss_items(source)
             items.sort(key=lambda i: i["published"] or datetime.min.replace(tzinfo=timezone.utc),
                        reverse=True)
-            candidates.extend(items[:15])
+            candidates.extend(items[:40])
         except Exception as exc:
             failures += 1
             warn(f"تعذر جلب خلاصة أخبار ({source['url'].split('/')[2]}): {exc}")
@@ -1003,6 +1062,12 @@ def build_rewritten_articles(existing_items, now):
         if sum(len(p) for p in (old.get("body") or [])) >= MIN_ARTICLE_CHARS:
             continue
         body = rewrite_body(item["title"], item["excerpt"], old.get("category"))
+        if _body_len(body) < MIN_ARTICLE_CHARS:
+            full = fetch_article_text(item["link"])
+            if full:
+                richer = rewrite_body(item["title"], full, old.get("category"))
+                if _body_len(richer) > _body_len(body):
+                    body = richer
         if sum(len(p) for p in body) > sum(len(p) for p in (old.get("body") or [])):
             old["body"] = body
             old["excerpt"] = body[0][:180].rsplit(" ", 1)[0] + "…" if len(body[0]) > 180 else body[0]
@@ -1027,13 +1092,19 @@ def build_rewritten_articles(existing_items, now):
         category = item["category"]
         if taken.get(category, 0) >= caps.get(category, 2):
             continue
-        taken[category] = taken.get(category, 0) + 1
         known_keys.add(key)
         known_titles.add(title.lower())
         body = rewrite_body(item["title"], item["excerpt"], category)
-        # لا مقال رفيع: إن لم تبلغ المادة حدًا معقولًا من جمل كاملة يُترك.
-        if sum(len(p) for p in body) < 300:
+        if _body_len(body) < MIN_ARTICLE_CHARS:
+            full = fetch_article_text(item["link"])
+            if full:
+                richer = rewrite_body(item["title"], full, category)
+                if _body_len(richer) > _body_len(body):
+                    body = richer
+        # لا مقال ناقص أبدًا: حد كامل وفقرات متعددة أو يُترك الخبر.
+        if _body_len(body) < MIN_ARTICLE_CHARS or len(body) < 2:
             continue
+        taken[category] = taken.get(category, 0) + 1
         published_local = (published.astimezone(RIYADH) if published else now)
         art = article(descriptive_slug(title, key), title, category, body,
                       published_local)
@@ -1636,9 +1707,11 @@ def main():
     generated = build_articles(unique, standings, today, now) if (unique or standings) else []
     rewritten, rss_failures = build_rewritten_articles(old_items, now)
     if not generated and not rewritten and not purged:
-        warn("لا بيانات مباريات ولا أخبار جديدة متاحة الآن؛ أبقينا مقالات GoalZone الحالية دون تغيير.")
-        generate_seo_files(old_items)
-        return 0
+        if all(_is_complete(i) for i in old_items):
+            warn("لا بيانات مباريات ولا أخبار جديدة متاحة الآن؛ أبقينا مقالات GoalZone الحالية دون تغيير.")
+            generate_seo_files(old_items)
+            return 0
+        # أخبار ناقصة بلا بيانات جديدة: نكمل للتنقية أدناه حتى تختفي.
     generated = generated + rewritten
 
     old_by_id = {i.get("id"): i for i in old_items}
@@ -1656,6 +1729,13 @@ def main():
     match_items = [i for i in all_items if i.get("kind") != "rewritten"]
     items = sorted(rewritten_items + match_items,
                    key=lambda i: i.get("publishedAt") or "", reverse=True)[:MAX_GENERATED]
+    # لا خبر ناقص معروض: ما لم يُستكمل بصدق يخرج من العرض والخرائط
+    # والخلاصة، وتُحذف صفحته في generate_seo_files في الدورة نفسها.
+    complete = [i for i in items if _is_complete(i)]
+    if len(complete) < len(items):
+        warn(f"أخفينا {len(items) - len(complete)} خبرًا ناقصًا لم يمكن استكماله.")
+        purged += len(items) - len(complete)
+    items = complete
 
     if items == old_items and not purged:
         seo_changed = generate_seo_files(items)
