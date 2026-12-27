@@ -1,7 +1,18 @@
 {
- "generatedAt": "2026-12-27T17:30:34.457168+03:00",
+ "generatedAt": "2026-12-27T20:32:40.176242+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "Vp-Ovmr6sv8",
+   "title": "ملخص مباراة كوفنتري سيتي وتشيلسي | الدوري الإنجليزي الممتاز - الجولة 17",
+   "channel": "beIN SPORTS",
+   "channelId": "UCJUCcJUeh0Cz2xyKwkw5Q1w",
+   "category": "arab",
+   "publishedAt": "2026-12-27T16:47:30+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/Vp-Ovmr6sv8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Vp-Ovmr6sv8",
+   "embeddable": true
+  },
   {
    "id": "vDR4GxfGd4A",
    "title": "EVERY GOAL Scored By LAZIO So Far This Season | Serie A 2026/27",
@@ -649,17 +660,6 @@
    "publishedAt": "2026-12-20T23:00:13+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/meaj6KWearc/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=meaj6KWearc",
-   "embeddable": true
-  },
-  {
-   "id": "OA_c_rJB9ls",
-   "title": "LAST MINUTE-Decision in Derby! | SC FREIBURG - VFB STUTTGART | Highlights | Matchday 14 – Bundesliga",
-   "channel": "Bundesliga",
-   "channelId": "UC6UL29enLNe4mqwTfAyeNuw",
-   "category": "europe",
-   "publishedAt": "2026-12-20T23:00:05+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/OA_c_rJB9ls/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=OA_c_rJB9ls",
    "embeddable": true
   }
  ]

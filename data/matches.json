@@ -1,14 +1,10 @@
 {
- "generatedAt": "2026-12-27T19:02:20.035253+03:00",
+ "generatedAt": "2026-12-27T20:32:52.325731+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-27T19:02:20.035253+03:00",
+  "savedAt": "2026-12-27T20:32:52.325731+03:00",
   "leagues": {
-   "IRQ": {
-    "round": 19,
-    "season": "2026-2027"
-   },
    "JOR": {
     "round": 13,
     "season": "2026-2027"
@@ -31,6 +27,10 @@
    },
    "MAR": {
     "round": 12,
+    "season": "2026-2027"
+   },
+   "IRQ": {
+    "round": 19,
     "season": "2026-2027"
    }
   }
@@ -501,7 +501,7 @@
   {
    "id": "x1612320",
    "utcDate": "2026-12-27T15:00:00+00:00",
-   "status": "PAUSED",
+   "status": "FINISHED",
    "statusDetail": null,
    "competition": {
     "code": "EGY",
@@ -534,7 +534,7 @@
   {
    "id": "x1657506",
    "utcDate": "2026-12-27T16:00:00+00:00",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "statusDetail": null,
    "competition": {
     "code": "MAR",
@@ -558,8 +558,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     }
    },
    "source": "thesportsdb"
@@ -1159,39 +1159,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1628094",
-   "utcDate": "2026-12-29T15:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "IRQ",
-    "name": "دوري نجوم العراق",
-    "leagueId": 542
-   },
-   "category": "arab",
-   "round": "الجولة 19",
-   "venue": "Al-Madina International Stadium",
-   "homeTeam": {
-    "id": "s141851",
-    "name": "Al-Talaba",
-    "shortName": "Al-Talaba",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png"
-   },
-   "awayTeam": {
-    "id": "s153176",
-    "name": "Al-Mosul",
-    "shortName": "Al-Mosul",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1612326",
    "utcDate": "2026-12-29T15:00:00+00:00",
    "status": "TIMED",
@@ -1215,6 +1182,39 @@
     "name": "Asyut Petroleum",
     "shortName": "Asyut Petroleum",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1628094",
+   "utcDate": "2026-12-29T15:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "IRQ",
+    "name": "دوري نجوم العراق",
+    "leagueId": 542
+   },
+   "category": "arab",
+   "round": "الجولة 19",
+   "venue": "Al-Madina International Stadium",
+   "homeTeam": {
+    "id": "s141851",
+    "name": "Al-Talaba",
+    "shortName": "Al-Talaba",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png"
+   },
+   "awayTeam": {
+    "id": "s153176",
+    "name": "Al-Mosul",
+    "shortName": "Al-Mosul",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png"
    },
    "score": {
     "fullTime": {
@@ -1588,6 +1588,39 @@
    "source": "thesportsdb"
   },
   {
+   "id": "x1649650",
+   "utcDate": "2026-12-30T16:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "JOR",
+    "name": "الدوري الأردني للمحترفين",
+    "leagueId": 387
+   },
+   "category": "arab",
+   "round": "الجولة 13",
+   "venue": "Amman International Stadium",
+   "homeTeam": {
+    "id": "s139529",
+    "name": "Al-Faisaly Amman",
+    "shortName": "Al-Faisaly Amman",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/ja0udy1753205043.png"
+   },
+   "awayTeam": {
+    "id": "s141302",
+    "name": "Al-Salt",
+    "shortName": "Al-Salt",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5808ya1618585977.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
    "id": "x1628093",
    "utcDate": "2026-12-30T16:00:00+00:00",
    "status": "TIMED",
@@ -1644,39 +1677,6 @@
     "name": "Erbil",
     "shortName": "Erbil",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1649650",
-   "utcDate": "2026-12-30T16:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "JOR",
-    "name": "الدوري الأردني للمحترفين",
-    "leagueId": 387
-   },
-   "category": "arab",
-   "round": "الجولة 13",
-   "venue": "Amman International Stadium",
-   "homeTeam": {
-    "id": "s139529",
-    "name": "Al-Faisaly Amman",
-    "shortName": "Al-Faisaly Amman",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/ja0udy1753205043.png"
-   },
-   "awayTeam": {
-    "id": "s141302",
-    "name": "Al-Salt",
-    "shortName": "Al-Salt",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5808ya1618585977.png"
    },
    "score": {
     "fullTime": {
