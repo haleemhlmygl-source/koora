@@ -1,10 +1,18 @@
 {
- "generatedAt": "2026-12-27T23:35:14.537773+03:00",
+ "generatedAt": "2026-12-28T00:31:00.118169+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-27T23:35:14.537773+03:00",
+  "savedAt": "2026-12-28T00:31:00.118169+03:00",
   "leagues": {
+   "SAU": {
+    "round": 17,
+    "season": "2026-2027"
+   },
+   "EGY": {
+    "round": 13,
+    "season": "2026-2027"
+   },
    "UAE": {
     "round": 7,
     "season": "2026-2027"
@@ -24,249 +32,10 @@
    "JOR": {
     "round": 13,
     "season": "2026-2027"
-   },
-   "SAU": {
-    "round": 17,
-    "season": "2026-2027"
-   },
-   "EGY": {
-    "round": 13,
-    "season": "2026-2027"
    }
   }
  },
  "matches": [
-  {
-   "id": "x1628081",
-   "utcDate": "2026-12-25T11:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "IRQ",
-    "name": "دوري نجوم العراق",
-    "leagueId": 542
-   },
-   "category": "arab",
-   "round": "الجولة 18",
-   "venue": "Al-Shaab Stadium",
-   "homeTeam": {
-    "id": "s139016",
-    "name": "Al-Shorta",
-    "shortName": "Al-Shorta",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/357uy81782794401.png"
-   },
-   "awayTeam": {
-    "id": "s141296",
-    "name": "Al-Quwa Al-Jawiya",
-    "shortName": "Al-Quwa Al-Jawiya",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/oyq9801617889653.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 0,
-     "away": 1
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1628084",
-   "utcDate": "2026-12-25T12:30:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "IRQ",
-    "name": "دوري نجوم العراق",
-    "leagueId": 542
-   },
-   "category": "arab",
-   "round": "الجولة 18",
-   "venue": "Newroz International Stadium",
-   "homeTeam": {
-    "id": "s156679",
-    "name": "Ghaz Al-Shamal",
-    "shortName": "Ghaz Al-Shamal",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/hirsh61786942449.png"
-   },
-   "awayTeam": {
-    "id": "s141846",
-    "name": "Al-Naft",
-    "shortName": "Al-Naft",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/0ztynp1727195446.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 1,
-     "away": 1
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1628083",
-   "utcDate": "2026-12-25T13:30:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "IRQ",
-    "name": "دوري نجوم العراق",
-    "leagueId": 542
-   },
-   "category": "arab",
-   "round": "الجولة 18",
-   "venue": "Al-Zawraa Stadium",
-   "homeTeam": {
-    "id": "s140375",
-    "name": "Al-Zawraa",
-    "shortName": "Al-Zawraa",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/1hkbtn1693029092.png"
-   },
-   "awayTeam": {
-    "id": "s149361",
-    "name": "Al-Karma",
-    "shortName": "Al-Karma",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/ket79n1727194865.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 0,
-     "away": 0
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1649646",
-   "utcDate": "2026-12-25T14:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "JOR",
-    "name": "الدوري الأردني للمحترفين",
-    "leagueId": 387
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Al-Hassan Stadium",
-   "homeTeam": {
-    "id": "s142132",
-    "name": "Al-Ramtha",
-    "shortName": "Al-Ramtha",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/kczgws1753204656.png"
-   },
-   "awayTeam": {
-    "id": "s141297",
-    "name": "Al-Wehdat",
-    "shortName": "Al-Wehdat",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/82f0fc1617889632.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 2,
-     "away": 2
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1628080",
-   "utcDate": "2026-12-25T15:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "IRQ",
-    "name": "دوري نجوم العراق",
-    "leagueId": 542
-   },
-   "category": "arab",
-   "round": "الجولة 18",
-   "venue": "Al-Minaa Olympic Stadium",
-   "homeTeam": {
-    "id": "s141845",
-    "name": "Al-Minaa",
-    "shortName": "Al-Minaa",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/ih73d51792706401.png"
-   },
-   "awayTeam": {
-    "id": "s156678",
-    "name": "Al-Jolan",
-    "shortName": "Al-Jolan",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/3m8aoq1786942038.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 1,
-     "away": 0
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1657502",
-   "utcDate": "2026-12-25T16:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Stade de Marrakech",
-   "homeTeam": {
-    "id": "s136407",
-    "name": "Kawkab Marrakech",
-    "shortName": "Kawkab Marrakech",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/7qfuus1551898115.png"
-   },
-   "awayTeam": {
-    "id": "s136410",
-    "name": "FUS Rabat",
-    "shortName": "FUS Rabat",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 0,
-     "away": 0
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1611466",
-   "utcDate": "2026-12-25T17:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "ALG",
-    "name": "الدوري الجزائري",
-    "leagueId": 186
-   },
-   "category": "arab",
-   "round": "الجولة 11",
-   "venue": "Stade 5 Juillet 1962",
-   "homeTeam": {
-    "id": "s139096",
-    "name": "USM Alger",
-    "shortName": "USM Alger",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png"
-   },
-   "awayTeam": {
-    "id": "s139283",
-    "name": "MC Alger",
-    "shortName": "MC Alger",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 2,
-     "away": 0
-    }
-   },
-   "source": "thesportsdb"
-  },
   {
    "id": "x1628086",
    "utcDate": "2026-12-26T14:00:00+00:00",
@@ -565,72 +334,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1657508",
-   "utcDate": "2026-12-27T18:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Stade Mohammed V",
-   "homeTeam": {
-    "id": "s136402",
-    "name": "Wydad Casablanca",
-    "shortName": "Wydad Casablanca",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png"
-   },
-   "awayTeam": {
-    "id": "s136409",
-    "name": "Hassania Agadir",
-    "shortName": "Hassania Agadir",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 2,
-     "away": 2
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1657507",
-   "utcDate": "2026-12-27T18:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Stade Municipal de Témara",
-   "homeTeam": {
-    "id": "s138846",
-    "name": "Widad Temara",
-    "shortName": "Widad Temara",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png"
-   },
-   "awayTeam": {
-    "id": "s136414",
-    "name": "IR Tanger",
-    "shortName": "IR Tanger",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 1,
-     "away": 1
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1612321",
    "utcDate": "2026-12-27T18:00:00+00:00",
    "status": "TIMED",
@@ -692,6 +395,72 @@
     "fullTime": {
      "home": 1,
      "away": 0
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1657508",
+   "utcDate": "2026-12-27T18:00:00+00:00",
+   "status": "FINISHED",
+   "statusDetail": null,
+   "competition": {
+    "code": "MAR",
+    "name": "الدوري المغربي",
+    "leagueId": 200
+   },
+   "category": "arab",
+   "round": "الجولة 12",
+   "venue": "Stade Mohammed V",
+   "homeTeam": {
+    "id": "s136402",
+    "name": "Wydad Casablanca",
+    "shortName": "Wydad Casablanca",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png"
+   },
+   "awayTeam": {
+    "id": "s136409",
+    "name": "Hassania Agadir",
+    "shortName": "Hassania Agadir",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": 2,
+     "away": 2
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1657507",
+   "utcDate": "2026-12-27T18:00:00+00:00",
+   "status": "FINISHED",
+   "statusDetail": null,
+   "competition": {
+    "code": "MAR",
+    "name": "الدوري المغربي",
+    "leagueId": 200
+   },
+   "category": "arab",
+   "round": "الجولة 12",
+   "venue": "Stade Municipal de Témara",
+   "homeTeam": {
+    "id": "s138846",
+    "name": "Widad Temara",
+    "shortName": "Widad Temara",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png"
+   },
+   "awayTeam": {
+    "id": "s136414",
+    "name": "IR Tanger",
+    "shortName": "IR Tanger",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": 1,
+     "away": 1
     }
    },
    "source": "thesportsdb"
@@ -1159,39 +928,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1628094",
-   "utcDate": "2026-12-29T15:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "IRQ",
-    "name": "دوري نجوم العراق",
-    "leagueId": 542
-   },
-   "category": "arab",
-   "round": "الجولة 19",
-   "venue": "Al-Madina International Stadium",
-   "homeTeam": {
-    "id": "s141851",
-    "name": "Al-Talaba",
-    "shortName": "Al-Talaba",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png"
-   },
-   "awayTeam": {
-    "id": "s153176",
-    "name": "Al-Mosul",
-    "shortName": "Al-Mosul",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1612326",
    "utcDate": "2026-12-29T15:00:00+00:00",
    "status": "TIMED",
@@ -1215,6 +951,39 @@
     "name": "Asyut Petroleum",
     "shortName": "Asyut Petroleum",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1628094",
+   "utcDate": "2026-12-29T15:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "IRQ",
+    "name": "دوري نجوم العراق",
+    "leagueId": 542
+   },
+   "category": "arab",
+   "round": "الجولة 19",
+   "venue": "Al-Madina International Stadium",
+   "homeTeam": {
+    "id": "s141851",
+    "name": "Al-Talaba",
+    "shortName": "Al-Talaba",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png"
+   },
+   "awayTeam": {
+    "id": "s153176",
+    "name": "Al-Mosul",
+    "shortName": "Al-Mosul",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png"
    },
    "score": {
     "fullTime": {
@@ -1710,6 +1479,138 @@
     "name": "CS Constantine",
     "shortName": "CS Constantine",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1649651",
+   "utcDate": "2026-12-31T12:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "JOR",
+    "name": "الدوري الأردني للمحترفين",
+    "leagueId": 387
+   },
+   "category": "arab",
+   "round": "الجولة 13",
+   "venue": "Al-Hassan Stadium",
+   "homeTeam": {
+    "id": "s156693",
+    "name": "Dougra",
+    "shortName": "Dougra",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/oin4hz1786985757.png"
+   },
+   "awayTeam": {
+    "id": "s142132",
+    "name": "Al-Ramtha",
+    "shortName": "Al-Ramtha",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/kczgws1753204656.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1603118",
+   "utcDate": "2026-12-31T13:10:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "SAU",
+    "name": "دوري روشن السعودي",
+    "leagueId": 307
+   },
+   "category": "saudi",
+   "round": "الجولة 17",
+   "venue": "Al-Ettifaq Club Stadium",
+   "homeTeam": {
+    "id": "s136017",
+    "name": "Al-Ettifaq",
+    "shortName": "Al-Ettifaq",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/m272h51694761970.png"
+   },
+   "awayTeam": {
+    "id": "s136014",
+    "name": "Al-Fayha",
+    "shortName": "Al-Fayha",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/jl3spp1677530565.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1603121",
+   "utcDate": "2026-12-31T15:10:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "SAU",
+    "name": "دوري روشن السعودي",
+    "leagueId": 307
+   },
+   "category": "saudi",
+   "round": "الجولة 17",
+   "venue": "Al-Hazem Club Stadium",
+   "homeTeam": {
+    "id": "s149112",
+    "name": "Al-Kholood",
+    "shortName": "Al-Kholood",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/vv44v01755192851.png"
+   },
+   "awayTeam": {
+    "id": "s136200",
+    "name": "Al-Hazem",
+    "shortName": "Al-Hazem",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/3uy27p1635871755.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1603120",
+   "utcDate": "2026-12-31T17:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "SAU",
+    "name": "دوري روشن السعودي",
+    "leagueId": 307
+   },
+   "category": "saudi",
+   "round": "الجولة 17",
+   "venue": "King Abdullah Sports City",
+   "homeTeam": {
+    "id": "s136018",
+    "name": "Al-Ittihad",
+    "shortName": "Al-Ittihad",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/8n1t1j1755192418.png"
+   },
+   "awayTeam": {
+    "id": "s136012",
+    "name": "Al-Taawoun",
+    "shortName": "Al-Taawoun",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/rlsmp91646835052.png"
    },
    "score": {
     "fullTime": {
