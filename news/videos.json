@@ -1,7 +1,18 @@
 {
- "generatedAt": "2026-12-27T08:30:05.642979+03:00",
+ "generatedAt": "2026-12-27T15:29:37.779354+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "gaMMz2RseHU",
+   "title": "حمدالله والشباك.. 5 أهداف ظهر بها هذا الموسم 🇲🇦⚽️",
+   "channel": "دوري روشن السعودي",
+   "channelId": "UCqXAWrjSgLb0EPa_icPt-pw",
+   "category": "saudi",
+   "publishedAt": "2026-12-27T12:17:11+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/gaMMz2RseHU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=gaMMz2RseHU",
+   "embeddable": true
+  },
   {
    "id": "ekt7I28J2iw",
    "title": "The best saves of the season so far 🧤🔥 #LALIGAAmerica  #laligaeasports #laligahighlights",
@@ -649,17 +660,6 @@
    "publishedAt": "2026-12-20T23:00:04+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/LHSg2egUcxo/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=LHSg2egUcxo",
-   "embeddable": true
-  },
-  {
-   "id": "NcgKDewwXjU",
-   "title": "ملخص مباراة ديبورتيفو لاكورونيا وريال مدريد | الدوري الإسباني - الجولة 17",
-   "channel": "beIN SPORTS",
-   "channelId": "UCJUCcJUeh0Cz2xyKwkw5Q1w",
-   "category": "arab",
-   "publishedAt": "2026-12-20T22:24:28+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/NcgKDewwXjU/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=NcgKDewwXjU",
    "embeddable": true
   }
  ]
