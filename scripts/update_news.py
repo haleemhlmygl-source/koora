@@ -845,18 +845,48 @@ def rewrite_title(title):
     return paraphrase(t).strip(" .")
 
 
+def _complete_sentences(text):
+    """جمل كاملة فقط: لا جزء مقطوع منتصف كلمة أو جملة في آخر النص."""
+    text = re.sub(r"\s+", " ", text or "").strip()
+    # حذف ذيل مشوّه مثل «المعاون.وي.» ناتج قطع سابق منتصف كلمة.
+    text = re.sub(r"([.؟!])[^\s.؟!]{1,4}\.$", r"\1", text)
+    parts = [s.strip() for s in re.split(r"(?<=[.؟!])\s+", text)]
+    out = []
+    for part in parts:
+        if len(part) <= 25:
+            continue
+        if not part.endswith((".", "؟", "!")):
+            continue  # جملة أخيرة ناقصة مقطوعة من المصدر
+        out.append(part)
+    return out
+
+
 def rewrite_body(title, excerpt, category):
     text = clean_rss_text(excerpt)
-    # إزالة تكرار العنوان داخل المقتطف.
     if text.startswith(clean_rss_text(title)[:40]):
         text = text[len(clean_rss_text(title)):].strip(" .،")
-    sentences = [s.strip() for s in re.split(r"(?<=[.؟!])\s+", text) if len(s.strip()) > 25]
-    paragraphs = []
-    for sentence in sentences[:2]:
-        paragraphs.append(paraphrase(sentence).rstrip(".") + ".")
-    if not paragraphs:
-        paragraphs.append(paraphrase(rewrite_title(title)).rstrip(".") + ".")
-    return paragraphs
+    sentences = _complete_sentences(text)
+    chosen, total = [], 0
+    for sentence in sentences:
+        if len(chosen) >= 8 or (total >= MIN_ARTICLE_CHARS and len(chosen) >= 4):
+            break
+        if total + len(sentence) > 1400 and chosen:
+            break
+        chosen.append(paraphrase(sentence).rstrip(".") + ".")
+        total += len(sentence)
+    if not chosen:
+        chosen.append(paraphrase(rewrite_title(title)).rstrip(".") + ".")
+    # فقرات متعددة: جملتان في كل فقرة.
+    return [" ".join(chosen[i:i + 2]) for i in range(0, len(chosen), 2)]
+
+
+def repair_body(paragraphs):
+    """إصلاح مقالات محفوظة: حذف ذيل مشوّه وتقسيم الفقرة الواحدة الطويلة."""
+    text = " ".join(paragraphs or [])
+    sentences = _complete_sentences(text)
+    if not sentences:
+        return strip_filler(paragraphs)
+    return [" ".join(sentences[i:i + 2]) for i in range(0, len(sentences), 2)]
 
 
 def fetch_rss_items(source):
@@ -880,6 +910,10 @@ def fetch_rss_items(source):
         if not title or not link.startswith("http"):
             continue
         excerpt = clean_rss_text(node.findtext("description"))
+        full = clean_rss_text(node.findtext(
+            "{http://purl.org/rss/1.0/modules/content/}encoded"))
+        if len(full) > len(excerpt):
+            excerpt = full
         if excerpt == title:
             excerpt = ""
         if any(w in title for w in EVERGREEN_WORDS):
@@ -893,7 +927,7 @@ def fetch_rss_items(source):
         published = parse_rss_date(node.findtext("pubDate") or node.findtext(
             "{http://purl.org/dc/elements/1.1/}date"))
         items.append({
-            "title": title, "excerpt": excerpt[:600], "link": link,
+            "title": title, "excerpt": excerpt[:3000], "link": link,
             "category": categorize_news(title, excerpt, source["default_category"]),
             "published": published,
         })
@@ -954,6 +988,24 @@ def build_rewritten_articles(existing_items, now):
                   if i.get("kind") == "rewritten"), default=None)
     if latest:
         cutoff = max(cutoff, latest.astimezone(RIYADH) - timedelta(hours=3))
+    # استكمال مقالات حالية قصيرة ما زالت في الخلاصات بنصها الكامل.
+    by_key = {}
+    for item in candidates:
+        k = hashlib.sha1(item["link"].split("?")[0].rstrip("/").lower()
+                         .encode("utf-8")).hexdigest()[:16]
+        by_key[k] = item
+    for old in existing_items:
+        if old.get("kind") != "rewritten":
+            continue
+        item = by_key.get(old.get("dedupeKey"))
+        if not item:
+            continue
+        if sum(len(p) for p in (old.get("body") or [])) >= MIN_ARTICLE_CHARS:
+            continue
+        body = rewrite_body(item["title"], item["excerpt"], old.get("category"))
+        if sum(len(p) for p in body) > sum(len(p) for p in (old.get("body") or [])):
+            old["body"] = body
+            old["excerpt"] = body[0][:180].rsplit(" ", 1)[0] + "…" if len(body[0]) > 180 else body[0]
     caps = {"egypt": 4, "saudi": 3, "arab": 3, "africa": 3, "europe": 4}
     taken = {c: 0 for c in caps}
     articles = []
@@ -970,7 +1022,6 @@ def build_rewritten_articles(existing_items, now):
         title = rewrite_title(item["title"])
         if key in known_keys or title.lower() in known_titles:
             continue
-        # موجز بلا مادة كافية (عنوان فقط) لا يُنشر: صفحة رفيعة تضر أكثر مما تنفع.
         if len(item.get("excerpt") or "") < 60:
             continue
         category = item["category"]
@@ -980,6 +1031,9 @@ def build_rewritten_articles(existing_items, now):
         known_keys.add(key)
         known_titles.add(title.lower())
         body = rewrite_body(item["title"], item["excerpt"], category)
+        # لا مقال رفيع: إن لم تبلغ المادة حدًا معقولًا من جمل كاملة يُترك.
+        if sum(len(p) for p in body) < 300:
+            continue
         published_local = (published.astimezone(RIYADH) if published else now)
         art = article(descriptive_slug(title, key), title, category, body,
                       published_local)
@@ -1572,7 +1626,10 @@ def main():
                  or is_sport_news(i.get("title") or "", i.get("excerpt") or "")]
     for _old in old_items:
         if _old.get("body"):
-            _old["body"] = strip_filler(_old["body"])
+            _old["body"] = repair_body(strip_filler(_old["body"]))
+            if _old.get("excerpt"):
+                _old["excerpt"] = re.sub(r"([.؟!])[^\s.؟!]{1,4}\.$", r"\1",
+                                         _old["excerpt"].strip())
     purged = len(old_items_all) - len(old_items)
     if purged:
         warn(f"حذفنا {purged} مقالًا غير رياضي من أخبار GoalZone.")
