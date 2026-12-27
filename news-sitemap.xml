@@ -4,7 +4,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2026-12-27/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-27T17:30:35.200143+03:00</news:publication_date>
+<news:publication_date>2026-12-27T19:02:08.603463+03:00</news:publication_date>
 <news:title>مواعيد مباريات الكرة العربية اليوم بتوقيت الرياض: Amal Tiznit ضد Raja Casablanca وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -12,7 +12,7 @@
 <loc>https://nabdkoora.pages.dev/news/results-arab-2026-12-26/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-27T17:30:35.200143+03:00</news:publication_date>
+<news:publication_date>2026-12-27T19:02:08.603463+03:00</news:publication_date>
 <news:title>نتائج مباريات الكرة العربية أمس السبت 26 ديسمبر 2026: 7 مباراة و10 هدفًا</news:title>
 </news:news>
 </url>
@@ -20,7 +20,7 @@
 <loc>https://nabdkoora.pages.dev/news/results-europe-2026-12-26/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-27T17:30:35.200143+03:00</news:publication_date>
+<news:publication_date>2026-12-27T19:02:08.603463+03:00</news:publication_date>
 <news:title>نتائج مباريات أوروبا أمس السبت 26 ديسمبر 2026: 19 مباراة و45 هدفًا</news:title>
 </news:news>
 </url>
@@ -28,8 +28,96 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-27/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-27T17:30:35.200143+03:00</news:publication_date>
-<news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Santa Clara ضد Amadora وأبرز المواجهات</news:title>
+<news:publication_date>2026-12-27T19:02:08.603463+03:00</news:publication_date>
+<news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: مانشستر يونايتد ضد نوتينجهام فورست وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-fl1-2026-12-27/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T19:02:08.603463+03:00</news:publication_date>
+<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/fixtures-egypt-2026-12-27/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T19:02:08.603463+03:00</news:publication_date>
+<news:title>مواعيد مباريات مصر اليوم بتوقيت الرياض: إنبي ضد البنك الأهلي وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-pd-2026-12-27/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T19:02:08.603463+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-27/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T19:02:08.603463+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 3 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/lhja-flyk-tghyrt-njm-brshlwna-yrbh-d4ccf7/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T18:59:38+03:00</news:publication_date>
+<news:title>لهجة فليك تغيرت.. نجم برشلونة يربح معركة البقاء</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/lyla-alarqam-alqyasya-tthwl-kabws-matha-876e5d/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T18:55:58+03:00</news:publication_date>
+<news:title>ليلة الأرقام القياسية تتحول إلى كابوس.. ماذا حدث لجواو بيدرو؟</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/twtnham-ybhth-jnah-jdyd-wmrmwsh-mhb-75ebc3/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T18:50:06+03:00</news:publication_date>
+<news:title>توتنهام يبحث عن جناح جديد.. ومرموش في مهب الريح</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/itlala-mkhtlfa-wsyf-thhby-yamal-ykhtf-0d74b2/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T18:28:47+03:00</news:publication_date>
+<news:title>إطلالة مختلفة وسيف ذهبي.. يامال يخطف الأنظار في الإمارات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/10-ayam-ghyrt-kl-shy-hl-eef81e/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T17:56:50+03:00</news:publication_date>
+<news:title>10 أيام غيرت كل شيء.. هل يكون لوكاكو مفاجأة ميركاتو الليجا؟</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/mfajaa-mars-alhlal-walshbab-ytrqban-hdtha-822883/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T17:36:50+03:00</news:publication_date>
+<news:title>مفاجأة مارس.. الهلال والشباب يترقبان حدثا استثنائيا</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/bsbb-sharh-anfaal-swbwslay-njm-lyfrbwl-c6dbfd/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T17:35:32+03:00</news:publication_date>
+<news:title>بسبب شعره.. انفعال سوبوسلاي على نجم ليفربول يثير غضب الجماهير</news:title>
 </news:news>
 </url>
 <url>
@@ -38,22 +126,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-27T17:30:35.200143+03:00</news:publication_date>
 <news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-fl1-2026-12-27/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-27T17:30:35.200143+03:00</news:publication_date>
-<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/fixtures-egypt-2026-12-27/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-27T17:30:35.200143+03:00</news:publication_date>
-<news:title>مواعيد مباريات مصر اليوم بتوقيت الرياض: إنبي ضد البنك الأهلي وأبرز المواجهات</news:title>
 </news:news>
 </url>
 <url>
@@ -121,6 +193,14 @@
 </news:news>
 </url>
 <url>
+<loc>https://nabdkoora.pages.dev/news/altamry-yqtrb-alrhyl-ryn-walrkraky-yhdd-2f1a21/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T15:18:09+03:00</news:publication_date>
+<news:title>التعمري يقترب من الرحيل عن رين.. والركراكي يحدد بديله</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/shwbyr-hsm-msyr-bqrar-wbn-jdyda-43f846/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -150,14 +230,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-27T14:12:43+03:00</news:publication_date>
 <news:title>رغم فشله في ملاحقة برشلونة.. مورينيو يروض الشبح الذي أطاح بألونسو</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/aatthar-alahly-alswbr-ymhd-lmwajha-bmlywn-24c595/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-27T13:48:47+03:00</news:publication_date>
-<news:title>اعتذار الأهلي عن السوبر يمهد لمواجهة بمليون دولار في السعودية</news:title>
 </news:news>
 </url>
 <url>
@@ -262,22 +334,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-27T10:37:38+03:00</news:publication_date>
 <news:title>أفريقيا في 2026: لقب الكان يبحث عن بطل.. وحصيلة مونديالية مخيبة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-pd-2026-12-27/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-27T00:30:15.928453+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-27/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-27T00:30:15.928453+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 3 نقطة</news:title>
 </news:news>
 </url>
 <url>
