@@ -1,10 +1,22 @@
 {
- "generatedAt": "2026-12-27T02:30:54.494591+03:00",
+ "generatedAt": "2026-12-27T06:47:08.193171+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-27T02:30:54.494591+03:00",
+  "savedAt": "2026-12-27T06:47:08.193171+03:00",
   "leagues": {
+   "JOR": {
+    "round": 13,
+    "season": "2026-2027"
+   },
+   "SAU": {
+    "round": 17,
+    "season": "2026-2027"
+   },
+   "EGY": {
+    "round": 13,
+    "season": "2026-2027"
+   },
    "UAE": {
     "round": 7,
     "season": "2026-2027"
@@ -19,18 +31,6 @@
    },
    "IRQ": {
     "round": 19,
-    "season": "2026-2027"
-   },
-   "JOR": {
-    "round": 13,
-    "season": "2026-2027"
-   },
-   "SAU": {
-    "round": 17,
-    "season": "2026-2027"
-   },
-   "EGY": {
-    "round": 13,
     "season": "2026-2027"
    }
   }
@@ -565,72 +565,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1657508",
-   "utcDate": "2026-12-27T18:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Stade Mohammed V",
-   "homeTeam": {
-    "id": "s136402",
-    "name": "Wydad Casablanca",
-    "shortName": "Wydad Casablanca",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png"
-   },
-   "awayTeam": {
-    "id": "s136409",
-    "name": "Hassania Agadir",
-    "shortName": "Hassania Agadir",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1657507",
-   "utcDate": "2026-12-27T18:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Stade Municipal de Témara",
-   "homeTeam": {
-    "id": "s138846",
-    "name": "Widad Temara",
-    "shortName": "Widad Temara",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png"
-   },
-   "awayTeam": {
-    "id": "s136414",
-    "name": "IR Tanger",
-    "shortName": "IR Tanger",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1612321",
    "utcDate": "2026-12-27T18:00:00+00:00",
    "status": "TIMED",
@@ -687,6 +621,72 @@
     "name": "Zamalek",
     "shortName": "Zamalek",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1657508",
+   "utcDate": "2026-12-27T18:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "MAR",
+    "name": "الدوري المغربي",
+    "leagueId": 200
+   },
+   "category": "arab",
+   "round": "الجولة 12",
+   "venue": "Stade Mohammed V",
+   "homeTeam": {
+    "id": "s136402",
+    "name": "Wydad Casablanca",
+    "shortName": "Wydad Casablanca",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png"
+   },
+   "awayTeam": {
+    "id": "s136409",
+    "name": "Hassania Agadir",
+    "shortName": "Hassania Agadir",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1657507",
+   "utcDate": "2026-12-27T18:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "MAR",
+    "name": "الدوري المغربي",
+    "leagueId": 200
+   },
+   "category": "arab",
+   "round": "الجولة 12",
+   "venue": "Stade Municipal de Témara",
+   "homeTeam": {
+    "id": "s138846",
+    "name": "Widad Temara",
+    "shortName": "Widad Temara",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png"
+   },
+   "awayTeam": {
+    "id": "s136414",
+    "name": "IR Tanger",
+    "shortName": "IR Tanger",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png"
    },
    "score": {
     "fullTime": {
