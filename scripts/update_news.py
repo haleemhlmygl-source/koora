@@ -1360,6 +1360,43 @@ def _inject_static_news(items):
     return _write_if_changed(page, new_text)
 
 
+def _inject_static_home(items):
+    """أحدث العناوين الحقيقية ثابتة في الرئيسية حتى يراها الزاحف
+    دون انتظار JavaScript؛ تُحدَّث مع كل دورة ساعية. الأخبار المعاد
+    صياغتها فقط (kind=rewritten)، دون مولّدة المواعيد والنتائج
+    ودون تكرار العنوان."""
+    page = ROOT / "index.html"
+    try:
+        html_text = page.read_text(encoding="utf-8")
+    except OSError:
+        return 0
+    start, end = "<!-- gz-static-home:start -->", "<!-- gz-static-home:end -->"
+    if start not in html_text or end not in html_text:
+        return 0
+    seen, rows = set(), []
+    for item in sorted(items, key=lambda i: i.get("publishedAt") or "",
+                       reverse=True):
+        if item.get("kind") != "rewritten":
+            continue
+        title = (item.get("title") or "").strip()
+        if not title or title in seen:
+            continue
+        seen.add(title)
+        rows.append(f'      <li><a href="news/{article_slug(item)}/">'
+                    f'{_esc(title)}</a></li>')
+        if len(rows) >= 10:
+            break
+    if not rows:
+        return 0
+    block = (start + "\n"
+             '    <h3 style="margin:.8rem 0 .4rem;">أحدث أخبار كرة القدم</h3>\n'
+             '    <ul style="line-height:2;">\n'
+             + "\n".join(rows) + "\n    </ul>\n    " + end)
+    new_text = re.sub(re.escape(start) + r".*?" + re.escape(end),
+                      lambda _m: block, html_text, flags=re.S)
+    return _write_if_changed(page, new_text)
+
+
 def generate_seo_files(items):
     """يولّد صفحات المقالات الثابتة وخرائط الموقع والأخبار وخلاصة RSS."""
     items = [i for i in items if i.get("id") and i.get("title")]
@@ -1387,6 +1424,7 @@ def generate_seo_files(items):
         page = ROOT / "news" / league["slug"] / "index.html"
         changed += _write_if_changed(page, _league_page(league, items))
     changed += _inject_static_news(items)
+    changed += _inject_static_home(items)
     # حذف صفحات مقالات خرجت من قائمة الاحتفاظ (علامة التوليد فقط).
     news_dir = ROOT / "news"
     league_slugs = {league["slug"] for league in LEAGUES}
