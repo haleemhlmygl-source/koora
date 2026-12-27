@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nabdkoora.pages.dev/news/results-arab-2026-12-26/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T04:24:12.634425+03:00</news:publication_date>
+<news:title>نتائج مباريات الكرة العربية أمس السبت 26 ديسمبر 2026: 7 مباراة و10 هدفًا</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/slah-la-yzal-bayda-haland-yhsn-0d2851/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T04:20:32+03:00</news:publication_date>
+<news:title>صلاح لا يزال بعيدا.. هالاند يحسن موقعه بين أساطير البريميرليج</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/hazard-lm-ykn-alawl-asatyr-ryal-dd6768/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T03:48:10+03:00</news:publication_date>
+<news:title>هازارد لم يكن الأول.. أساطير ريال مدريد يفضلون ميسي على كريستيانو رونالدو</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/balarqam-lys-fqt-alhras-dwnarwma-akhtr-727b45/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T03:04:15+03:00</news:publication_date>
+<news:title>بالأرقام: ليس فقط الحراس.. دوناروما أخطر لاعب على فريقه في البريميرليج</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/live-2026-12-27/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -14,6 +46,14 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-27T02:30:43.137768+03:00</news:publication_date>
 <news:title>نتائج مباريات أوروبا أمس السبت 26 ديسمبر 2026: 19 مباراة و45 هدفًا</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/haland-yaadl-mbaby-sbaq-2026-wrafynya-891bb4/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T02:29:33+03:00</news:publication_date>
+<news:title>هالاند يعادل مبابي في سباق 2026، ورافينيا يتربع على الصدارة</news:title>
 </news:news>
 </url>
 <url>
@@ -57,19 +97,19 @@
 </news:news>
 </url>
 <url>
+<loc>https://nabdkoora.pages.dev/news/sfqa-rabha-ryal-mdryd-yntzr-almlayyn-128c13/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T01:53:40+03:00</news:publication_date>
+<news:title>صفقة رابحة.. ريال مدريد ينتظر الملايين من لاعبه السابق</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/alahly-ysdm-altaawn-bbyan-rsmy-la-e3c874/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-27T00:52:25+03:00</news:publication_date>
 <news:title>الأهلي يصدم التعاون ببيان رسمي: لا تفاوض حول إمام عاشور.. والإعارة مرفوضة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/results-arab-2026-12-26/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-27T00:41:11.035747+03:00</news:publication_date>
-<news:title>نتائج مباريات الكرة العربية أمس السبت 26 ديسمبر 2026: 6 مباراة و10 هدفًا</news:title>
 </news:news>
 </url>
 <url>
@@ -646,46 +686,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-26T14:35:44+03:00</news:publication_date>
 <news:title>&quot;لسنا شريكا من الدرجة الثانية&quot;، المغرب يدافع عن حلم استضافة نهائي مونديال 2030</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/brshlwna-ystdm-bshrwt-akadymya-mhmd-alsads-309158/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T14:14:40+03:00</news:publication_date>
-<news:title>برشلونة يصطدم بشروط أكاديمية محمد السادس لحسم صفقة إلياس حيداوي</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/khsara-allyja-sdma-alkra-althhbya-2026-fe1ed0/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T13:47:04+03:00</news:publication_date>
-<news:title>من خسارة الليجا إلى صدمة الكرة الذهبية.. 2026 عام للنسيان في ريال مدريد</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/rqman-tarykhyan-antzar-nywkasl-whal-hl-824483/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T13:36:40+03:00</news:publication_date>
-<news:title>رقمان تاريخيان في انتظار نيوكاسل وهال.. هل يتعثر مانشستر سيتي وليفربول؟</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/sfqa-tshylsy-aldaeaa-lyfrbwl-yqtrb-khtf-9cadd0/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T13:22:46+03:00</news:publication_date>
-<news:title>صفقة تشيلسي الضائعة.. ليفربول يقترب من خطف جوهرة أفريقية</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/alahly-yhsm-awla-sfqat-alshta-wymnh-f44f68/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T12:49:32+03:00</news:publication_date>
-<news:title>الأهلي يحسم أولى صفقات الشتاء.. ويمنح بن شرقي الضوء الأخضر</news:title>
 </news:news>
 </url>
 <url>

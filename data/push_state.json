@@ -297,10 +297,10 @@
    "status": "TIMED",
    "date": "2026-12-30"
   },
-  "562026": {
+  "562025": {
    "score": [
-    1,
-    0
+    2,
+    1
    ],
    "status": "FINISHED",
    "date": "2026-12-26"
@@ -313,26 +313,66 @@
    "status": "FINISHED",
    "date": "2026-12-26"
   },
-  "562025": {
-   "score": [
-    2,
-    1
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-26"
-  },
-  "562036": {
-   "score": [
-    2,
-    1
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-26"
-  },
-  "562032": {
+  "562026": {
    "score": [
     1,
-    2
+    0
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-26"
+  },
+  "562033": {
+   "score": [
+    0,
+    1
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-26"
+  },
+  "560711": {
+   "score": [
+    0,
+    0
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-26"
+  },
+  "562029": {
+   "score": [
+    1,
+    1
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-26"
+  },
+  "562035": {
+   "score": [
+    1,
+    1
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-26"
+  },
+  "562031": {
+   "score": [
+    1,
+    1
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-26"
+  },
+  "560709": {
+   "score": [
+    1,
+    0
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-26"
+  },
+  "562027": {
+   "score": [
+    4,
+    4
    ],
    "status": "FINISHED",
    "date": "2026-12-26"
@@ -377,58 +417,18 @@
    "status": "FINISHED",
    "date": "2026-12-26"
   },
-  "562031": {
+  "562036": {
    "score": [
-    1,
+    2,
     1
    ],
    "status": "FINISHED",
    "date": "2026-12-26"
   },
-  "560709": {
+  "562032": {
    "score": [
     1,
-    0
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-26"
-  },
-  "562027": {
-   "score": [
-    4,
-    4
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-26"
-  },
-  "562033": {
-   "score": [
-    0,
-    1
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-26"
-  },
-  "560711": {
-   "score": [
-    0,
-    0
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-26"
-  },
-  "562029": {
-   "score": [
-    1,
-    1
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-26"
-  },
-  "562035": {
-   "score": [
-    1,
-    1
+    2
    ],
    "status": "FINISHED",
    "date": "2026-12-26"
@@ -475,7 +475,6 @@
   "akthr-mma-ytlbh-alahly-ard-khrafy-935665",
   "alad-altnazly-nhw-almewya-nady-alathad-55b5e1",
   "alahdath-almthyra-rabta-alandya-taaqb-alahly-6f42e9",
-  "alahly-yhsm-awla-sfqat-alshta-wymnh-f44f68",
   "alahly-ysdm-altaawn-bbyan-rsmy-la-e3c874",
   "alhkm-ywajh-akhtbara-mtwtra-matha-yfal-6952a1",
   "almdafa-aljzaery-mdny-awla-sfqat-alnady-4f231f",
@@ -486,12 +485,12 @@
   "anqlab-hsabat-albrymyrlyj-sndrland-ytard-iyfrtwn-273657",
   "anqsam-ryal-mdryd-hwl-awda-baz-67135d",
   "asynsyw-ybath-brsala-hasma-lnjm-ryal-219b4d",
+  "balarqam-lys-fqt-alhras-dwnarwma-akhtr-727b45",
   "balfydyw-athmny-balkhyana-wla-ahb-alnfaq-006367",
   "balfydyw-bad-30-mtra-laab-lydz-daf4fb",
   "bastthna-laabyn-alnsr-ytkhla-alajanb-mwqaa-7f5c7d",
   "bdrbat-bash-aljysh-almlky-yrwd-almghrb-5a210b",
   "brshlwna-yrsm-tryq-khrwj-njmh-walkra-d4043e",
-  "brshlwna-ystdm-bshrwt-akadymya-mhmd-alsads-309158",
   "bwstykwjlw-yfth-alnar-mbaraa-alwsl-alnsr-f07855",
   "bwtshytynw-ystday-majza-isbanywl-linqath-alywnaytd-04de6d",
   "drba-mzdwja-thz-imam-aashwr-alahly-589a3c",
@@ -507,15 +506,16 @@
   "fixtures-europe-2026-12-26",
   "fixtures-europe-2026-12-27",
   "flyk-yda-shrwta-saba-lsfqa-brshlwna-ee3b8b",
+  "haland-yaadl-mbaby-sbaq-2026-wrafynya-891bb4",
   "haml-allqb-kharj-almnafsa-alahly-yatthr-66f64f",
   "hars-albrtghal-ysdm-jysws-lsna-afdl-65eb5f",
+  "hazard-lm-ykn-alawl-asatyr-ryal-dd6768",
   "hdf-aksy-ghryb-ykhtf-alanzar-aldwry-f03704",
   "hdfan-23-mbaraa-lwkakw-yqtrb-mghadra-4e6736",
   "headline-2026-12-26",
   "hl-tfh-alkyl-maryska-yhdd-dwnarwma-ba2ce6",
   "hsm-mwqf-bwnw-dyrby-alnsr-68dce7",
   "jysws-yayslh-ber-alkhwna-yshb-alahly-399ba6",
-  "khsara-allyja-sdma-alkra-althhbya-2026-fe1ed0",
   "krystyanw-rwnaldw-ysdm-alnsr-alsawdy-mbaraa-90385d",
   "laab-la-ymkn-byah-labwrta-ystdm-cbd1dc",
   "live-2026-12-26",
@@ -539,12 +539,12 @@
   "results-europe-2026-12-26",
   "rhyl-am-bqa-njm-alryal-yhsm-998442",
   "rjl-dykw-brshlwna-yrfd-alastslam-libram-fbb1fe",
-  "rqman-tarykhyan-antzar-nywkasl-whal-hl-824483",
   "rsmya-alahly-yatthr-adm-almsharka-btwla-f7b63f",
   "sdma-kbra-alathad-mhdd-bkhsara-byrjwyn-39488b",
   "sfqa-lyfrbwl-almntzra-mfajaa-tnsf-kl-30ef7c",
-  "sfqa-tshylsy-aldaeaa-lyfrbwl-yqtrb-khtf-9cadd0",
+  "sfqa-rabha-ryal-mdryd-yntzr-almlayyn-128c13",
   "shbak-alghrym-altqlydy-tntzr-mta-ysl-327c30",
+  "slah-la-yzal-bayda-haland-yhsn-0d2851",
   "sraa-qtry-mnsf-bqrar-walahly-ystdm-fb50f1",
   "standings-bl1-2026-12-26",
   "standings-bl1-2026-12-27",
