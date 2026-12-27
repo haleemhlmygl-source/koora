@@ -1,7 +1,18 @@
 {
- "generatedAt": "2026-12-27T02:30:33.182034+03:00",
+ "generatedAt": "2026-12-27T08:30:05.642979+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "ekt7I28J2iw",
+   "title": "The best saves of the season so far 🧤🔥 #LALIGAAmerica  #laligaeasports #laligahighlights",
+   "channel": "LALIGA",
+   "channelId": "UCTv-XvfzLX3i4IGWAm4sbmA",
+   "category": "europe",
+   "publishedAt": "2026-12-27T05:00:25+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/ekt7I28J2iw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ekt7I28J2iw",
+   "embeddable": true
+  },
   {
    "id": "jgV1WDgZWDo",
    "title": "The best goals of the season so far ⚽🔥#laligaamerica #laligaeasports #laligahighlights",
@@ -649,17 +660,6 @@
    "publishedAt": "2026-12-20T22:24:28+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/NcgKDewwXjU/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=NcgKDewwXjU",
-   "embeddable": true
-  },
-  {
-   "id": "QxFm3IAXOl0",
-   "title": "ALL The Weekend's Goals From Matchweek 16 | 2026/27 Premier League Highlights",
-   "channel": "Premier League",
-   "channelId": "UCG5qGWdu8nIRZqJ_GgDwQ-w",
-   "category": "europe",
-   "publishedAt": "2026-12-20T22:00:34+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/QxFm3IAXOl0/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=QxFm3IAXOl0",
    "embeddable": true
   }
  ]

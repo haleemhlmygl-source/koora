@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nabdkoora.pages.dev/news/aatthar-alahly-alswbr-almsry-yshal-aljdl-bdd2e8/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-27T08:03:03+03:00</news:publication_date>
+<news:title>اعتذار الأهلي عن السوبر المصري يشعل الجدل.. عقوبة وغرامة</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/results-arab-2026-12-26/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -678,14 +686,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-26T15:11:56+03:00</news:publication_date>
 <news:title>الحكم يواجه اختبارًا متوترًا.. ماذا يفعل الزمالك وبيراميدز بصافرة بسيوني؟</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/dwnarwma-qfs-alatham-lmatha-fqd-hars-4776c8/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-26T15:09:14+03:00</news:publication_date>
-<news:title>دوناروما في قفص الاتهام.. لماذا فقد حارس مانشستر سيتي بريقه وما الحل؟</news:title>
 </news:news>
 </url>
 <url>
