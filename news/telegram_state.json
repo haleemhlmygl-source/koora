@@ -326,7 +326,10 @@
   "alamr-kan-jnwnya-fynysyws-ythyr-dja-45c28f",
   "fixtures-arab-2026-12-28",
   "fixtures-egypt-2026-12-28",
-  "fixtures-europe-2026-12-28"
+  "fixtures-europe-2026-12-28",
+  "standings-sa-2026-12-28",
+  "standings-bl1-2026-12-28",
+  "standings-fl1-2026-12-28"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -415,7 +418,9 @@
   "GiMSFpGaXs8",
   "GPuzZncr9Tc",
   "6ef-s61wj0g",
-  "JrUoqnsO798"
+  "JrUoqnsO798",
+  "OuRg2vMmrkU",
+  "u6r2uSFqZk0"
  ],
  "match_ids": [
   "x1603051",
@@ -455,7 +460,8 @@
   "x1657506",
   "x1657508",
   "x1657507",
-  "x1612324"
+  "x1612324",
+  "x1657509"
  ],
  "fixtures_date": "2026-12-27",
  "welcomed": true,

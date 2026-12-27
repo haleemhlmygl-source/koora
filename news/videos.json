@@ -1,7 +1,29 @@
 {
- "generatedAt": "2026-12-27T23:34:58.488898+03:00",
+ "generatedAt": "2026-12-28T02:32:36.735500+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "OuRg2vMmrkU",
+   "title": "شاهد أهداف | بيراميدز - الزمالك | 0/1 | في الجولة الـ 13 من دوري ORA بـ تعليق طارق الأدور",
+   "channel": "ON Sport",
+   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
+   "category": "egypt",
+   "publishedAt": "2026-12-27T23:00:33+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/OuRg2vMmrkU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=OuRg2vMmrkU",
+   "embeddable": true
+  },
+  {
+   "id": "u6r2uSFqZk0",
+   "title": "ملخص مباراة | بيراميدز × الزمالك | 0/1 | من الجولة الـ 13 بدوري ORA بتعليق مؤمن حسن🎙️",
+   "channel": "ON Sport",
+   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
+   "category": "egypt",
+   "publishedAt": "2026-12-27T22:00:18+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/u6r2uSFqZk0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=u6r2uSFqZk0",
+   "embeddable": true
+  },
   {
    "id": "GiMSFpGaXs8",
    "title": "متعة وملخص قمة دوري ORA | بيراميدز - الزمالك | 0/1 | في الجولة الـ 13 من دوري ORA بـ تعليق بلال علام",
@@ -638,28 +660,6 @@
    "publishedAt": "2026-12-21T14:08:22+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/64tXwVcoAyE/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=64tXwVcoAyE",
-   "embeddable": true
-  },
-  {
-   "id": "sq3pq9IO0oA",
-   "title": "How Close Was This Haaland Goal 😱",
-   "channel": "Premier League",
-   "channelId": "UCG5qGWdu8nIRZqJ_GgDwQ-w",
-   "category": "europe",
-   "publishedAt": "2026-12-21T11:51:20+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/sq3pq9IO0oA/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=sq3pq9IO0oA",
-   "embeddable": true
-  },
-  {
-   "id": "qR4RD_9RRCs",
-   "title": "No Christmas Gifts From Hoffenheim! | UNION BERLIN - HOFFENHEIM | Highlights | MD 14 – Bundesliga",
-   "channel": "Bundesliga",
-   "channelId": "UC6UL29enLNe4mqwTfAyeNuw",
-   "category": "europe",
-   "publishedAt": "2026-12-20T23:00:40+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/qR4RD_9RRCs/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=qR4RD_9RRCs",
    "embeddable": true
   }
  ]

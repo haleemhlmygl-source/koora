@@ -1,18 +1,10 @@
 {
- "generatedAt": "2026-12-28T00:31:00.118169+03:00",
+ "generatedAt": "2026-12-28T02:32:51.343488+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-28T00:31:00.118169+03:00",
+  "savedAt": "2026-12-28T02:32:51.343488+03:00",
   "leagues": {
-   "SAU": {
-    "round": 17,
-    "season": "2026-2027"
-   },
-   "EGY": {
-    "round": 13,
-    "season": "2026-2027"
-   },
    "UAE": {
     "round": 7,
     "season": "2026-2027"
@@ -22,7 +14,7 @@
     "season": "2026-2027"
    },
    "MAR": {
-    "round": 12,
+    "round": 8,
     "season": "2026-2027"
    },
    "IRQ": {
@@ -30,6 +22,14 @@
     "season": "2026-2027"
    },
    "JOR": {
+    "round": 13,
+    "season": "2026-2027"
+   },
+   "SAU": {
+    "round": 17,
+    "season": "2026-2027"
+   },
+   "EGY": {
     "round": 13,
     "season": "2026-2027"
    }
@@ -334,72 +334,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1612321",
-   "utcDate": "2026-12-27T18:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "الجولة 13",
-   "venue": "Al Salam Stadium",
-   "homeTeam": {
-    "id": "s144160",
-    "name": "Modern Sport",
-    "shortName": "Modern Sport",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png"
-   },
-   "awayTeam": {
-    "id": "s139844",
-    "name": "Al Masry",
-    "shortName": "Al Masry",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1612324",
-   "utcDate": "2026-12-27T18:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "الجولة 13",
-   "venue": "30 June Stadium",
-   "homeTeam": {
-    "id": "s139838",
-    "name": "Pyramids",
-    "shortName": "Pyramids",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png"
-   },
-   "awayTeam": {
-    "id": "s138997",
-    "name": "Zamalek",
-    "shortName": "Zamalek",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 1,
-     "away": 0
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1657508",
    "utcDate": "2026-12-27T18:00:00+00:00",
    "status": "FINISHED",
@@ -466,9 +400,75 @@
    "source": "thesportsdb"
   },
   {
+   "id": "x1612321",
+   "utcDate": "2026-12-27T18:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "EGY",
+    "name": "الدوري المصري الممتاز",
+    "leagueId": 233
+   },
+   "category": "egypt",
+   "round": "الجولة 13",
+   "venue": "Al Salam Stadium",
+   "homeTeam": {
+    "id": "s144160",
+    "name": "Modern Sport",
+    "shortName": "Modern Sport",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png"
+   },
+   "awayTeam": {
+    "id": "s139844",
+    "name": "Al Masry",
+    "shortName": "Al Masry",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1612324",
+   "utcDate": "2026-12-27T18:00:00+00:00",
+   "status": "FINISHED",
+   "statusDetail": null,
+   "competition": {
+    "code": "EGY",
+    "name": "الدوري المصري الممتاز",
+    "leagueId": 233
+   },
+   "category": "egypt",
+   "round": "الجولة 13",
+   "venue": "30 June Stadium",
+   "homeTeam": {
+    "id": "s139838",
+    "name": "Pyramids",
+    "shortName": "Pyramids",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png"
+   },
+   "awayTeam": {
+    "id": "s138997",
+    "name": "Zamalek",
+    "shortName": "Zamalek",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": 1,
+     "away": 0
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
    "id": "x1657509",
    "utcDate": "2026-12-27T20:00:00+00:00",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "statusDetail": null,
    "competition": {
     "code": "MAR",
@@ -928,39 +928,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1612326",
-   "utcDate": "2026-12-29T15:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "الجولة 13",
-   "venue": "Petrosport Stadium",
-   "homeTeam": {
-    "id": "s139850",
-    "name": "Wadi Degla",
-    "shortName": "Wadi Degla",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png"
-   },
-   "awayTeam": {
-    "id": "s156495",
-    "name": "Asyut Petroleum",
-    "shortName": "Asyut Petroleum",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1628094",
    "utcDate": "2026-12-29T15:00:00+00:00",
    "status": "TIMED",
@@ -984,6 +951,39 @@
     "name": "Al-Mosul",
     "shortName": "Al-Mosul",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1612326",
+   "utcDate": "2026-12-29T15:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "EGY",
+    "name": "الدوري المصري الممتاز",
+    "leagueId": 233
+   },
+   "category": "egypt",
+   "round": "الجولة 13",
+   "venue": "Petrosport Stadium",
+   "homeTeam": {
+    "id": "s139850",
+    "name": "Wadi Degla",
+    "shortName": "Wadi Degla",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png"
+   },
+   "awayTeam": {
+    "id": "s156495",
+    "name": "Asyut Petroleum",
+    "shortName": "Asyut Petroleum",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png"
    },
    "score": {
     "fullTime": {
@@ -1357,6 +1357,39 @@
    "source": "thesportsdb"
   },
   {
+   "id": "x1657490",
+   "utcDate": "2026-12-30T16:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "MAR",
+    "name": "الدوري المغربي",
+    "leagueId": 200
+   },
+   "category": "arab",
+   "round": "الجولة 8",
+   "venue": "Stade Municipal de Témara",
+   "homeTeam": {
+    "id": "s138846",
+    "name": "Widad Temara",
+    "shortName": "Widad Temara",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png"
+   },
+   "awayTeam": {
+    "id": "s136404",
+    "name": "Raja Casablanca",
+    "shortName": "Raja Casablanca",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
    "id": "x1628093",
    "utcDate": "2026-12-30T16:00:00+00:00",
    "status": "TIMED",
@@ -1456,6 +1489,39 @@
    "source": "thesportsdb"
   },
   {
+   "id": "x1657491",
+   "utcDate": "2026-12-30T18:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "MAR",
+    "name": "الدوري المغربي",
+    "leagueId": 200
+   },
+   "category": "arab",
+   "round": "الجولة 8",
+   "venue": "Stade Mohammed V",
+   "homeTeam": {
+    "id": "s136402",
+    "name": "Wydad Casablanca",
+    "shortName": "Wydad Casablanca",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png"
+   },
+   "awayTeam": {
+    "id": "s136403",
+    "name": "FAR Rabat",
+    "shortName": "FAR Rabat",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
    "id": "x1611461",
    "utcDate": "2026-12-30T19:00:00+00:00",
    "status": "TIMED",
@@ -1479,6 +1545,72 @@
     "name": "CS Constantine",
     "shortName": "CS Constantine",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1657492",
+   "utcDate": "2026-12-30T20:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "MAR",
+    "name": "الدوري المغربي",
+    "leagueId": 200
+   },
+   "category": "arab",
+   "round": "الجولة 8",
+   "venue": "Stade Municipal de Berkane",
+   "homeTeam": {
+    "id": "s137425",
+    "name": "RS Berkane",
+    "shortName": "RS Berkane",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png"
+   },
+   "awayTeam": {
+    "id": "s136410",
+    "name": "FUS Rabat",
+    "shortName": "FUS Rabat",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1657493",
+   "utcDate": "2026-12-30T20:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "MAR",
+    "name": "الدوري المغربي",
+    "leagueId": 200
+   },
+   "category": "arab",
+   "round": "الجولة 8",
+   "venue": "Stade Ben M'Hamed El Abdi",
+   "homeTeam": {
+    "id": "s137426",
+    "name": "Difaâ Hassani El Jadidi",
+    "shortName": "Difaâ Hassani El Jadidi",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png"
+   },
+   "awayTeam": {
+    "id": "s136405",
+    "name": "Maghreb Fez",
+    "shortName": "Maghreb Fez",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png"
    },
    "score": {
     "fullTime": {
