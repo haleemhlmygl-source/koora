@@ -1587,6 +1587,7 @@ def generate_seo_files(items):
     urls.append((f"{SITE_URL}/ahly-super-withdrawal/", "2026-12-26", "0.9"))
     urls.append((f"{SITE_URL}/pyramids-zamalek-preview/", "2026-12-26", "0.9"))
     urls.append((f"{SITE_URL}/results-2026-12-26/", "2026-12-27", "0.9"))
+    urls.append((f"{SITE_URL}/results-2026-12-27/", "2026-12-28", "0.9"))
     for _center in ("matches", "standings", "transfers", "players", "teams-all", "advertise"):
         urls.append((f"{SITE_URL}/{_center}/", home_mod, "0.9"))
     urls.append((f"{SITE_URL}/guides/", "2026-12-25", "0.7"))
