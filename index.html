@@ -349,7 +349,7 @@
   #pushSubscribeBtn{background:linear-gradient(145deg,var(--accent),#12c98a);border:none;color:var(--accent-ink);font-weight:900;font-size:.85rem;padding:10px 18px;border-radius:999px;cursor:pointer;white-space:nowrap;}
   #pushSubscribeBtn.push-on{opacity:.75;cursor:default;}
 </style>
-<link rel="stylesheet" href="assets/gz-paper.css?v=20261228e">
+<link rel="stylesheet" href="assets/gz-paper.css?v=20261228f">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6129201920835565" crossorigin="anonymous"></script>
 <meta name="google-adsense-account" content="ca-pub-6129201920835565">
 </head>
@@ -595,8 +595,36 @@ function matchTime(m){
     return new Date(m.utcDate).toLocaleTimeString('ar-EG', {hour:'2-digit', minute:'2-digit', hour12:true, timeZone:'Asia/Riyadh'});
   }catch(e){ return ''; }
 }
-// مصدر البيانات لا يوفر القناة الناقلة لكل مباراة، فلا نقدّم تخمينًا كحقيقة.
-function broadcasterOf(m){ return null; }
+// القناة الناقلة معروفة من صاحب حقوق كل بطولة (تحقق 28 ديسمبر 2026):
+// روشن وكؤوس السعودية: ثمانية (2025-2031)؛ المصري: ON Sport؛
+// الإنجليزي/الإسباني/الفرنسي/أبطال أوروبا: beIN Sports؛ الألماني: شاهد؛
+// الإيطالي: stc tv. لا روابط بث هنا؛ المشاهدة القانونية في «شاهد مجانًا».
+const BROADCASTERS = {
+  SAU:'ثمانية', EGY:'ON Sport', UAE:'أبوظبي الرياضية ودبي الرياضية',
+  MAR:'الرياضية المغربية', ALG:'التلفزيون الجزائري (TV6)',
+  IRQ:'الرابعة الرياضية', JOR:'الأردن الرياضية',
+  PL:'beIN Sports', PD:'beIN Sports', FL1:'beIN Sports', CL:'beIN Sports',
+  BL1:'شاهد', SA:'stc tv'
+};
+const BROADCASTER_BY_NAME = [
+  [/روشن|السعودي|كأس الملك|السوبر السعودي/,'ثمانية'],
+  [/المصري/,'ON Sport'],
+  [/الإماراتي/,'أبوظبي الرياضية ودبي الرياضية'],
+  [/المغربي/,'الرياضية المغربية'],
+  [/الجزائري/,'التلفزيون الجزائري (TV6)'],
+  [/العراق/,'الرابعة الرياضية'],
+  [/الأردني/,'الأردن الرياضية'],
+  [/الإنجليزي|الإسباني|الفرنسي|أبطال أوروبا|Premier League|Primera|Ligue 1|Champions League/,'beIN Sports'],
+  [/الألماني|Bundesliga/,'شاهد'],
+  [/الإيطالي|Serie A/,'stc tv']
+];
+function broadcasterOf(m){
+  const code = m && m.competition && m.competition.code;
+  if(code && BROADCASTERS[code]) return BROADCASTERS[code];
+  const name = (m && m.competition && m.competition.name) || '';
+  for(const [re, ch] of BROADCASTER_BY_NAME) if(re.test(name)) return ch;
+  return null;
+}
 function statusClass(m){
   if(m.status==='IN_PLAY'||m.status==='PAUSED') return 'live';
   if(m.status==='FINISHED') return 'finished';
@@ -635,7 +663,7 @@ function matchRowHtml(m){
         <span>${esc(teamName(m.awayTeam))}</span>${favStarHtml(m.awayTeam)}
       </div>
     </div>
-    <div class="match-tv"><i class="fa-solid fa-clock"></i> ${esc(fmtDateTimeAr(m.utcDate))} بتوقيت الرياض${m.venue?` · ${esc(m.venue)}`:''} · <i class="fa-solid fa-tv"></i> ${tv?esc(tv):'القناة الناقلة غير مؤكدة من المصدر'}</div>
+    <div class="match-tv"><i class="fa-solid fa-clock"></i> ${esc(fmtDateTimeAr(m.utcDate))} بتوقيت الرياض${m.venue?` · ${esc(m.venue)}`:''} · <i class="fa-solid fa-tv"></i> ${tv?('القناة الناقلة: '+esc(tv)):'القناة الناقلة غير مؤكدة'}</div>
   `;
 }
 function groupByCompetition(matches){
@@ -1024,7 +1052,7 @@ async function loadFeaturedAndTicker(){
         </div>
       </div>
       <div class="ftime">${esc(fmtDateTimeAr(featured.utcDate))} بتوقيت الرياض</div>
-      <div class="ftv"><i class="fa-solid fa-tv"></i> القناة الناقلة غير مؤكدة من المصدر</div>
+      <div class="ftv"><i class="fa-solid fa-tv"></i> ${broadcasterOf(featured)?('القناة الناقلة: '+esc(broadcasterOf(featured))):'القناة الناقلة غير مؤكدة'}</div>
     `;
     const allFinished = matches.every(m => m.status==='FINISHED');
     const anyLive = matches.some(m => m.status==='IN_PLAY'||m.status==='PAUSED');
@@ -1042,7 +1070,7 @@ async function loadFeaturedAndTicker(){
       <div class="tick-card" onclick="location.hash='#/team/${m.homeTeam.id}'">
         <div class="tick-row"><span class="tick-team"><img src="${esc(m.homeTeam.crest||'')}" alt="" loading="lazy" onerror="this.remove()">${esc(teamName(m.homeTeam))}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[0] : ''}</span></div>
         <div class="tick-row"><span class="tick-team"><img src="${esc(m.awayTeam.crest||'')}" alt="" loading="lazy" onerror="this.remove()">${esc(teamName(m.awayTeam))}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[1] : ''}</span></div>
-        <div class="tick-meta"><span class="tick-time">🕐 ${esc(matchTime(m))} الرياض</span><span>${esc(statusMap[m.status]||'')}</span></div>
+        <div class="tick-meta"><span class="tick-time">🕐 ${esc(matchTime(m))} الرياض</span><span>${esc(statusMap[m.status]||'')}</span>${broadcasterOf(m)?`<span>📺 ${esc(broadcasterOf(m))}</span>`:''}</div>
       </div>`).join('')).join('') : `<div class="empty" style="width:100%"><i class="fa-solid fa-mug-hot"></i> لا توجد مباريات إضافية اليوم</div>`;
   }catch(e){
     console.error(e);
