@@ -637,6 +637,14 @@ NON_SPORT_WORDS = [
     "عقوبات اقتصادية", "عقوبات أمريكية", "عقوبات أميركية",
     "عقوبات أوروبية",
     "الرسوم الجمركية",
+    # سياسة وتجارة وتنس (تسرّب 28 ديسمبر 2026: «الشيباني وعبد العاطي
+    # من دمشق: اتفاق على غرفة تجارة مشتركة ومشاورات دورية» مرّ لأن
+    # «دورية» طابقت «دوري»، وخبر تذاكر بطولة الملوك الستة للتنس مرّ
+    # بكلمة «بطولة»). عبارات محددة لا «اتفاق» ولا «تجارة» وحدهما.
+    "الشيباني", "عبد العاطي", "غرفة تجارة", "غرفة التجارة", "مشاورات",
+    "علاقات القاهرة ودمشق", "مطار دمشق", "حربا نفسية", "حرب نفسية",
+    "تنس", "بطولة الملوك الستة", "الملوك الستة", "ألكاراز", "ديوكوفيتش",
+    "زفيريف", "مدفيديف", "سينر",
 ]
 # «إسرائيل» وحدها ليست حظرًا مطلقًا: قد ترد رياضيًا (منتخب أو لاعب
 # أو مباراة)، لكنها بلا سياق كروي صريح في العنوان خبر سياسي يُستبعد.
@@ -1396,6 +1404,22 @@ def _article_page(item, related):
     cover_img = (f'  <img class="cover" src="../../{_esc(cover)}" '
                  f'alt="{_esc(title)}" width="1200" height="630" loading="eager">\n'
                  if cover else "")
+    # صورة حقيقية مرخصة مجانًا إن ناسبت الخبر، بنسبة المصور والرخصة
+    try:
+        import licensed_photos
+        _photo = licensed_photos.photo_for(item)
+    except Exception:
+        _photo = None
+    if _photo:
+        cover_url = _photo["src"]
+        cover_img = (
+            f'  <figure style="margin:0 0 1.2rem">'
+            f'<img class="cover" style="margin-bottom:.35rem" src="{_esc(_photo["src"])}" '
+            f'alt="{_esc(_photo["alt"])}" loading="eager">'
+            f'<figcaption style="font-size:.72rem;color:#93a3bf">📷 {_esc(_photo["alt"])} — '
+            f'<a href="{_esc(_photo["page"])}" target="_blank" rel="noopener" '
+            f'style="color:#93a3bf;text-decoration:underline">{_esc(_photo["credit"])}'
+            f' · Wikimedia Commons</a></figcaption></figure>\n')
     published = item.get("publishedAt") or item.get("date") or ""
     cat = CAT_NAMES.get(item.get("category"), "كرة القدم")
     paragraphs = strip_filler(item.get("body")) or [item.get("excerpt") or ""]

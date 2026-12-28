@@ -429,3 +429,20 @@ body .gz-quick a,body .gz-quick button{scroll-snap-align:start;flex:none;}
   .news-thumb{width:72px;height:52px;flex-basis:72px}
   .gz-order-sec{margin-bottom:1.15rem}
 }
+
+/* ===== v7 licensed photos + truly compact mobile cards 2026-12-28 ===== */
+.gz-order-credit{grid-column:2}
+.gz-order-lead .gz-order-credit{grid-column:1}
+@media(max-width:760px){
+  .gz-order-grid{gap:.55rem}
+  .gz-order-card{grid-template-columns:72px 1fr!important;column-gap:.55rem;padding:.5rem 0 0}
+  .gz-order-card img{width:72px!important;height:52px!important;grid-row:1/5}
+  .gz-order-card strong{font-size:.9rem;line-height:1.4;-webkit-line-clamp:2}
+  .gz-order-ex{font-size:.76rem;line-height:1.45;-webkit-line-clamp:2;margin-top:.1rem}
+  .gz-order-meta{font-size:.66rem;margin-bottom:.1rem}
+  .gz-order-lead{grid-template-columns:1fr!important}
+  .gz-order-lead img{width:100%!important;height:auto!important;aspect-ratio:16/9}
+  .gz-order-lead strong{font-size:1.15rem}
+  .gz-order-sec{margin:.8rem 0}
+  .gz-order-sec>h3{margin-bottom:.35rem}
+}
