@@ -52,7 +52,7 @@
   ].join('');
   /* زر أصغر وأسفل الشاشة مع حشو سفلي في كل الصفحات حتى لا يغطي
      آخر المحتوى على الهاتف (صفحة خبر عبد 27 ديسمبر). */
-  css += 'body{padding-bottom:170px}.gz-share-btn{bottom:calc(16px + env(safe-area-inset-bottom,0px))!important;padding:.5rem .85rem!important;font-size:14px!important}.gz-share-menu,.gz-share-toast{bottom:calc(70px + env(safe-area-inset-bottom,0px))!important}';
+  css += 'body{padding-bottom:170px}.gz-share-btn{bottom:calc(96px + env(safe-area-inset-bottom,0px))!important;padding:.5rem .85rem!important;font-size:14px!important}.gz-share-menu,.gz-share-toast{bottom:calc(150px + env(safe-area-inset-bottom,0px))!important}';
 
   function shareData() {
     return {

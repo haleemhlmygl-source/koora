@@ -694,6 +694,42 @@ SOURCE_NAME_WORDS = ["اليوم السابع", "كووورة", "المصري ا
                      "الجزيرة نت", "سكاي نيوز عربية", "العربية رياضة"]
 
 
+# نصوص تنقّل/شريط عاجل من صفحات المصادر تسربت داخل أجسام مقالات
+# رياضية (28 ديسمبر 2026: مقال بيراميدز×الزمالك حمل عناوين سياسية
+# عن الرئيس الكوبي وترمب/آيزنكوت قبل نص المباراة). تُقطع من النص
+# قبل أي إعادة صياغة، وتُسقط الجمل الحاملة لها وحدها.
+BOILERPLATE_MARKERS = ("البث الحي", "قراءات طويلة", "وقت القراءة",
+                       "متابعة متابع", "حفظ شارِكْ", "حفظ شارك")
+JUNK_SENTENCE_MARKERS = BOILERPLATE_MARKERS + (
+    "اقرأ أيضًا", "اقرأ ايضا", "المزيد من التفاصيل", "محتوى أقل",
+    "رابطة الأندية تضرب بقوة", "ترمب", "الرئيس الكوبي", "آيزنكوت",
+    "ايزنكوت", "نتنياهو", "حزب الله", "قوات الاحتلال",
+    "الجيش الإيراني", "وزير الخارجية", "وزير الدفاع",
+    "القوات المسلحة", "مكافحة الشغب", "الحرب الإلكترونية")
+
+
+def strip_boilerplate(text):
+    """قطع مقدمة التنقّل والشريط العاجل من نص مصدر مستخرج كاملًا.
+
+    بنية التسرب: تنقّل + شريط عاجل بعناوين سياسية + عنوان المقال
+    وتاريخه + «حفظ شارِكْ وقت القراءة: ...» ثم نص المقال الحقيقي.
+    """
+    text = re.sub(r"\s+", " ", text or "").strip()
+    if any(m in text for m in BOILERPLATE_MARKERS):
+        m = re.search(r"وقت القراءة\s*:\s*\S+(?:\s+\S+)?\s*"
+                      r"(?:\d+:\d+\s*){0,3}(?:1x\s*)?", text)
+        if m:
+            text = text[m.end():].strip()
+        else:
+            m = re.search(r"حفظ شار[ِ]?كْ?\s*", text)
+            if m:
+                text = text[m.end():].strip()
+    text = re.sub(r"^(?:الملخص\s+)?(?:المزيد من التفاصيل\s+)?"
+                  r"(?:محتوى أقل\s+)?(?:المزيد من التفاصيل\s+)?",
+                  "", text).strip()
+    return text
+
+
 def clean_rss_text(raw):
     if not raw:
         return ""
@@ -702,7 +738,7 @@ def clean_rss_text(raw):
     text = re.sub(r"المصدر\s*:\s*\S+(?:\s+\S+)?", " ", text)
     for name in SOURCE_NAME_WORDS:
         text = text.replace(name, " ")
-    return re.sub(r"\s+", " ", text).strip(" .،")
+    return strip_boilerplate(re.sub(r"\s+", " ", text).strip(" .،"))
 
 
 def parse_rss_date(raw):
@@ -855,6 +891,8 @@ def _complete_sentences(text):
     for part in parts:
         if len(part) <= 25:
             continue
+        if any(m in part for m in JUNK_SENTENCE_MARKERS):
+            continue  # جملة تنقّل/شريط عاجل/روابط ذات صلة من المصدر
         if not part.endswith((".", "؟", "!")):
             continue  # جملة أخيرة ناقصة مقطوعة من المصدر
         out.append(part)
@@ -890,7 +928,7 @@ def rewrite_body(title, excerpt, category):
 
 def repair_body(paragraphs):
     """إصلاح مقالات محفوظة: حذف ذيل مشوّه وتقسيم الفقرة الواحدة الطويلة."""
-    text = " ".join(paragraphs or [])
+    text = strip_boilerplate(" ".join(paragraphs or []))
     sentences = _complete_sentences(text)
     if not sentences:
         return strip_filler(paragraphs)
@@ -977,11 +1015,11 @@ def fetch_article_text(link):
     # فقرات الصفحة: فقرات عربية طويلة فقط، بلا قوائم وروابط جانبية.
     paras = []
     for frag in re.findall(r"<p[^>]*>(.*?)</p>", raw, re.S | re.I):
-        text = clean_rss_text(frag)
+        text = strip_boilerplate(clean_rss_text(frag))
         if len(text) >= 80 and sum("\u0600" <= c <= "\u06ff" for c in text) > 40:
             if text not in paras:
                 paras.append(text)
-    return " ".join(paras)[:6000]
+    return strip_boilerplate(" ".join(paras))[:6000]
 
 
 def _body_len(body):
@@ -1696,12 +1734,27 @@ def main():
     old_items = [i for i in old_items_all
                  if i.get("kind") != "rewritten"
                  or is_sport_news(i.get("title") or "", i.get("excerpt") or "")]
+    cleaned_items = []
     for _old in old_items:
         if _old.get("body"):
+            _before = " ".join(_old["body"]) + " " + (_old.get("excerpt") or "")
             _old["body"] = repair_body(strip_filler(_old["body"]))
-            if _old.get("excerpt"):
+            if any(m in _before for m in BOILERPLATE_MARKERS):
+                # وصف ملوث بنص تنقّل المصدر يُبنى من الجسم المنظّف.
+                _first = (_old["body"] or [""])[0]
+                _old["excerpt"] = (_first[:180].rsplit(" ", 1)[0] + "…"
+                                   if len(_first) > 180 else _first)
+                if not _is_complete(_old):
+                    # منظّف لكنه ناقص: يُحذف بدل عرض بقايا مبتورة،
+                    # وقد يعيد الدخول كاملًا من خلاصته باستخراج نظيف.
+                    warn(f"حذفنا مقالًا ملوثًا بنص تنقّل المصدر ولم يبقَ "
+                         f"منه نص كامل: {_old.get('id')}")
+                    continue
+            elif _old.get("excerpt"):
                 _old["excerpt"] = re.sub(r"([.؟!])[^\s.؟!]{1,4}\.$", r"\1",
                                          _old["excerpt"].strip())
+        cleaned_items.append(_old)
+    old_items = cleaned_items
     purged = len(old_items_all) - len(old_items)
     if purged:
         warn(f"حذفنا {purged} مقالًا غير رياضي من أخبار GoalZone.")
