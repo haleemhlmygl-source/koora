@@ -51,17 +51,17 @@
   "x1612319": {
    "score": [
     0,
-    0
+    1
    ],
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "date": "2026-12-28"
   },
   "x1612322": {
    "score": [
-    0,
+    1,
     0
    ],
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "date": "2026-12-28"
   },
   "x1628097": {
@@ -114,17 +114,17 @@
    "status": "TIMED",
    "date": "2026-12-29"
   },
-  "x1628094": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-29"
-  },
   "x1612326": {
    "score": null,
    "status": "TIMED",
    "date": "2026-12-29"
   },
   "x1612328": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-29"
+  },
+  "x1628094": {
    "score": null,
    "status": "TIMED",
    "date": "2026-12-29"
@@ -189,6 +189,11 @@
    "status": "TIMED",
    "date": "2026-12-30"
   },
+  "x1649650": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-30"
+  },
   "x1657490": {
    "score": null,
    "status": "TIMED",
@@ -200,11 +205,6 @@
    "date": "2026-12-30"
   },
   "x1628098": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-30"
-  },
-  "x1649650": {
    "score": null,
    "status": "TIMED",
    "date": "2026-12-30"
@@ -313,15 +313,16 @@
   "alatfaq-tm-mwrynyw-yghyr-mwqfh-wysmh-1dba46",
   "albrymyrlyj-ywfntws-yqta-khtwa-jada-nhw-15cc8d",
   "alnsr-ysqt-alwsl-lyla-alhfwat-alqatla-842e33",
-  "aly-mahr-yltqy-hmza-abdalkrym-bmqr-818022",
+  "alnsr-ythrk-lthsyn-jwhrth-walghmwd-yhyt-9650e0",
+  "alwjh-alkhfy-walkhta-alsrya-kyf-asbht-a3d6f7",
   "amr-mkhjl-tsrf-mstfz-yda-njm-c63b13",
   "ana-akrh-nfsy-jlasnr-yda-nfsh-7076f2",
   "andya-awrwbya-kbra-ttard-inzaghy-mdyr-40079a",
   "arsnal-yda-khta-srya-thsba-lfshl-f414f7",
   "astwra-alhlal-ywasy-hars-alnsr-kartha-827ce0",
+  "atfaq-al30-mlywn-ywrw-tthwl-kabws-c707cc",
   "athhb-waktshf-bnfsk-thdy-rwnaldw-lyaw-3a6ef3",
   "azma-mfajea-tbad-hythm-farwq-wrsala-e3abb9",
-  "balarqam-tathyr-haland-alsyty-yfwq-yamal-fa6c21",
   "balfydyw-tathr-sadm-llrja-walwdad-aldyrby-e1e5d7",
   "bayrn-mywnkh-ytlqa-antqadat-lathaa-ahtmamh-f47827",
   "brwnw-fyrnandyz-yqtrb-almsthyl-wasatyr-manshstr-99a44b",
@@ -338,7 +339,6 @@
   "flyk-awdh-alsr-alaab-alqwa-tayd-144264",
   "fytwrya-ykshf-sr-isqat-alnsr-wywjh-074958",
   "fywrntyna-ynhy-jdl-rhyl-mastantwnw-brsala-5b50b1",
-  "hdf-alryal-wbrshlwna-alsabq-ywnaytd-ytrq-fd689d",
   "hjwm-ktalwny-kash-mwrynyw-khasr-la-788b88",
   "hsam-abd-almjyd-yqtrb-alawda-aldwry-028d68",
   "ialamy-sawdy-yhthr-altaawn-imam-aashwr-699501",
@@ -352,23 +352,22 @@
   "lambard-yatrf-balhqyqa-almra-wnjm-tshylsy-b1baa9",
   "lhja-flyk-tghyrt-njm-brshlwna-yrbh-d4ccf7",
   "lyla-bazl-alqsa-alkamla-lthwl-rafynya-26d642",
-  "lyst-sdfa-indryk-ystfz-ryal-mdryd-81ba1a",
   "mfajaa-alayar-althqyl-astwra-thdyfya-tard-925f61",
   "mfajaa-hsam-abd-almjyd-yqtrb-alawda-a3994b",
   "mfajaa-mars-alhlal-walshbab-ytrqban-hdtha-822883",
   "mfajaa-thkymya-kbra-dyrby-alhlal-walnsr-1d88cf",
+  "mlayyn-dwlar-tshal-mstqbl-bwnw-wjha-9a4704",
   "mwkwyna-yfth-alnar-waqa-almdrbyn-tjrba-5caf1c",
   "nhaya-hqba-tarykhya-asbab-dfat-alhlal-d08104",
   "njm-ryal-mdryd-ysad-altmrd-wytlb-bdebe7",
   "results-arab-2026-12-26",
   "results-europe-2026-12-26",
   "results-europe-2026-12-27",
+  "rfd-nhaey-am-tajyl-alsfqa-arsnal-26f9f0",
   "rghm-alantsar-bwtshytynw-yhthr-laaby-manshstr-1bb9c0",
-  "rghm-fshlh-mlahqa-brshlwna-mwrynyw-yrwd-7e1342",
+  "rwma-yhdd-ttlaat-barys-atfaq-njm-e5ded2",
   "ryal-mdryd-ystfsr-mhajm-ryal-bytys-56730a",
   "sfqa-barza-amlaq-trky-ytfq-njm-b07912",
-  "shwbyr-alahla-yqwl-inh-ln-yaaqb-4cf804",
-  "shwbyr-hsm-msyr-bqrar-wbn-jdyda-43f846",
   "standings-bl1-2026-12-27",
   "standings-bl1-2026-12-28",
   "standings-fl1-2026-12-27",
@@ -381,6 +380,7 @@
   "standings-sa-2026-12-28",
   "tfwq-wadh-lnjm-brshlwna-yamal-ytghlb-99b728",
   "tshaby-alwnsw-ythyr-alqlq-bshan-jwaw-74b21b",
+  "twdyh-rsmy-lmatha-ahtsb-hdf-alshbak-3606c5",
   "twtnham-ybhth-jnah-jdyd-wmrmwsh-mhb-75ebc3",
   "wafq-shrwt-alnjm-wbrshlwna-hmza-abd-9879a2",
   "wst-mkhawf-altmrd-jmahyr-ryal-mdryd-ffee5e",
@@ -478,7 +478,10 @@
   "2026-12-28T12:33:59.691028+03:00",
   "2026-12-28T12:33:59.691028+03:00",
   "2026-12-28T12:33:59.691028+03:00",
-  "2026-12-28T14:32:59.546166+03:00"
+  "2026-12-28T14:32:59.546166+03:00",
+  "2026-12-28T20:31:47.442412+03:00",
+  "2026-12-28T20:31:47.442412+03:00",
+  "2026-12-28T20:31:47.442412+03:00"
  ],
  "test_nonce": "test-2026-12-22-night2"
 }

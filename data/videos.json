@@ -1,7 +1,29 @@
 {
- "generatedAt": "2026-12-28T18:30:22.926082+03:00",
+ "generatedAt": "2026-12-28T20:29:48.748544+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "zPi2ltdWRtM",
+   "title": "أهداف مباراة | مقاولون العرب - أبو قير للأسمدة | 0/1 | في الجولة الـ 13 من دوري ORA",
+   "channel": "ON Sport",
+   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
+   "category": "egypt",
+   "publishedAt": "2026-12-28T17:22:47+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/zPi2ltdWRtM/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zPi2ltdWRtM",
+   "embeddable": true
+  },
+  {
+   "id": "hJaZh3w6Wu8",
+   "title": "أهداف مباراة | الجونة - غزل المحلة | 1/0 | في الجولة الـ 13 من دوري ORA",
+   "channel": "ON Sport",
+   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
+   "category": "egypt",
+   "publishedAt": "2026-12-28T17:21:07+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/hJaZh3w6Wu8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=hJaZh3w6Wu8",
+   "embeddable": true
+  },
   {
    "id": "_h0_483DOjQ",
    "title": "Best Women's Champions League Goals 2026",
@@ -638,28 +660,6 @@
    "publishedAt": "2026-12-21T19:59:47+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/Cmrt_x8S_Sc/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Cmrt_x8S_Sc",
-   "embeddable": true
-  },
-  {
-   "id": "D3jp2HxkiEk",
-   "title": "التمريرة: كاراسكو 🧠 الهدف: مارتينيز 🇨🇴⚽",
-   "channel": "دوري روشن السعودي",
-   "channelId": "UCqXAWrjSgLb0EPa_icPt-pw",
-   "category": "saudi",
-   "publishedAt": "2026-12-21T19:51:57+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/D3jp2HxkiEk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=D3jp2HxkiEk",
-   "embeddable": true
-  },
-  {
-   "id": "6Nt708Wx_70",
-   "title": "هدف عالمي في قمة #الاتحاد_الشباب 🥶🇧🇪",
-   "channel": "دوري روشن السعودي",
-   "channelId": "UCqXAWrjSgLb0EPa_icPt-pw",
-   "category": "saudi",
-   "publishedAt": "2026-12-21T19:38:43+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/6Nt708Wx_70/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=6Nt708Wx_70",
    "embeddable": true
   }
  ]
