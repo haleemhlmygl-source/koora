@@ -12,6 +12,7 @@
 عند فشل قناة تُبقى فيديوهاتها السابقة، ويخرج السكربت بنجاح دائمًا
 حتى لا يوقف تحديث الأخبار والمباريات.
 """
+import html
 import json
 import re
 import sys
@@ -139,6 +140,35 @@ def check_embeddable(video_id):
         return True
 
 
+def inject_static_videos(items):
+    """أحدث الملخصات ثابتة في videos.html حتى يراها الزاحف دون
+    JavaScript؛ تُحدَّث مع كل دورة ساعية (خطوة الحفظ في Workflow
+    تشمل videos.html)."""
+    page = ROOT / "videos.html"
+    try:
+        text = page.read_text(encoding="utf-8")
+    except OSError:
+        return
+    start = "<!-- gz-static-videos:start -->"
+    end = "<!-- gz-static-videos:end -->"
+    if start not in text or end not in text or not items:
+        return
+    rows = []
+    for item in items[:24]:
+        title = html.escape(item.get("title") or "")
+        channel = html.escape(item.get("channel") or "")
+        if title:
+            rows.append(f"      <li>{title} — قناة {channel} "
+                        f"الرسمية على يوتيوب</li>")
+    if not rows:
+        return
+    block = start + "\n" + "\n".join(rows) + "\n    " + end
+    new_text = re.sub(re.escape(start) + r".*?" + re.escape(end),
+                      lambda _m: block, text, flags=re.S)
+    if new_text != text:
+        page.write_text(new_text, encoding="utf-8")
+
+
 def load_existing():
     try:
         data = json.loads(OUT.read_text(encoding="utf-8"))
@@ -189,6 +219,7 @@ def main():
             break
 
     if not items and old_items:
+        inject_static_videos(old_items)
         warn("لا فيديوهات جديدة متاحة؛ أبقينا القائمة الحالية.")
         return 0
 
@@ -209,6 +240,7 @@ def main():
             mirror.parent.mkdir(parents=True, exist_ok=True)
             mirror.write_text(OUT.read_text(encoding="utf-8"),
                               encoding="utf-8")
+        inject_static_videos(items)
         print(f"فيديوهات الأهداف لم تتغير ({len(items)} فيديو).")
         return 0
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -220,6 +252,7 @@ def main():
     mirror = ROOT / "news" / "videos.json"
     mirror.parent.mkdir(parents=True, exist_ok=True)
     mirror.write_text(text, encoding="utf-8")
+    inject_static_videos(items)
     cats = sorted({i["category"] for i in items})
     print(f"كتبنا {OUT} بعدد {len(items)} فيديو أهداف/ملخصات، "
           f"تصنيفات: {cats}، قنوات فاشلة: {failures or 'لا شيء'}.")
