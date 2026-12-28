@@ -401,3 +401,31 @@ body .gz-quick a,body .gz-quick button{scroll-snap-align:start;flex:none;}
   .gz-order-lead img{width:100%;height:auto}
   .news-thumb{width:84px;height:56px;flex-basis:84px}
 }
+
+/* ===== v6 compact news cards 2026-12-28 (Abd: تم) =====
+   Title max 2 lines, excerpt max 2 lines, single-line meta,
+   small side thumb. Lead stays big. */
+.gz-order-card{grid-template-columns:80px 1fr;column-gap:.65rem;padding:.55rem 0 0}
+.gz-order-card img{width:80px;height:56px;grid-row:1/4;object-position:center}
+.gz-order-card strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.95rem;line-height:1.45}
+.gz-order-meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.7rem;margin-bottom:.2rem}
+.gz-order-meta::before{display:none}
+.gz-order-ex{-webkit-line-clamp:2;font-size:.8rem;line-height:1.55;margin-top:.2rem}
+.gz-order-grid{gap:.9rem 1.4rem}
+.gz-order-sec{margin-bottom:1.4rem}
+.gz-order-lead{grid-template-columns:1fr}
+.gz-order-lead img{width:100%;height:auto;aspect-ratio:1200/630}
+.gz-order-lead strong{-webkit-line-clamp:2;font-size:1.45rem;line-height:1.4}
+.gz-order-lead .gz-order-ex{-webkit-line-clamp:2}
+.news-item{gap:.65rem;padding:.55rem 0 0}
+.news-thumb{width:80px;height:56px;flex-basis:80px;object-position:center}
+.news-item h4{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.95rem;line-height:1.45}
+.news-item .news-meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:760px){
+  .gz-order-card{grid-template-columns:72px 1fr;column-gap:.6rem}
+  .gz-order-card img{width:72px;height:52px}
+  .gz-order-card strong{font-size:.92rem}
+  .gz-order-lead strong{font-size:1.3rem}
+  .news-thumb{width:72px;height:52px;flex-basis:72px}
+  .gz-order-sec{margin-bottom:1.15rem}
+}
