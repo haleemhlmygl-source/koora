@@ -1020,8 +1020,21 @@ _CONNECTORS = ("، فيما ", "، بينما ", "، في حين ", "، على �
 
 _ATTRIBUTION = re.compile(
     r"(?:^|\s)(?:و)?(?:ذكرت?|قالت?|أفادت?|نقلت?|أوردت?|كشفت?|أعلنت?)\s+"
-    r"(?:موقع|صحيفة|شبكة|قناة|وكالة|مجلة)?\s*[^،.]{0,45}?\s+(?:أن|إن|إنه|أنها|أنه)\s+")
+    r"(?:موقع|صحيفة|شبكة|قناة|وكالة|مجلة|إذاعة)?\s*[^،.]{0,45}?\s+(?:أن|إن|إنه|أنها|أنه)\s+")
 _VERB_START = re.compile(r"^(?:و)?[يتأن][\u0600-\u06FF]{2,}$")
+
+_SOURCE_NAMES = re.compile(
+    r"(?:وفقًا|وفقا|بحسب|حسب|نقلًا عن|نقلا عن|من خلال)\s+(?:ل)?(?:موقع|صحيفة|شبكة|قناة|وكالة|مجلة|إذاعة)\s+"
+    r"[\"«»“”']?[^،.\"«»“”']{1,30}[\"«»“”']?\s*،?\s*"
+    r"|(?:و)?(?:قالت?|ذكرت?|أفادت?|نقلت?|كشفت?)?\s*(?:موقع|صحيفة|شبكة|قناة|وكالة|مجلة|إذاعة)\s+[\"«»“”']\s*[^،.\"«»“”']{1,30}\s*[\"«»“”']?\s*"
+    r"(?:قالت?|ذكرت?|أفادت?|نقلت?|كشفت?)?\s*،?\s*")
+
+def _strip_source_names(text):
+    """حذف أسماء المصادر من الجسم/المقتطف دون إعادة صياغة كاملة."""
+    out = _SOURCE_NAMES.sub("وبحسب ما أُفيد، ", str(text or ""))
+    out = re.sub(r"(?:^|\s)فيما وبحسب ما أُفيد،\s*", "، وبحسب ما أُفيد، ", out)
+    return re.sub(r"\s+", " ", out).strip()
+
 
 def _svo(clause):
     """فعل+فاعل ← فاعل+فعل في أول المقطع إن بدا فعلًا مضارعًا."""
@@ -1934,6 +1947,10 @@ def main():
                 _first = (_old["body"] or [""])[0]
                 _old["excerpt"] = (_first[:180].rsplit(" ", 1)[0] + "…"
                                    if len(_first) > 180 else _first)
+            elif _old.get("kind") == "rewritten":
+                _old["body"] = [_strip_source_names(x) for x in _old["body"]]
+                if _old.get("excerpt"):
+                    _old["excerpt"] = _strip_source_names(_old["excerpt"])
             elif _old.get("kind") != "rewritten":
                 _old["body"] = repair_body(strip_filler(_old["body"]))
             if any(m in _before for m in BOILERPLATE_MARKERS):
