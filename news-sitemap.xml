@@ -4,7 +4,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2026-12-28/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T05:31:07.769101+03:00</news:publication_date>
+<news:publication_date>2026-12-28T07:30:08.540256+03:00</news:publication_date>
 <news:title>مواعيد مباريات الكرة العربية اليوم بتوقيت الرياض: Al-Gharraf ضد Al-Karma وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -12,7 +12,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-egypt-2026-12-28/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T05:31:07.769101+03:00</news:publication_date>
+<news:publication_date>2026-12-28T07:30:08.540256+03:00</news:publication_date>
 <news:title>مواعيد مباريات مصر اليوم بتوقيت الرياض: Al-Mokawloon al-Arab ضد Abou Qir Fertilizers وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -20,8 +20,40 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-28/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T05:31:07.769101+03:00</news:publication_date>
+<news:publication_date>2026-12-28T07:30:08.540256+03:00</news:publication_date>
 <news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Marítimo ضد سبورتينج براجا وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-sa-2026-12-28/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-28T07:30:08.540256+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-bl1-2026-12-28/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-28T07:30:08.540256+03:00</news:publication_date>
+<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-fl1-2026-12-28/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-28T07:30:08.540256+03:00</news:publication_date>
+<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/results-europe-2026-12-27/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-28T07:30:08.540256+03:00</news:publication_date>
+<news:title>نتائج مباريات أوروبا أمس الأحد 27 ديسمبر 2026: 4 مباراة و12 هدفًا</news:title>
 </news:news>
 </url>
 <url>
@@ -33,35 +65,11 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/standings-sa-2026-12-28/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T05:31:07.769101+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-28/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-28T05:31:07.769101+03:00</news:publication_date>
 <news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 4 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-bl1-2026-12-28/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T03:56:32.615457+03:00</news:publication_date>
-<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-fl1-2026-12-28/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T03:56:32.615457+03:00</news:publication_date>
-<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
 </news:news>
 </url>
 <url>
