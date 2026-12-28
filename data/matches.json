@@ -1,14 +1,10 @@
 {
- "generatedAt": "2026-12-28T02:32:51.343488+03:00",
+ "generatedAt": "2026-12-28T03:56:53.146666+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-28T02:32:51.343488+03:00",
+  "savedAt": "2026-12-28T03:56:53.146666+03:00",
   "leagues": {
-   "UAE": {
-    "round": 7,
-    "season": "2026-2027"
-   },
    "ALG": {
     "round": 12,
     "season": "2026-2027"
@@ -31,6 +27,10 @@
    },
    "EGY": {
     "round": 13,
+    "season": "2026-2027"
+   },
+   "UAE": {
+    "round": 7,
     "season": "2026-2027"
    }
   }
@@ -136,39 +136,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1657503",
-   "utcDate": "2026-12-26T16:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Al Medina Stadium",
-   "homeTeam": {
-    "id": "s140801",
-    "name": "Union Touarga Sport",
-    "shortName": "Union Touarga Sport",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/y9wy0z1743053322.png"
-   },
-   "awayTeam": {
-    "id": "s137428",
-    "name": "RCA Zemamra",
-    "shortName": "RCA Zemamra",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 0,
-     "away": 0
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1628088",
    "utcDate": "2026-12-26T16:30:00+00:00",
    "status": "FINISHED",
@@ -197,72 +164,6 @@
     "fullTime": {
      "home": 1,
      "away": 1
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1657504",
-   "utcDate": "2026-12-26T18:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Stade Saniat Rmel",
-   "homeTeam": {
-    "id": "s136408",
-    "name": "Moghreb Tétouan",
-    "shortName": "Moghreb Tétouan",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png"
-   },
-   "awayTeam": {
-    "id": "s136403",
-    "name": "FAR Rabat",
-    "shortName": "FAR Rabat",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 0,
-     "away": 2
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1657505",
-   "utcDate": "2026-12-26T20:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Stade d'Honneur Meknes",
-   "homeTeam": {
-    "id": "s136417",
-    "name": "CODM de Meknès",
-    "shortName": "CODM de Meknès",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/up66n11791791189.png"
-   },
-   "awayTeam": {
-    "id": "s136405",
-    "name": "Maghreb Fez",
-    "shortName": "Maghreb Fez",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 0,
-     "away": 0
     }
    },
    "source": "thesportsdb"
@@ -301,138 +202,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1657506",
-   "utcDate": "2026-12-27T16:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Stade El Massira Tiznit",
-   "homeTeam": {
-    "id": "s153100",
-    "name": "Amal Tiznit",
-    "shortName": "Amal Tiznit",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png"
-   },
-   "awayTeam": {
-    "id": "s136404",
-    "name": "Raja Casablanca",
-    "shortName": "Raja Casablanca",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 2,
-     "away": 1
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1657508",
-   "utcDate": "2026-12-27T18:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Stade Mohammed V",
-   "homeTeam": {
-    "id": "s136402",
-    "name": "Wydad Casablanca",
-    "shortName": "Wydad Casablanca",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png"
-   },
-   "awayTeam": {
-    "id": "s136409",
-    "name": "Hassania Agadir",
-    "shortName": "Hassania Agadir",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 2,
-     "away": 2
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1657507",
-   "utcDate": "2026-12-27T18:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Stade Municipal de Témara",
-   "homeTeam": {
-    "id": "s138846",
-    "name": "Widad Temara",
-    "shortName": "Widad Temara",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png"
-   },
-   "awayTeam": {
-    "id": "s136414",
-    "name": "IR Tanger",
-    "shortName": "IR Tanger",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 1,
-     "away": 1
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1612321",
-   "utcDate": "2026-12-27T18:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "الجولة 13",
-   "venue": "Al Salam Stadium",
-   "homeTeam": {
-    "id": "s144160",
-    "name": "Modern Sport",
-    "shortName": "Modern Sport",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png"
-   },
-   "awayTeam": {
-    "id": "s139844",
-    "name": "Al Masry",
-    "shortName": "Al Masry",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1612324",
    "utcDate": "2026-12-27T18:00:00+00:00",
    "status": "FINISHED",
@@ -460,39 +229,6 @@
    "score": {
     "fullTime": {
      "home": 1,
-     "away": 0
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1657509",
-   "utcDate": "2026-12-27T20:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 12",
-   "venue": "Stade Ben M'Hamed El Abdi",
-   "homeTeam": {
-    "id": "s137426",
-    "name": "Difaâ Hassani El Jadidi",
-    "shortName": "Difaâ Hassani El Jadidi",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png"
-   },
-   "awayTeam": {
-    "id": "s137425",
-    "name": "RS Berkane",
-    "shortName": "RS Berkane",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 0,
      "away": 0
     }
    },
@@ -555,39 +291,6 @@
     "name": "Abou Qir Fertilizers",
     "shortName": "Abou Qir Fertilizers",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1612323",
-   "utcDate": "2026-12-28T15:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري الممتاز",
-    "leagueId": 233
-   },
-   "category": "egypt",
-   "round": "الجولة 13",
-   "venue": "Cairo International Stadium",
-   "homeTeam": {
-    "id": "s139852",
-    "name": "ZED",
-    "shortName": "ZED",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png"
-   },
-   "awayTeam": {
-    "id": "s139840",
-    "name": "Smouha",
-    "shortName": "Smouha",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png"
    },
    "score": {
     "fullTime": {
@@ -994,6 +697,39 @@
    "source": "thesportsdb"
   },
   {
+   "id": "x1612328",
+   "utcDate": "2026-12-29T15:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "EGY",
+    "name": "الدوري المصري الممتاز",
+    "leagueId": 233
+   },
+   "category": "egypt",
+   "round": "الجولة 13",
+   "venue": "Gehaz El Reyada Stadium",
+   "homeTeam": {
+    "id": "s139848",
+    "name": "Tala'ea El Gaish",
+    "shortName": "Tala'ea El Gaish",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/a4scm31589807423.png"
+   },
+   "awayTeam": {
+    "id": "s140795",
+    "name": "Ceramica Cleopatra",
+    "shortName": "Ceramica Cleopatra",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
    "id": "x1643048",
    "utcDate": "2026-12-29T15:45:00+00:00",
    "status": "TIMED",
@@ -1093,7 +829,7 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1612328",
+   "id": "x1612321",
    "utcDate": "2026-12-29T18:00:00+00:00",
    "status": "TIMED",
    "statusDetail": null,
@@ -1104,18 +840,51 @@
    },
    "category": "egypt",
    "round": "الجولة 13",
-   "venue": "Gehaz El Reyada Stadium",
+   "venue": "Al Salam Stadium",
    "homeTeam": {
-    "id": "s139848",
-    "name": "Tala'ea El Gaish",
-    "shortName": "Tala'ea El Gaish",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/a4scm31589807423.png"
+    "id": "s144160",
+    "name": "Modern Sport",
+    "shortName": "Modern Sport",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png"
    },
    "awayTeam": {
-    "id": "s140795",
-    "name": "Ceramica Cleopatra",
-    "shortName": "Ceramica Cleopatra",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png"
+    "id": "s139844",
+    "name": "Al Masry",
+    "shortName": "Al Masry",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1612323",
+   "utcDate": "2026-12-29T18:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "EGY",
+    "name": "الدوري المصري الممتاز",
+    "leagueId": 233
+   },
+   "category": "egypt",
+   "round": "الجولة 13",
+   "venue": "Cairo International Stadium",
+   "homeTeam": {
+    "id": "s139852",
+    "name": "ZED",
+    "shortName": "ZED",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png"
+   },
+   "awayTeam": {
+    "id": "s139840",
+    "name": "Smouha",
+    "shortName": "Smouha",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png"
    },
    "score": {
     "fullTime": {
