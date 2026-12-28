@@ -46,12 +46,21 @@
     { k: ['هالاند'], f: '2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2616.jpg', alt: 'إرلينج هالاند مع مانشستر سيتي', credit: 'Steffen Prößdorf · CC BY-SA 4.0' },
     { k: ['يامال'], f: 'Lamine Yamal Argentina v Spain 19 July 2026-214.jpg', alt: 'لامين يامال', credit: 'Bryan Berlin / WikiPortraits · CC BY-SA 4.0' },
     { k: ['فينيسيوس'], f: 'Vinicius Junior Brazil V Morocco 13 June 2026-94.jpg', alt: 'فينيسيوس جونيور', credit: 'Bryan Berlin / WikiPortraits · CC BY-SA 4.0' },
+    { k: ['نيمار'], f: 'Neymar Junior Brazil V Morocco 13 June 2026-40.jpg', alt: 'نيمار جونيور مع البرازيل', credit: 'Bryan Berlin / WikiPortraits · CC BY-SA 4.0' },
+    { k: ['دي بروين'], f: 'Kevin De Bruyne Belgium v USA 6 July 2026-034.jpg', alt: 'كيفين دي بروين مع بلجيكا', credit: 'Bryan Berlin / WikiPortraits · CC BY-SA 4.0' },
+    { k: ['ساديو ماني', 'مانيه'], f: 'Sadio Mane France v Senegal 16 June 2026-450.jpg', alt: 'ساديو ماني مع السنغال', credit: 'Bryan Berlin / WikiPortraits · CC BY-SA 4.0' },
+    { k: ['حكيمي'], f: 'Achraf Hakimi France v Morocco 9 July 2026-037.jpg', alt: 'أشرف حكيمي مع المغرب', credit: 'Bryan Berlin / WikiPortraits · CC BY-SA 4.0' },
+    { k: ['مانشستر سيتي'], f: 'City of Manchester Stadium - panoramio.jpg', alt: 'ملعب الاتحاد معقل مانشستر سيتي', credit: 'Gene Hunt · CC BY 3.0' },
+    { k: ['مانشستر يونايتد'], f: 'Manchester United Old Trafford.jpg', alt: 'ملعب أولد ترافورد معقل مانشستر يونايتد', credit: 'Arne Müseler / arne-mueseler.com · CC BY-SA 3.0' },
+    { k: ['بايرن'], f: 'Allianz Arena, Munich.jpg', alt: 'ملعب أليانز أرينا معقل بايرن ميونخ', credit: 'Travelinho, travelinho.com · CC BY-SA' },
+    { k: ['الاتحاد'], f: 'Ittihad stadium, Saudi Arabia, Jeddah.jpg', alt: 'ملعب الاتحاد في جدة', credit: 'Alen Marošević · CC BY-SA' },
+    { k: ['منتخب مصر', 'الفراعنة'], f: 'Cairo stadium Egypt vs Senegal.jpg', alt: 'استاد القاهرة قبل مباراة منتخب مصر', credit: 'Crosskimo · CC BY-SA' },
     { k: ['ليفربول'], f: 'Liverpool anfield road stadium.jpg', alt: 'ملعب أنفيلد معقل ليفربول', credit: 'Arne Müseler / arne-mueseler.com · CC BY-SA 3.0' },
     { k: ['برشلونة', 'الكتالوني', 'كتالونيا'], f: 'Camp Nou (Joan Gamper 2019).jpg', alt: 'ملعب كامب نو معقل برشلونة', credit: 'Andrés Aburto · CC BY-SA' },
     { k: ['ريال مدريد', 'الريال'], f: 'Estadio Santiago Bernabéu - Real Madrid-Monaco.jpg', alt: 'ملعب سانتياجو برنابيو معقل ريال مدريد', credit: 'Badefa · CC0' },
-    { k: ['أرسنال'], f: 'London Emirates Stadium arsenal.jpg', alt: 'ملعب الإمارات معقل أرسنال', credit: 'Arne Müseler / arne-mueseler.com · CC BY-SA 3.0' },
+    { k: ['أرسنال', 'ارسنال'], f: 'London Emirates Stadium arsenal.jpg', alt: 'ملعب الإمارات معقل أرسنال', credit: 'Arne Müseler / arne-mueseler.com · CC BY-SA 3.0' },
     { k: ['الزمالك'], f: 'Zamalek SC supporters at Cairo International Stadium 2026.jpg', alt: 'جماهير الزمالك في استاد القاهرة', credit: 'عبدالرحمن مصطفى · CC0' },
-    { k: ['الأهلي'], f: 'Al Ahly Vs Sundowns 2020.jpg', alt: 'استاد القاهرة قبل مباراة الأهلي', credit: 'Crosskimo · CC BY-SA' }
+    { k: ['الأهلي', 'الاهلي', 'الأهلى'], f: 'Al Ahly Vs Sundowns 2020.jpg', alt: 'استاد القاهرة قبل مباراة الأهلي', credit: 'Crosskimo · CC BY-SA' }
   ];
   function photoFor(i) {
     var t = String(i.title || '') + ' ' + String(i.excerpt || '');
@@ -60,7 +69,17 @@
         if (t.indexOf(PHOTOS[n].k[m]) !== -1) return PHOTOS[n];
       }
     }
-    return null;
+    var GENERIC = {
+      egypt: [{ f: 'Cairo International Stadium 2019.jpg', alt: 'استاد القاهرة الدولي', credit: 'Crosskimo · Public domain' }, { f: 'Crowd in Cairo Stadium.jpg', alt: 'جماهير في استاد القاهرة', credit: 'Citadelite · CC BY-SA 3.0' }, { f: 'Well lit soccer stadium (Unsplash).jpg', alt: 'ملعب كرة قدم مضاء ليلًا وسط الجماهير', credit: 'Mario Klassen · CC0' }],
+      arab: [{ f: 'Cairo International Stadium 2019.jpg', alt: 'استاد القاهرة الدولي', credit: 'Crosskimo · Public domain' }, { f: 'Crowd in Cairo Stadium.jpg', alt: 'جماهير في استاد القاهرة', credit: 'Citadelite · CC BY-SA 3.0' }, { f: 'Well lit soccer stadium (Unsplash).jpg', alt: 'ملعب كرة قدم مضاء ليلًا وسط الجماهير', credit: 'Mario Klassen · CC0' }],
+      africa: [{ f: 'Crowd in Cairo Stadium.jpg', alt: 'جماهير في استاد القاهرة', credit: 'Citadelite · CC BY-SA 3.0' }, { f: 'Cairo International Stadium 2019.jpg', alt: 'استاد القاهرة الدولي', credit: 'Crosskimo · Public domain' }, { f: 'Well lit soccer stadium (Unsplash).jpg', alt: 'ملعب كرة قدم مضاء ليلًا وسط الجماهير', credit: 'Mario Klassen · CC0' }],
+      saudi: [{ f: 'Well lit soccer stadium (Unsplash).jpg', alt: 'ملعب كرة قدم مضاء ليلًا وسط الجماهير', credit: 'Mario Klassen · CC0' }, { f: 'Incheon Soccer Stadium 2.JPG', alt: 'ملعب كرة قدم', credit: 'Waka77 · CC0' }, { f: 'Cairo International Stadium 2019.jpg', alt: 'استاد القاهرة الدولي', credit: 'Crosskimo · Public domain' }],
+      europe: [{ f: 'Well lit soccer stadium (Unsplash).jpg', alt: 'ملعب كرة قدم مضاء ليلًا وسط الجماهير', credit: 'Mario Klassen · CC0' }, { f: 'Incheon Soccer Stadium 2.JPG', alt: 'ملعب كرة قدم', credit: 'Waka77 · CC0' }]
+    };
+    var pool = GENERIC[i.category] || GENERIC.europe;
+    var seed = 0, key = String(i.id || i.title || '');
+    for (var c = 0; c < key.length; c++) seed = (seed * 31 + key.charCodeAt(c)) >>> 0;
+    return pool[seed % pool.length];
   }
   function photoSrc(p, w) {
     return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(p.f) + '?width=' + w;

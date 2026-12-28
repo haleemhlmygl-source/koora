@@ -120,4 +120,4 @@
 (function(){if(window.__gzPlusLoading)return;window.__gzPlusLoading=true;var s=document.createElement('script');var cur=document.currentScript&&document.currentScript.src;s.src=cur?cur.replace(/extras\.js(\?.*)?$/,'assets/gz-plus.js?v=20261228e'):'assets/gz-plus.js';s.defer=true;document.head.appendChild(s)})();
 
 /* GoalZone: ترتيب الأخبار */
-(function(){if(window.__gzNewsOrderLoading)return;window.__gzNewsOrderLoading=true;var s=document.createElement('script');var cur=document.currentScript&&document.currentScript.src;s.src=cur?cur.replace(/extras\.js(\?.*)?$/,'assets/news-order.js?v=20261228h'):'assets/news-order.js?v=20261228h';s.defer=true;document.head.appendChild(s)})();
+(function(){if(window.__gzNewsOrderLoading)return;window.__gzNewsOrderLoading=true;var s=document.createElement('script');var cur=document.currentScript&&document.currentScript.src;s.src=cur?cur.replace(/extras\.js(\?.*)?$/,'assets/news-order.js?v=20261228i'):'assets/news-order.js?v=20261228i';s.defer=true;document.head.appendChild(s)})();

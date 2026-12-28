@@ -446,3 +446,11 @@ body .gz-quick a,body .gz-quick button{scroll-snap-align:start;flex:none;}
   .gz-order-sec{margin:.8rem 0}
   .gz-order-sec>h3{margin-bottom:.35rem}
 }
+
+/* ===== v8 photos inside articles + compact credit 2026-12-28 ===== */
+.gz-order-credit{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.6rem;line-height:1.3;margin-top:.15rem}
+@media(max-width:760px){
+  .gz-order-card{padding:.45rem 0 0}
+  .gz-order-card strong{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+  .gz-order-ex{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+}
