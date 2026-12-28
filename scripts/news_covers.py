@@ -122,22 +122,11 @@ def render_cover(title, category):
     bw = dr.textlength("GoalZone", font=_font("DejaVuSans-Bold.ttf", 38))
     dr.text((106 + bw + 16, 84), "نبض الملاعب", font=_font("NotoSansArabic-Bold.ttf", 32),
             fill=(205, 219, 240), anchor="lm", direction="rtl", language="ar")
-    size = 66
-    while size > 38:
-        tf = _font("NotoSansArabic-ExtraBold.ttf", size)
-        lines = _wrap(dr, title, tf, W - 240)
-        if len(lines) <= 3:
-            break
-        size -= 6
-    lh = int(size * 1.55)
-    y = (H - lh * len(lines)) // 2 + 36
-    for ln in lines:
-        dr.text((W - 68, y + 3), ln, font=tf, fill=(0, 0, 0, 140),
-                anchor="rm", direction="rtl", language="ar")
-        dr.text((W - 70, y), ln, font=tf, fill=(255, 255, 255),
-                anchor="rm", direction="rtl", language="ar")
-        y += lh
-    dr.rounded_rectangle([W - 270, y + 8, W - 70, y + 19], radius=6, fill=acc)
+    # غلاف بصري بلا عنوان: العنوان يظهر مرة واحدة تحت الصورة في البطاقة
+    img = _ball(img, W // 2, 330, 170, 60)
+    dr = ImageDraw.Draw(img, "RGBA")
+    dr.ellipse([W // 2 - 260, 110, W // 2 + 260, 550], outline=acc + (120,), width=4)
+    dr.rounded_rectangle([W // 2 - 90, 548, W // 2 + 90, 560], radius=6, fill=acc)
     dr.text((W - 70, H - 50), "nabdkoora.pages.dev",
             font=_font("DejaVuSans-Bold.ttf", 26), fill=(175, 193, 220), anchor="rm")
     dr.text((70, H - 50), "أخبار ونتائج كرة القدم أولًا بأول",
@@ -165,7 +154,7 @@ def ensure_covers(items):
         if not slug or not item.get("title"):
             continue
         digest = hashlib.sha1(
-            f"{item.get('category')}|{item.get('title')}".encode("utf-8")).hexdigest()
+            f"v3-notitle|{item.get('category')}|{item.get('title')}".encode("utf-8")).hexdigest()
         wanted[slug] = digest
         item["cover"] = f"covers/{slug}.jpg"
         path = COVERS / f"{slug}.jpg"
