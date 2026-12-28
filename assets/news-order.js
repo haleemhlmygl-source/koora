@@ -80,7 +80,7 @@
           var f = r.document.fields || {}, v = function (k) { var x = f[k] || {}; return x.stringValue || x.timestampValue || ''; };
           return { id: 'manual-' + r.document.name.split('/').pop(), manual: true,
             manualId: r.document.name.split('/').pop(), title: v('title'),
-            excerpt: String(v('body') || '').slice(0, 160), category: v('category') || 'arab',
+            excerpt: String(v('body') || '').slice(0, 110), category: v('category') || 'arab',
             publishedAt: v('publishAt'), imageData: v('imageData') };
         }).filter(function (i) { return i.title && new Date(i.publishedAt).getTime() <= now; });
       }).catch(function () { return []; });
@@ -125,8 +125,8 @@
       var lead = take(real, 1);
       var latest = take(real, 4);
       var html = '';
+      if (lead.length) html += '<div class="gz-order-sec gz-lead-sec"><div class="gz-order-grid">' + card(lead[0], '', true) + '</div></div>';
       if (manual.length) html += '<div class="gz-order-sec"><h3>من تحرير الموقع</h3><div class="gz-order-grid">' + manual.map(function (i) { return card(i, ''); }).join('') + '</div></div>';
-      if (lead.length) html += '<div class="gz-order-sec"><h3>الخبر الرئيسي</h3><div class="gz-order-grid">' + card(lead[0], '', true) + '</div></div>';
       if (latest.length) html += '<div class="gz-order-sec"><h3>آخر الأخبار</h3><div class="gz-order-grid">' + latest.map(function (i) { return card(i, ''); }).join('') + '</div></div>';
       [['egypt', 'أخبار مصر'], ['saudi', 'أخبار السعودية'], ['arab', 'أخبار عربية'], ['europe', 'أخبار أوروبا']].forEach(function (c) {
         var list = take(real.filter(function (i) { return i.category === c[0]; }), 2);

@@ -349,7 +349,7 @@
   #pushSubscribeBtn{background:linear-gradient(145deg,var(--accent),#12c98a);border:none;color:var(--accent-ink);font-weight:900;font-size:.85rem;padding:10px 18px;border-radius:999px;cursor:pointer;white-space:nowrap;}
   #pushSubscribeBtn.push-on{opacity:.75;cursor:default;}
 </style>
-<link rel="stylesheet" href="assets/gz-paper.css?v=20261228b">
+<link rel="stylesheet" href="assets/gz-paper.css?v=20261228c">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6129201920835565" crossorigin="anonymous"></script>
 <meta name="google-adsense-account" content="ca-pub-6129201920835565">
 </head>
@@ -457,11 +457,8 @@
 
 
 <nav class="tabbar">
-  <a href="#/following" class="tab-link" data-route="following" aria-label="فرقي المفضلة"><i class="fa-solid fa-star"></i><span class="tab-label">المفضلة</span></a>
   <a href="#/standings/PD" class="tab-link" data-route="standings"><i class="fa-solid fa-ranking-star"></i><span class="tab-label">الترتيب</span></a>
-  <a href="#/players/PD" class="tab-link" data-route="players"><i class="fa-solid fa-user"></i><span class="tab-label">لاعبون</span></a>
-  <a href="live.html" class="tab-link"><i class="fa-solid fa-tv"></i><span class="tab-label">منصات رسمية</span></a>
-  <a href="videos.html" class="tab-link" data-route="videos"><i class="fa-solid fa-circle-play"></i><span class="tab-label">فيديوهات</span></a>
+  <a href="videos.html" class="tab-link" data-route="videos"><i class="fa-solid fa-circle-play"></i><span class="tab-label">فيديو</span></a>
   <a href="news/index.html" class="tab-link" data-route="news"><i class="fa-solid fa-newspaper"></i><span class="tab-label">الأخبار</span></a>
   <a href="#/matches" class="tab-link" data-route="matches"><i class="fa-solid fa-futbol"></i><span class="tab-label">المباريات</span></a>
   <a href="#/" class="tab-link" data-route="home"><i class="fa-solid fa-house"></i><span class="tab-label">الرئيسية</span></a>
@@ -838,7 +835,7 @@ async function renderHome(){
       <div class="gz-main-col">
     <div class="panel">
       <div class="panel-head">
-        <h2>آخر الأخبار</h2>
+        <h2>أخبار اليوم</h2>
         <a href="news/index.html" class="view-all">عرض الكل ←</a>
       </div>
       <div id="homeNews"><div class="empty"><i class="fa-solid fa-circle-notch fa-spin"></i> جاري تحميل الأخبار</div></div>
@@ -1038,13 +1035,15 @@ async function loadFeaturedAndTicker(){
     if(meta) meta.innerHTML = `<b>${esc(fmtDateAr(new Date().toISOString()))}</b> · بتوقيت الرياض · آخر تحديث للمباريات: ${esc(fmtDateTimeAr(new Date().toISOString()))}`;
     const rest = matches.filter(m=>m!==featured);
     const tbox = document.getElementById('tickerBox');
-    tbox.innerHTML = rest.length ? rest.map(m=>`
+    const groups = {};
+    rest.forEach(m=>{ const k=compName(m); (groups[k]=groups[k]||[]).push(m); });
+    tbox.innerHTML = rest.length ? Object.entries(groups).map(([comp,list])=>`
+      <div class="tick-comp-head">${esc(comp)}</div>` + list.map(m=>`
       <div class="tick-card" onclick="location.hash='#/team/${m.homeTeam.id}'">
-        <div class="tick-comp">${esc(compName(m))} · ${esc(statusMap[m.status]||'')}</div>
-        <div class="tick-row"><span>${esc(teamName(m.homeTeam))}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[0] : '-'}</span></div>
-        <div class="tick-row"><span>${esc(teamName(m.awayTeam))}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[1] : '-'}</span></div>
-      </div>
-    `).join('') : `<div class="empty" style="width:100%"><i class="fa-solid fa-mug-hot"></i> لا توجد مباريات إضافية اليوم</div>`;
+        <div class="tick-row"><span class="tick-team"><img src="${esc(m.homeTeam.crest||'')}" alt="" loading="lazy" onerror="this.remove()">${esc(teamName(m.homeTeam))}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[0] : ''}</span></div>
+        <div class="tick-row"><span class="tick-team"><img src="${esc(m.awayTeam.crest||'')}" alt="" loading="lazy" onerror="this.remove()">${esc(teamName(m.awayTeam))}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[1] : ''}</span></div>
+        <div class="tick-meta"><span class="tick-time">🕐 ${esc(matchTime(m))} الرياض</span><span>${esc(statusMap[m.status]||'')}</span></div>
+      </div>`).join('')).join('') : `<div class="empty" style="width:100%"><i class="fa-solid fa-mug-hot"></i> لا توجد مباريات إضافية اليوم</div>`;
   }catch(e){
     console.error(e);
     if(box && !box.dataset.loaded)
@@ -1069,13 +1068,13 @@ async function loadStandingsPreview(code){
 }
 
 function standingsTableHtml(table){
-  return `<div class="table-wrap"><table><thead><tr><th>#</th><th>الفريق</th><th class="c">لعب</th><th class="c">فوز</th><th class="c">تعادل</th><th class="c">خسارة</th><th class="c">له</th><th class="c">عليه</th><th class="c">فرق</th><th class="c">نقاط</th></tr></thead><tbody>
+  return `<div class="table-wrap"><table><thead><tr><th>#</th><th>الفريق</th><th class="c">لعب</th><th class="c col-extra">فوز</th><th class="c col-extra">تعادل</th><th class="c col-extra">خسارة</th><th class="c col-extra">له</th><th class="c col-extra">عليه</th><th class="c col-extra">فرق</th><th class="c">نقاط</th></tr></thead><tbody>
     ${table.map(row=>`
       <tr class="clickable" onclick="location.hash='#/team/${row.team.id}'">
         <td><span class="pos ${row.position<=4?'qualify':(row.position>table.length-3?'relegation':'')}">${row.position}</span></td>
         <td><div class="team-cell"><img src="${esc(row.team.crest||'')}" onerror="this.style.visibility='hidden'">${esc(teamName(row.team))}${favStarHtml(row.team)}</div></td>
-        <td class="c">${row.playedGames}</td><td class="c">${row.won ?? '-'}</td><td class="c">${row.draw ?? '-'}</td><td class="c">${row.lost ?? '-'}</td>
-        <td class="c">${row.goalsFor ?? '-'}</td><td class="c">${row.goalsAgainst ?? '-'}</td><td class="c">${row.goalDifference}</td><td class="c pts">${row.points}</td>
+        <td class="c">${row.playedGames}</td><td class="c col-extra">${row.won ?? '-'}</td><td class="c col-extra">${row.draw ?? '-'}</td><td class="c col-extra">${row.lost ?? '-'}</td>
+        <td class="c col-extra">${row.goalsFor ?? '-'}</td><td class="c col-extra">${row.goalsAgainst ?? '-'}</td><td class="c col-extra">${row.goalDifference}</td><td class="c pts">${row.points}</td>
       </tr>`).join('')}
   </tbody></table></div>`;
 }
