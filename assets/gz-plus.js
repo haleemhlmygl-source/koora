@@ -6,6 +6,7 @@ function norm(s){return String(s||'').toLowerCase().replace(/[إأآ]/g,'ا').re
 var css=document.createElement('style');css.textContent=
 '.gz-quick{display:flex;gap:.45rem;overflow-x:auto;padding:.55rem .8rem;background:rgba(10,18,32,.96);border-bottom:1px solid rgba(148,175,220,.18);position:sticky;top:0;z-index:65;scrollbar-width:none}'+
 '.gz-quick a,.gz-quick button{flex:none;border:1px solid rgba(46,230,107,.35);background:#12233d;color:#eef3ff;border-radius:999px;padding:.38rem .8rem;font:800 .82rem Cairo,system-ui;text-decoration:none;cursor:pointer}'+
+'@media(max-width:760px){.gz-quick{display:none!important}}'+
 'html[data-theme="light"] .gz-quick{background:#fff}html[data-theme="light"] .gz-quick a,html[data-theme="light"] .gz-quick button{background:#e9f7ee;color:#102018}'+
 'html[data-theme="light"] body{background:#f4f7f5!important;color:#142019!important}'+
 '.gz-modal{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:120;display:none;padding:4vh 1rem}.gz-modal.open{display:block}'+

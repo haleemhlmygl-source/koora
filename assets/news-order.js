@@ -31,7 +31,7 @@
     return { real: sorted.filter(function (i) { return !isAuto(i); }), auto: sorted.filter(isAuto) };
   }
   function fmt(iso) {
-    try { return new Date(iso).toLocaleString('ar-EG', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Riyadh' }) + ' بتوقيت الرياض'; }
+    try { return new Date(iso).toLocaleString('ar-EG', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Riyadh' }); }
     catch (e) { return ''; }
   }
   function href(i, prefix) { return i.manual ? prefix + 'manual/?id=' + encodeURIComponent(i.manualId) : prefix + 'news/' + encodeURIComponent(i.id) + '/'; }
@@ -125,8 +125,8 @@
       var lead = take(real, 1);
       var latest = take(real, 4);
       var html = '';
-      if (lead.length) html += '<div class="gz-order-sec gz-lead-sec"><div class="gz-order-grid">' + card(lead[0], '', true) + '</div></div>';
       if (manual.length) html += '<div class="gz-order-sec"><h3>من تحرير الموقع</h3><div class="gz-order-grid">' + manual.map(function (i) { return card(i, ''); }).join('') + '</div></div>';
+      if (lead.length) html += '<div class="gz-order-sec gz-lead-sec"><div class="gz-order-grid">' + card(lead[0], '', true) + '</div></div>';
       if (latest.length) html += '<div class="gz-order-sec"><h3>آخر الأخبار</h3><div class="gz-order-grid">' + latest.map(function (i) { return card(i, ''); }).join('') + '</div></div>';
       [['egypt', 'أخبار مصر'], ['saudi', 'أخبار السعودية'], ['arab', 'أخبار عربية'], ['europe', 'أخبار أوروبا']].forEach(function (c) {
         var list = take(real.filter(function (i) { return i.category === c[0]; }), 2);
