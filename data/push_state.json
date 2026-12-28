@@ -281,6 +281,7 @@
  },
  "news_ids": [
   "10-ayam-ghyrt-kl-shy-hl-eef81e",
+  "11-nadya-jzaerya-qaema-alhzr-balmyrkatw-15bb2b",
   "14-mlywn-ywrw-tda-brshlwna-maark-906e47",
   "aatthar-alahly-hl-ytm-nql-alswbr-0cfa12",
   "afryqya-2026-lqb-alkan-ybhth-btl-ec0ff5",
@@ -309,6 +310,7 @@
   "bsbb-hsabat-artyta-njm-arsnal-mnfth-17e65c",
   "bsbb-sharh-anfaal-swbwslay-njm-lyfrbwl-c6dbfd",
   "bwtshytynw-sayd-lajl-rashfwrd-wtylymans-yokd-b550f4",
+  "dam-qwy-lryal-mdryd-mwrynyw-yhsl-fd860b",
   "fixtures-arab-2026-12-26",
   "fixtures-arab-2026-12-27",
   "fixtures-arab-2026-12-28",
@@ -326,6 +328,7 @@
   "ialamy-sawdy-yhthr-altaawn-imam-aashwr-699501",
   "kwman-mhtrf-jdyd-yatnq-alislam-dwry-40666f",
   "la-mkan-lladwa-almbkra-mwrynyw-yrsm-b4d587",
+  "la-mysy-wla-alfaryz-jmahyr-brshlwna-fd328f",
   "lambard-yatrf-balhqyqa-almra-wnjm-tshylsy-b1baa9",
   "lhja-flyk-tghyrt-njm-brshlwna-yrbh-d4ccf7",
   "lyla-alarqam-alqyasya-tthwl-kabws-matha-876e5d",
@@ -346,7 +349,6 @@
   "results-europe-2026-12-27",
   "rghm-alantsar-bwtshytynw-yhthr-laaby-manshstr-1bb9c0",
   "rghm-fshlh-mlahqa-brshlwna-mwrynyw-yrwd-7e1342",
-  "saaat-falnsya-qryb-jda-dm-njm-8fa200",
   "shwbyr-alahla-yqwl-inh-ln-yaaqb-4cf804",
   "shwbyr-hsm-msyr-bqrar-wbn-jdyda-43f846",
   "standings-bl1-2026-12-26",
@@ -365,6 +367,7 @@
   "tshaby-alwnsw-ythyr-alqlq-bshan-jwaw-74b21b",
   "twtnham-ybhth-jnah-jdyd-wmrmwsh-mhb-75ebc3",
   "waqaa-molma-alwnsw-ytwy-sfha-khlafh-f96807",
+  "wst-mkhawf-altmrd-jmahyr-ryal-mdryd-ffee5e",
   "ynayr-mzdhm-lbrshlwna-w3-jbhat-tntzrh-59d889"
  ],
  "sent": [
@@ -452,7 +455,8 @@
   "2026-12-28T00:32:47.247923+03:00",
   "2026-12-28T02:34:53.624919+03:00",
   "2026-12-28T02:34:53.624919+03:00",
-  "2026-12-28T07:32:10.384761+03:00"
+  "2026-12-28T07:32:10.384761+03:00",
+  "2026-12-28T11:00:31.083399+03:00"
  ],
  "test_nonce": "test-2026-12-22-night2"
 }
