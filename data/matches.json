@@ -1,14 +1,10 @@
 {
- "generatedAt": "2026-12-28T20:30:01.135575+03:00",
+ "generatedAt": "2026-12-28T21:54:55.409136+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-28T20:30:01.135575+03:00",
+  "savedAt": "2026-12-28T21:54:55.409136+03:00",
   "leagues": {
-   "JOR": {
-    "round": 13,
-    "season": "2026-2027"
-   },
    "SAU": {
     "round": 17,
     "season": "2026-2027"
@@ -31,6 +27,10 @@
    },
    "IRQ": {
     "round": 19,
+    "season": "2026-2027"
+   },
+   "JOR": {
+    "round": 13,
     "season": "2026-2027"
    }
   }
@@ -468,7 +468,7 @@
   {
    "id": "x1612325",
    "utcDate": "2026-12-28T18:00:00+00:00",
-   "status": "TIMED",
+   "status": "PAUSED",
    "statusDetail": null,
    "competition": {
     "code": "EGY",
@@ -492,8 +492,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "source": "thesportsdb"
@@ -501,7 +501,7 @@
   {
    "id": "x1612327",
    "utcDate": "2026-12-28T18:00:00+00:00",
-   "status": "TIMED",
+   "status": "PAUSED",
    "statusDetail": null,
    "competition": {
     "code": "EGY",
@@ -525,8 +525,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "source": "thesportsdb"
@@ -1126,39 +1126,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1649650",
-   "utcDate": "2026-12-30T16:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "JOR",
-    "name": "الدوري الأردني للمحترفين",
-    "leagueId": 387
-   },
-   "category": "arab",
-   "round": "الجولة 13",
-   "venue": "Amman International Stadium",
-   "homeTeam": {
-    "id": "s139529",
-    "name": "Al-Faisaly Amman",
-    "shortName": "Al-Faisaly Amman",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/ja0udy1753205043.png"
-   },
-   "awayTeam": {
-    "id": "s141302",
-    "name": "Al-Salt",
-    "shortName": "Al-Salt",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5808ya1618585977.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1657490",
    "utcDate": "2026-12-30T16:00:00+00:00",
    "status": "TIMED",
@@ -1248,6 +1215,39 @@
     "name": "Erbil",
     "shortName": "Erbil",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1649650",
+   "utcDate": "2026-12-30T16:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "JOR",
+    "name": "الدوري الأردني للمحترفين",
+    "leagueId": 387
+   },
+   "category": "arab",
+   "round": "الجولة 13",
+   "venue": "Amman International Stadium",
+   "homeTeam": {
+    "id": "s139529",
+    "name": "Al-Faisaly Amman",
+    "shortName": "Al-Faisaly Amman",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/ja0udy1753205043.png"
+   },
+   "awayTeam": {
+    "id": "s141302",
+    "name": "Al-Salt",
+    "shortName": "Al-Salt",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5808ya1618585977.png"
    },
    "score": {
     "fullTime": {
