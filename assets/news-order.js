@@ -35,12 +35,48 @@
     catch (e) { return ''; }
   }
   function href(i, prefix) { return i.manual ? prefix + 'manual/?id=' + encodeURIComponent(i.manualId) : prefix + 'news/' + encodeURIComponent(i.id) + '/'; }
+  /* صور حقيقية مرخصة مجانًا من Wikimedia Commons (استخدام تجاري مسموح
+     مع نسبة المصور والرخصة). لا تظهر صورة لاعب إلا على خبر يذكره،
+     وعند غياب صورة مناسبة يبقى الغلاف المصمم. */
+  var PHOTOS = [
+    { k: ['محمد صلاح'], f: 'Mohamed Salah Argentina v Egypt 7 July 2026-152.jpg', alt: 'محمد صلاح مع منتخب مصر', credit: 'Bryan Berlin / WikiPortraits · CC BY-SA 4.0' },
+    { k: ['رونالدو'], f: 'Cristiano Ronaldo with Al Nassr, 19 September 2023 - 20.jpg', alt: 'كريستيانو رونالدو مع النصر', credit: 'Mehdi Marizad / Fars Media Corporation · CC BY 4.0' },
+    { k: ['ميسي'], f: 'Lionel-Messi-Argentina-2022-FIFA-World-Cup.jpg', alt: 'ليونيل ميسي مع الأرجنتين', credit: 'Hossein Zohrevand / Tasnim · CC BY 4.0' },
+    { k: ['مبابي'], f: "Kylian Mbappe at Real Madrid's game versus Juventus Turin on 22 October 2025 (3).jpeg", alt: 'كيليان مبابي مع ريال مدريد', credit: 'SdHb · CC BY-SA 4.0' },
+    { k: ['هالاند'], f: '2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2616.jpg', alt: 'إرلينج هالاند مع مانشستر سيتي', credit: 'Steffen Prößdorf · CC BY-SA 4.0' },
+    { k: ['يامال'], f: 'Lamine Yamal Argentina v Spain 19 July 2026-214.jpg', alt: 'لامين يامال', credit: 'Bryan Berlin / WikiPortraits · CC BY-SA 4.0' },
+    { k: ['فينيسيوس'], f: 'Vinicius Junior Brazil V Morocco 13 June 2026-94.jpg', alt: 'فينيسيوس جونيور', credit: 'Bryan Berlin / WikiPortraits · CC BY-SA 4.0' },
+    { k: ['ليفربول'], f: 'Liverpool anfield road stadium.jpg', alt: 'ملعب أنفيلد معقل ليفربول', credit: 'Arne Müseler / arne-mueseler.com · CC BY-SA 3.0' },
+    { k: ['برشلونة', 'الكتالوني', 'كتالونيا'], f: 'Camp Nou (Joan Gamper 2019).jpg', alt: 'ملعب كامب نو معقل برشلونة', credit: 'Andrés Aburto · CC BY-SA' },
+    { k: ['ريال مدريد', 'الريال'], f: 'Estadio Santiago Bernabéu - Real Madrid-Monaco.jpg', alt: 'ملعب سانتياجو برنابيو معقل ريال مدريد', credit: 'Badefa · CC0' },
+    { k: ['أرسنال'], f: 'London Emirates Stadium arsenal.jpg', alt: 'ملعب الإمارات معقل أرسنال', credit: 'Arne Müseler / arne-mueseler.com · CC BY-SA 3.0' },
+    { k: ['الزمالك'], f: 'Zamalek SC supporters at Cairo International Stadium 2026.jpg', alt: 'جماهير الزمالك في استاد القاهرة', credit: 'عبدالرحمن مصطفى · CC0' },
+    { k: ['الأهلي'], f: 'Al Ahly Vs Sundowns 2020.jpg', alt: 'استاد القاهرة قبل مباراة الأهلي', credit: 'Crosskimo · CC BY-SA' }
+  ];
+  function photoFor(i) {
+    var t = String(i.title || '') + ' ' + String(i.excerpt || '');
+    for (var n = 0; n < PHOTOS.length; n++) {
+      for (var m = 0; m < PHOTOS[n].k.length; m++) {
+        if (t.indexOf(PHOTOS[n].k[m]) !== -1) return PHOTOS[n];
+      }
+    }
+    return null;
+  }
+  function photoSrc(p, w) {
+    return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(p.f) + '?width=' + w;
+  }
   function card(i, prefix, lead) {
-    return '<a class="gz-order-card' + (lead ? ' gz-order-lead' : '') + '" href="' + href(i, prefix) + '">' +
-      ((i.manual && i.imageData) ? '<img src="' + esc(i.imageData) + '" alt="' + esc(i.title) + '" loading="lazy" onerror="this.remove()">' : i.manual ? '' : '<img src="' + prefix + 'covers/' + esc(i.id) + '.jpg" alt="' + esc(i.title) + '" width="1200" height="630" loading="lazy" onerror="this.remove()">') +
+    var ph = i.manual ? null : photoFor(i);
+    var img = (i.manual && i.imageData)
+      ? '<img src="' + esc(i.imageData) + '" alt="' + esc(i.title) + '" loading="lazy" onerror="this.remove()">'
+      : i.manual ? ''
+      : ph ? '<img src="' + esc(photoSrc(ph, lead ? 960 : 400)) + '" alt="' + esc(ph.alt) + '" loading="lazy" onerror="this.remove()">'
+      : '<img src="' + prefix + 'covers/' + esc(i.id) + '.jpg" alt="' + esc(i.title) + '" width="1200" height="630" loading="lazy" onerror="this.remove()">';
+    return '<a class="gz-order-card' + (lead ? ' gz-order-lead' : '') + '" href="' + href(i, prefix) + '">' + img +
       '<span class="gz-order-meta">' + esc(CATS[i.category] || '') + ' · ' + esc(fmt(i.publishedAt)) + '</span>' +
       '<strong>' + esc(i.title) + '</strong>' +
-      (i.excerpt ? '<span class="gz-order-ex">' + esc(i.excerpt) + '</span>' : '') + '</a>';
+      (i.excerpt ? '<span class="gz-order-ex">' + esc(i.excerpt) + '</span>' : '') +
+      (ph ? '<span class="gz-order-credit">📷 ' + esc(ph.credit) + ' · Wikimedia Commons</span>' : '') + '</a>';
   }
   function autoRow(i, prefix) {
     return '<a class="gz-order-auto" href="' + href(i, prefix) + '"><span>مواعيد ونتائج</span>' + esc(i.title) + '</a>';
@@ -57,7 +93,8 @@
     '.gz-order-ex{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.82rem;line-height:1.65;color:var(--text-dim,#9fb3c8);margin-top:.25rem}' +
     '.gz-order-auto{display:block;padding:.55rem .2rem;border-bottom:1px solid rgba(148,175,220,.15);text-decoration:none;color:inherit;font-weight:700;line-height:1.7}' +
     '.gz-order-auto span{display:inline-block;background:rgba(245,182,13,.16);color:#f5b60d;font-size:.66rem;font-weight:900;padding:2px 9px;border-radius:999px;margin-inline-end:6px}' +
-    '.gz-order-note{font-size:.78rem;color:var(--text-dim,#9fb3c8);line-height:1.9}';
+    '.gz-order-note{font-size:.78rem;color:var(--text-dim,#9fb3c8);line-height:1.9}' +
+    '.gz-order-credit{display:block;font-size:.62rem;color:var(--text-dim,#9fb3c8);margin-top:.3rem;direction:ltr;text-align:end}';
   document.head.appendChild(css);
 
   var cache = null;
