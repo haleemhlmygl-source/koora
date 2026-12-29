@@ -4,7 +4,7 @@
 <loc>https://nabdkoora.pages.dev/news/results-egypt-2026-12-28/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T09:30:24.887780+03:00</news:publication_date>
+<news:publication_date>2026-12-29T11:30:25.200717+03:00</news:publication_date>
 <news:title>نتائج مباريات مصر أمس الاثنين 28 ديسمبر 2026: 4 مباراة و5 هدفًا</news:title>
 </news:news>
 </url>
@@ -12,7 +12,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2026-12-29/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T09:30:24.887780+03:00</news:publication_date>
+<news:publication_date>2026-12-29T11:30:25.200717+03:00</news:publication_date>
 <news:title>مواعيد مباريات الكرة العربية اليوم بتوقيت الرياض: Sharjah ضد Al Nasr وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -20,7 +20,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-egypt-2026-12-29/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T09:30:24.887780+03:00</news:publication_date>
+<news:publication_date>2026-12-29T11:30:25.200717+03:00</news:publication_date>
 <news:title>مواعيد مباريات مصر اليوم بتوقيت الرياض: طلائع الجيش ضد سيراميكا كليوباترا وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -28,8 +28,72 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-29/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T09:30:24.887780+03:00</news:publication_date>
+<news:publication_date>2026-12-29T11:30:25.200717+03:00</news:publication_date>
 <news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Wrexham ضد Blackburn وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-29/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-29T11:30:25.200717+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 4 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-sa-2026-12-29/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-29T11:30:25.200717+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-bl1-2026-12-29/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-29T11:30:25.200717+03:00</news:publication_date>
+<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/alahly-walathad-ytardan-hdfa-wahda-almyrkatw-803ff5/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-29T11:23:09+03:00</news:publication_date>
+<news:title>الأهلي والاتحاد يطاردان هدفًا واحدًا في الميركاتو الشتوي</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/njm-alryal-alsabq-arsnal-mthaly-lfynysyws-ae9c67/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-29T10:53:42+03:00</news:publication_date>
+<news:title>نجم الريال السابق: آرسنال مثالي لفينيسيوس.. وسعر الاتفاق لن يبلغ 100 مليون يورو</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/lqd-mrrha-ilyh-mdafa-alsnghal-ythyr-293668/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-29T10:49:33+03:00</news:publication_date>
+<news:title>&quot;لقد مررها إليه&quot;، مدافع السنغال يثير شبهة التواطؤ بين إبراهيم دياز وميندي</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/njm-ryal-mdryd-ywarb-bab-alrhyl-6603f8/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-29T10:35:25+03:00</news:publication_date>
+<news:title>نجم ريال مدريد يوارب باب الرحيل.. ويراهن على علاقته بمورينيو</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/tghyr-nzra-flyk-wdwr-tktyky-msthdth-1919ad/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-29T10:32:02+03:00</news:publication_date>
+<news:title>تغيّر نظرة فليك ودور تكتيكي مستحدث.. 4 عوامل تُبقي بالدي في صفوف برشلونة</news:title>
 </news:news>
 </url>
 <url>
@@ -49,27 +113,11 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-29/</loc>
+<loc>https://nabdkoora.pages.dev/news/qrar-hkwmy-yshal-azma-twns-mhdda-fb068b/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T09:30:24.887780+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 4 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-sa-2026-12-29/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T07:30:37.879383+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-bl1-2026-12-29/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T07:30:37.879383+03:00</news:publication_date>
-<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
+<news:publication_date>2026-12-29T07:00:23+03:00</news:publication_date>
+<news:title>قرار حكومي يشعل أزمة.. تونس مهددة بالإبعاد عن مونديال كرة اليد 2027</news:title>
 </news:news>
 </url>
 <url>
@@ -654,54 +702,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-28T01:43:33+03:00</news:publication_date>
 <news:title>14 مليون يورو تضع برشلونة ضد 3 معارك قضائية</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/ana-akrh-nfsy-jlasnr-yda-nfsh-7076f2/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T01:38:30+03:00</news:publication_date>
-<news:title>&quot;أنا أكره نفسي&quot;، جلاسنر يضع نفسه في قفص الاتهام بعد السقوط ضد مانشستر يونايتد</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/nhaya-hqba-tarykhya-asbab-dfat-alhlal-d08104/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T01:26:58+03:00</news:publication_date>
-<news:title>نهاية حقبة تاريخية.. 4 أسباب دفعت الهلال للتخلي عن سالم الدوسري!</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/mwkwyna-yfth-alnar-waqa-almdrbyn-tjrba-5caf1c/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T01:22:43+03:00</news:publication_date>
-<news:title>موكوينا يفتح النار على واقع المدربين بعد تجربة الوداد.. ويثير الجدل بتصريح غير متوقع</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/mfajaa-thkymya-kbra-dyrby-alhlal-walnsr-1d88cf/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T00:48:20+03:00</news:publication_date>
-<news:title>مفاجأة تحكيمية كبرى قبل ديربي الهلال والنصر!</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/arsnal-yda-khta-srya-thsba-lfshl-f414f7/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T00:09:42+03:00</news:publication_date>
-<news:title>آرسنال يضع خطة سرية تحسبًا لفشل قدوم الزلزولي</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/njm-ryal-mdryd-ysad-altmrd-wytlb-bdebe7/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-27T23:50:20+03:00</news:publication_date>
-<news:title>نجم ريال مدريد يصعّد التمرد ويطلب اجتماعًا شخصيًا مع بيريز</news:title>
 </news:news>
 </url>
 </urlset>
