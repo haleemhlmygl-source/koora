@@ -1,7 +1,5 @@
 {
  "news_ids": [
-  "results-egypt-2026-12-22",
-  "live-2026-12-23",
   "fixtures-egypt-2026-12-23",
   "fixtures-saudi-2026-12-23",
   "standings-bl1-2026-12-23",
@@ -398,7 +396,10 @@
   "sawba-altnfs-walroya-hl-ylhq-khwan-987e89",
   "ialan-rsmy-ythwl-lkhdaa-ma-hqyqa-f1a5ff",
   "lm-yhrd-alanshab-athad-alkra-almsry-588516",
-  "lys-shlwtrbyk-ryal-mdryd-ysthdf-njm-f8e74f"
+  "lys-shlwtrbyk-ryal-mdryd-ysthdf-njm-f8e74f",
+  "results-arab-2026-12-29",
+  "athamat-blatr-hl-hdd-ryal-mdryd-3930e2",
+  "almrd-ydrb-lyfrbwl-bla-twqf-iyrawla-c896b2"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -507,7 +508,9 @@
   "Q-Fbm23a1Mo",
   "ywEVHo5dAQk",
   "INxKTvedeGo",
-  "GFIMka1CwnY"
+  "GFIMka1CwnY",
+  "41_-B6WYaxk",
+  "rsiV2R9HWS8"
  ],
  "match_ids": [
   "x1603051",
@@ -555,7 +558,12 @@
   "x1612327",
   "x1643050",
   "x1643054",
-  "x1649652"
+  "x1649652",
+  "x1612326",
+  "x1612328",
+  "x1628094",
+  "x1643048",
+  "x1649648"
  ],
  "fixtures_date": "2026-12-29",
  "welcomed": true,
