@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-29T21:30:19.405485+03:00",
+ "generatedAt": "2026-12-29T21:45:25.102357+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-29T21:30:19.405485+03:00",
+  "savedAt": "2026-12-29T21:45:25.102357+03:00",
   "leagues": {
    "SAU": {
     "round": 17,
@@ -525,7 +525,7 @@
    },
    "score": {
     "fullTime": {
-     "home": 1,
+     "home": 2,
      "away": 0
     }
    },
