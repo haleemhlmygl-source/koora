@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "balfydyw-wlyd-alfraj-yntqd-alathad-alsawdy-d2162a",
-  "bshrt-jzaey-wiaara-manshstr-syty-aatab-edcdab",
-  "results-europe-2026-12-22",
   "standings-pd-2026-12-23",
   "standings-pl-2026-12-23",
   "standings-sa-2026-12-23",
@@ -399,7 +396,10 @@
   "njm-tshylsy-yatthr-ljmahyrh-akhtat-andma-e5cdaa",
   "live-2026-12-29",
   "shbka-arbya-taln-bth-alswbr-altrky-3d47ef",
-  "dqaeq-tkfy-mrmwsh-yrd-dy-zyrby-a44810"
+  "dqaeq-tkfy-mrmwsh-yrd-dy-zyrby-a44810",
+  "results-europe-2026-12-29",
+  "fixtures-arab-2026-12-30",
+  "fixtures-europe-2026-12-30"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -568,7 +568,8 @@
   "x1649648",
   "x1611474",
   "x1612321",
-  "x1612323"
+  "x1612323",
+  "x1611471"
  ],
  "fixtures_date": "2026-12-29",
  "welcomed": true,
