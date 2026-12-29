@@ -1,18 +1,10 @@
 {
- "generatedAt": "2026-12-29T15:31:50.823793+03:00",
+ "generatedAt": "2026-12-29T17:30:51.343765+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-29T15:31:50.823793+03:00",
+  "savedAt": "2026-12-29T17:30:51.343765+03:00",
   "leagues": {
-   "EGY": {
-    "round": 13,
-    "season": "2026-2027"
-   },
-   "UAE": {
-    "round": 7,
-    "season": "2026-2027"
-   },
    "ALG": {
     "round": 12,
     "season": "2026-2027"
@@ -31,6 +23,14 @@
    },
    "SAU": {
     "round": 17,
+    "season": "2026-2027"
+   },
+   "EGY": {
+    "round": 13,
+    "season": "2026-2027"
+   },
+   "UAE": {
+    "round": 7,
     "season": "2026-2027"
    }
   }
@@ -237,7 +237,7 @@
   {
    "id": "x1643050",
    "utcDate": "2026-12-29T12:55:00+00:00",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "statusDetail": null,
    "competition": {
     "code": "UAE",
@@ -261,8 +261,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 1
     }
    },
    "source": "thesportsdb"
@@ -270,7 +270,7 @@
   {
    "id": "x1643054",
    "utcDate": "2026-12-29T12:55:00+00:00",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "statusDetail": null,
    "competition": {
     "code": "UAE",
@@ -294,8 +294,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 4,
+     "away": 0
     }
    },
    "source": "thesportsdb"
@@ -303,7 +303,7 @@
   {
    "id": "x1649652",
    "utcDate": "2026-12-29T13:00:00+00:00",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "statusDetail": null,
    "competition": {
     "code": "JOR",
@@ -324,6 +324,39 @@
     "name": "Al-Hussein Irbid",
     "shortName": "Al-Hussein Irbid",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/ijbwwm1753204799.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": 2,
+     "away": 2
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1628094",
+   "utcDate": "2026-12-29T15:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "IRQ",
+    "name": "دوري نجوم العراق",
+    "leagueId": 542
+   },
+   "category": "arab",
+   "round": "الجولة 19",
+   "venue": "Al-Madina International Stadium",
+   "homeTeam": {
+    "id": "s141851",
+    "name": "Al-Talaba",
+    "shortName": "Al-Talaba",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png"
+   },
+   "awayTeam": {
+    "id": "s153176",
+    "name": "Al-Mosul",
+    "shortName": "Al-Mosul",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png"
    },
    "score": {
     "fullTime": {
@@ -390,39 +423,6 @@
     "name": "Ceramica Cleopatra",
     "shortName": "Ceramica Cleopatra",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1628094",
-   "utcDate": "2026-12-29T15:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "IRQ",
-    "name": "دوري نجوم العراق",
-    "leagueId": 542
-   },
-   "category": "arab",
-   "round": "الجولة 19",
-   "venue": "Al-Madina International Stadium",
-   "homeTeam": {
-    "id": "s141851",
-    "name": "Al-Talaba",
-    "shortName": "Al-Talaba",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png"
-   },
-   "awayTeam": {
-    "id": "s153176",
-    "name": "Al-Mosul",
-    "shortName": "Al-Mosul",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png"
    },
    "score": {
     "fullTime": {
