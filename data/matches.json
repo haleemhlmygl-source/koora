@@ -1,22 +1,10 @@
 {
- "generatedAt": "2026-12-30T07:30:24.404439+03:00",
+ "generatedAt": "2026-12-30T10:30:45.500388+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-30T07:30:24.404439+03:00",
+  "savedAt": "2026-12-30T10:30:45.500388+03:00",
   "leagues": {
-   "SAU": {
-    "round": 17,
-    "season": "2026-2027"
-   },
-   "EGY": {
-    "round": 14,
-    "season": "2026-2027"
-   },
-   "UAE": {
-    "round": 7,
-    "season": "2026-2027"
-   },
    "ALG": {
     "round": 11,
     "season": "2026-2027"
@@ -31,6 +19,18 @@
    },
    "JOR": {
     "round": 13,
+    "season": "2026-2027"
+   },
+   "SAU": {
+    "round": 17,
+    "season": "2026-2027"
+   },
+   "EGY": {
+    "round": 14,
+    "season": "2026-2027"
+   },
+   "UAE": {
+    "round": 7,
     "season": "2026-2027"
    }
   }
@@ -268,6 +268,39 @@
    "source": "thesportsdb"
   },
   {
+   "id": "x1628094",
+   "utcDate": "2026-12-29T15:00:00+00:00",
+   "status": "FINISHED",
+   "statusDetail": null,
+   "competition": {
+    "code": "IRQ",
+    "name": "دوري نجوم العراق",
+    "leagueId": 542
+   },
+   "category": "arab",
+   "round": "الجولة 19",
+   "venue": "Al-Madina International Stadium",
+   "homeTeam": {
+    "id": "s141851",
+    "name": "Al-Talaba",
+    "shortName": "Al-Talaba",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png"
+   },
+   "awayTeam": {
+    "id": "s153176",
+    "name": "Al-Mosul",
+    "shortName": "Al-Mosul",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": 1,
+     "away": 1
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
    "id": "x1612326",
    "utcDate": "2026-12-29T15:00:00+00:00",
    "status": "FINISHED",
@@ -324,39 +357,6 @@
     "name": "Ceramica Cleopatra",
     "shortName": "Ceramica Cleopatra",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 1,
-     "away": 1
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1628094",
-   "utcDate": "2026-12-29T15:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "IRQ",
-    "name": "دوري نجوم العراق",
-    "leagueId": 542
-   },
-   "category": "arab",
-   "round": "الجولة 19",
-   "venue": "Al-Madina International Stadium",
-   "homeTeam": {
-    "id": "s141851",
-    "name": "Al-Talaba",
-    "shortName": "Al-Talaba",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/m1hs731624721375.png"
-   },
-   "awayTeam": {
-    "id": "s153176",
-    "name": "Al-Mosul",
-    "shortName": "Al-Mosul",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/7khvw01780420866.png"
    },
    "score": {
     "fullTime": {
