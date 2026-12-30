@@ -56,14 +56,6 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
-  "x1628094": {
-   "score": [
-    1,
-    1
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
   "x1612326": {
    "score": [
     1,
@@ -73,6 +65,14 @@
    "date": "2026-12-29"
   },
   "x1612328": {
+   "score": [
+    1,
+    1
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
+  "x1628094": {
    "score": [
     1,
     1
@@ -141,7 +141,7 @@
     1,
     1
    ],
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "date": "2026-12-30"
   },
   "x1628092": {
@@ -154,6 +154,14 @@
   },
   "x1643053": {
    "score": [
+    3,
+    1
+   ],
+   "status": "IN_PLAY",
+   "date": "2026-12-30"
+  },
+  "x1649650": {
+   "score": [
     0,
     0
    ],
@@ -161,23 +169,27 @@
    "date": "2026-12-30"
   },
   "x1657490": {
-   "score": null,
-   "status": "TIMED",
+   "score": [
+    1,
+    1
+   ],
+   "status": "IN_PLAY",
    "date": "2026-12-30"
   },
   "x1628093": {
-   "score": null,
-   "status": "TIMED",
+   "score": [
+    1,
+    0
+   ],
+   "status": "IN_PLAY",
    "date": "2026-12-30"
   },
   "x1628098": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-30"
-  },
-  "x1649650": {
-   "score": null,
-   "status": "TIMED",
+   "score": [
+    2,
+    1
+   ],
+   "status": "IN_PLAY",
    "date": "2026-12-30"
   },
   "x1657491": {
@@ -307,22 +319,6 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
-  "562037": {
-   "score": [
-    0,
-    6
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
-  "562047": {
-   "score": [
-    0,
-    3
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
   "562043": {
    "score": [
     1,
@@ -339,10 +335,18 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
-  "562042": {
+  "562037": {
    "score": [
-    1,
-    0
+    0,
+    6
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
+  "562047": {
+   "score": [
+    0,
+    3
    ],
    "status": "FINISHED",
    "date": "2026-12-29"
@@ -375,6 +379,14 @@
    "score": [
     3,
     2
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
+  "562042": {
+   "score": [
+    1,
+    0
    ],
    "status": "FINISHED",
    "date": "2026-12-29"
@@ -421,17 +433,17 @@
    "status": "TIMED",
    "date": "2026-12-30"
   },
-  "560721": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-30"
-  },
   "560717": {
    "score": null,
    "status": "TIMED",
    "date": "2026-12-30"
   },
   "560712": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-30"
+  },
+  "560721": {
    "score": null,
    "status": "TIMED",
    "date": "2026-12-30"
@@ -457,29 +469,29 @@
   "100-mlywn-ywrw-qd-la-tkfy-ca8ca1",
   "11-dqyqa-lab-allygha-ryal-mdryd-54ec9c",
   "1430-ywma-alabtaad-njm-brshlwna-alsabq-96a508",
+  "300-mlywn-ywrw-tfasyl-alard-alsawdy-125dde",
   "alawda-ln-tkwn-aadya-mwrynyw-yjhz-b679a6",
+  "alba-mshrwb-shayr-jaeza-afdl-njm-199d52",
   "almrd-ydrb-lyfrbwl-bla-twqf-iyrawla-c896b2",
   "alrhan-almwhba-la-alnjwmya-kyf-thwl-89d258",
-  "alrkraky-yqwd-khta-iaada-njm-aswd-c9ca5a",
   "alzmalk-alnhaey-anha-nzam-alswbr-almsry-de97b3",
   "ana-nad-yhlm-bh-aljmya-kwnaty-fe6f00",
-  "atfaq-alkhyal-rwny-ykhtar-njm-ryal-d07e5a",
   "athamat-blatr-hl-hdd-ryal-mdryd-3930e2",
   "athart-dhkth-ghdb-alansar-njm-tshlsy-a19077",
   "badma-aqnah-rwnaldynyw-balantqal-ma-qsa-270450",
   "badw-alzaky-ystday-24-laaba-lwdya-9c6451",
-  "bshkl-rsmy-ryal-mdryd-ykshf-bshkl-c6b2af",
   "bya-am-iaara-manshstr-syty-yhdd-ec1114",
   "bylynjham-ymdd-aqdh-ryal-mdryd-wthdyd-472eab",
+  "bytarsh-yksr-alsmt-rhylh-ryal-mdryd-cb0350",
   "dqaeq-tkfy-mrmwsh-yrd-dy-zyrby-a44810",
   "dwryat-awrwbya-wahtmam-khlyjy-hl-yghadr-0c402d",
   "fixtures-arab-2026-12-29",
   "fixtures-arab-2026-12-30",
   "fixtures-europe-2026-12-29",
   "fixtures-europe-2026-12-30",
+  "frdynand-yhrd-arsnal-alatfaq-almntzra-fynysyws-c4ebee",
   "frdynand-yhrd-arsnal-alatfaq-almntzra-fynysyws-e592b2",
   "fryq-mdyna-brshlwna-alhqyqya-isbanywl-ystfz-03f6bf",
-  "fynysyws-msta-ansar-ryal-mdryd-wydrs-c8c11b",
   "fynysyws-rashfwrd-abrz-10-sfqat-mrtqba-ecc6a1",
   "fynysyws-warsnal-qrar-nhaey-bshan-myrkatw-46511b",
   "haland-brshlwna-mbaby-yghyr-wjha-alatfaq-336e3e",
@@ -487,7 +499,6 @@
   "hkymy-ystard-mharath-alkrwya-almdyna-almnwra-5c9cc4",
   "hl-tamd-rwnaldw-ihraj-njm-albrtghal-8b4297",
   "hsad-alar-ballyja-2026-brshlwna-akthr-4f391f",
-  "hyyrw-kra-alqdm-thtaj-yamal-warfd-a931fb",
   "intr-ytard-dwnarwma-wmanshstr-syty-yda-fe1f20",
   "jrahat-mylytaw-ythda-ighraat-almyrkatw-linqath-03c7d1",
   "kabdyfya-dyrby-ktalwnya-snharb-whwsh-brshlwna-28ee54",
@@ -501,10 +512,8 @@
   "lys-shlwtrbyk-ryal-mdryd-ysthdf-njm-f8e74f",
   "ma-mwqf-mrmwsh-tbdylat-tshkyla-twtnham-bd4eb8",
   "mbaby-whary-kyn-lmatha-khalft-jlwb-7d123e",
-  "mbaryat-btwlat-jdwl-mzdhm-yntzr-ryal-66872f",
   "mrmwsh-yaadl-rqm-zydan-wslah-yhlq-712312",
   "mrmwsh-ytrk-bsmth-twtnham-yfrt-tqdmh-459a88",
-  "mwrynyw-yjhz-mfajaa-wykhtar-bdyl-bytarsh-9f6556",
   "njm-afryqy-yzyh-mysy-qma-altrtyb-d83100",
   "njm-arsnal-alsabq-manshstr-syty-anha-f66450",
   "njm-tshylsy-yatthr-ljmahyrh-akhtat-andma-e5cdaa",
@@ -515,6 +524,7 @@
   "results-egypt-2026-12-28",
   "results-europe-2026-12-29",
   "rhyl-bytarsh-shrt-whyd-yhrr-indryk-e95f21",
+  "rqm-10-brshlwna-ydkhl-sraaa-narya-d7c333",
   "rqm-awzyl-bat-almady-njm-braytwn-8d1c6f",
   "rsael-dakhl-brshlwna-awl-altrtyb-dyrby-87f200",
   "rsala-mwjaa-bwjba-asatyr-manshstr-ywnaytd-9b543a",
@@ -522,6 +532,7 @@
   "sanha-akhyra-fynysyws-maadla-asyra-ryal-eb9b0d",
   "sawba-altnfs-walroya-hl-ylhq-khwan-987e89",
   "shbka-arbya-taln-bth-alswbr-altrky-3d47ef",
+  "shbkat-mwajha-tthwl-saha-anf-wmdrsa-f1d144",
   "shwbyr-ykshf-wrta-abw-ryda-qtr-39df81",
   "standings-bl1-2026-12-29",
   "standings-bl1-2026-12-30",
@@ -536,6 +547,7 @@
   "swra-bla-bsma-hjwmya-alqmys-almmzq-0c8bf5",
   "syty-ydya-sanha-alaqtrab-arsnal-baltaadl-b28a15",
   "thdyat-tntzr-mbaby-aama-2027-alkra-2483c4",
+  "tktykat-aldyrby-jahza-kyf-astad-alhlal-7273ac",
   "tmrdh-alzmalk-tqryr-imaraty-alahly-ytlb-3602d1",
   "trk-fryqh-alsawdy-frydman-yzyd-altkhnat-083e07",
   "ttwr-msthdth-almfawdat-khtwa-tfsl-lwkakw-085e3d"

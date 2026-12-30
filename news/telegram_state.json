@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "news-43a22f4fc4e8c193",
-  "news-0c0e872da8aa2909",
-  "news-64582b23dc5753a4",
   "news-659b5f53a8469153",
   "news-a92f817b01453632",
   "news-6bbb15d476f6cf45",
@@ -399,7 +396,10 @@
   "khyarat-mrkz-mjhwl-tshkyl-brshlwna-bdyrby-1bb80e",
   "results-arab-2026-12-30",
   "frdynand-yhrd-arsnal-alatfaq-almntzra-fynysyws-e592b2",
-  "dwryat-awrwbya-wahtmam-khlyjy-hl-yghadr-0c402d"
+  "dwryat-awrwbya-wahtmam-khlyjy-hl-yghadr-0c402d",
+  "bytarsh-yksr-alsmt-rhylh-ryal-mdryd-cb0350",
+  "rqm-10-brshlwna-ydkhl-sraaa-narya-d7c333",
+  "tktykat-aldyrby-jahza-kyf-astad-alhlal-7273ac"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -521,7 +521,9 @@
   "lDc_u95uh48",
   "xiMAfzXrS5k",
   "AzhC6T5Styc",
-  "w5IeIfBD5ZY"
+  "w5IeIfBD5ZY",
+  "w5-qkkod-zY",
+  "S7b0dXOOHrU"
  ],
  "match_ids": [
   "x1603051",
@@ -582,7 +584,8 @@
   "x1643051",
   "x1643052",
   "x1649649",
-  "x1628092"
+  "x1628092",
+  "x1628091"
  ],
  "fixtures_date": "2026-12-30",
  "welcomed": true,
