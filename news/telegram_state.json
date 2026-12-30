@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "news-82752d6e7570c4aa",
-  "news-727a3a05475f965b",
-  "news-49124db0542af5bd",
   "news-d8694b825ebcf625",
   "news-aa282df58734e905",
   "news-c601c755f2865dd4",
@@ -399,7 +396,10 @@
   "ywsf-alnsyry-ynhy-markth-ilynykhyna-bqrar-69e9e5",
   "fixtures-arab-2026-12-31",
   "fixtures-europe-2026-12-31",
-  "fixtures-saudi-2026-12-31"
+  "fixtures-saudi-2026-12-31",
+  "standings-pd-2026-12-31",
+  "standings-bl1-2026-12-31",
+  "standings-fl1-2026-12-31"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -593,7 +593,8 @@
   "x1628098",
   "x1649650",
   "x1657491",
-  "x1611461"
+  "x1611461",
+  "x1657492"
  ],
  "fixtures_date": "2026-12-30",
  "welcomed": true,

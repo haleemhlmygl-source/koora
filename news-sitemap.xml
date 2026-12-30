@@ -4,23 +4,23 @@
 <loc>https://nabdkoora.pages.dev/news/results-arab-2026-12-30/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T00:30:41.358283+03:00</news:publication_date>
-<news:title>نتائج مباريات الكرة العربية أمس الأربعاء 30 ديسمبر 2026: 10 مباراة و25 هدفًا</news:title>
+<news:publication_date>2026-12-31T00:59:30.013352+03:00</news:publication_date>
+<news:title>نتائج مباريات الكرة العربية أمس الأربعاء 30 ديسمبر 2026: 9 مباراة و16 هدفًا</news:title>
 </news:news>
 </url>
 <url>
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2026-12-31/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T00:30:41.358283+03:00</news:publication_date>
-<news:title>مواعيد مباريات الكرة العربية الأربعاء 30 ديسمبر 2026 بتوقيت الرياض: Difaâ Hassani El Jadidi ضد Maghreb Fez وأبرز المواجهات</news:title>
+<news:publication_date>2026-12-31T00:59:30.013352+03:00</news:publication_date>
+<news:title>مواعيد مباريات الكرة العربية اليوم بتوقيت الرياض: Al-Karkh ضد Zakho وأبرز المواجهات</news:title>
 </news:news>
 </url>
 <url>
 <loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-31/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T00:30:41.358283+03:00</news:publication_date>
+<news:publication_date>2026-12-31T00:59:30.013352+03:00</news:publication_date>
 <news:title>مواعيد مباريات أوروبا غدًا بتوقيت الرياض: Millwall ضد وولفرهامبتون وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -28,24 +28,32 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-saudi-2026-12-31/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T00:30:41.358283+03:00</news:publication_date>
+<news:publication_date>2026-12-31T00:59:30.013352+03:00</news:publication_date>
 <news:title>مواعيد مباريات السعودية اليوم بتوقيت الرياض: Al-Ettifaq ضد Al-Fayha وأبرز المواجهات</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/live-2026-12-31/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T00:30:41.358283+03:00</news:publication_date>
-<news:title>نتائج المباريات المباشرة الآن: Wydad Casablanca ضد FAR Rabat، CR Belouizdad ضد CS Constantine</news:title>
 </news:news>
 </url>
 <url>
 <loc>https://nabdkoora.pages.dev/news/standings-pd-2026-12-31/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T00:30:41.358283+03:00</news:publication_date>
+<news:publication_date>2026-12-31T00:59:30.013352+03:00</news:publication_date>
 <news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-bl1-2026-12-31/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-31T00:59:30.013352+03:00</news:publication_date>
+<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-fl1-2026-12-31/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-31T00:59:30.013352+03:00</news:publication_date>
+<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
 </news:news>
 </url>
 <url>
@@ -206,6 +214,14 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-30T21:58:58+03:00</news:publication_date>
 <news:title>رئيس طرابزون سبور يعد بصفقة مستحيلة.. نجم عالمي آخر يقترب</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/arsnal-ystghl-tathr-alsyty-wnhaya-aama-616c05/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T21:54:10+03:00</news:publication_date>
+<news:title>أرسنال يستغل تعثر السيتي.. ونهاية عامًا سعيدة لمانشستر يونايتد في الدوري الإنجليزي</news:title>
 </news:news>
 </url>
 <url>
@@ -678,30 +694,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-29T21:09:34+03:00</news:publication_date>
 <news:title>المرض يضرب ليفربول بلا توقف.. إيراولا: كل يومًا يأتي نجم يعاني من ارتفاع الحرارة!</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/athart-dhkth-ghdb-alansar-njm-tshlsy-a19077/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T20:59:00+03:00</news:publication_date>
-<news:title>أثارت ضحكته غضب الأنصار.. نجم تشلسي يدفع ثمن مقابلة لم يأذن بها الفريق</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/hl-tamd-rwnaldw-ihraj-njm-albrtghal-8b4297/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T20:39:23+03:00</news:publication_date>
-<news:title>هل تعمد رونالدو إحراج نجم البرتغال نتيجة موقف قديم؟</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/nshwa-aldyrby-sdma-ayn-tymwshnt-athad-47ab74/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T20:00:00+03:00</news:publication_date>
-<news:title>من نشوة الديربي إلى صدمة عين تيموشنت.. اتحاد العاصمة يتعثر في الدوري</news:title>
 </news:news>
 </url>
 </urlset>
