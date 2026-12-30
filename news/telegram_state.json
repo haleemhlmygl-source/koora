@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "jmahyr-brshlwna-ln-thbny-fynysyws-ywjh-bb5fcc",
-  "sbwa-amhathm-rabta-allyja-tthrk-alhtafat-4271a6",
-  "live-2026-12-22",
   "fixtures-europe-2026-12-22",
   "news-b653832c9442f6df",
   "news-b9e35fdb2e2a000e",
@@ -399,7 +396,10 @@
   "ryal-mdryd-yktb-klma-alhsm-mstqbl-1a1431",
   "standings-pl-2026-12-30",
   "1430-ywma-alabtaad-njm-brshlwna-alsabq-96a508",
-  "swra-bla-bsma-hjwmya-alqmys-almmzq-0c8bf5"
+  "swra-bla-bsma-hjwmya-alqmys-almmzq-0c8bf5",
+  "syty-ydya-sanha-alaqtrab-arsnal-baltaadl-b28a15",
+  "rjwa-hthra-hl-yzhr-salm-aldwsry-b05897",
+  "lm-ykhd-mwajha-ahtrafya-hyath-marsylya-68ed0a"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -576,7 +576,7 @@
   "x1612323",
   "x1611471"
  ],
- "fixtures_date": "2026-12-29",
+ "fixtures_date": "2026-12-30",
  "welcomed": true,
  "hasad_2026_posted": true,
  "boxing_day_2026_posted": true

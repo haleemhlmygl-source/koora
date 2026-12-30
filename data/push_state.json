@@ -56,14 +56,6 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
-  "x1628094": {
-   "score": [
-    1,
-    1
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
   "x1612326": {
    "score": [
     1,
@@ -73,6 +65,14 @@
    "date": "2026-12-29"
   },
   "x1612328": {
+   "score": [
+    1,
+    1
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
+  "x1628094": {
    "score": [
     1,
     1
@@ -142,6 +142,11 @@
    "status": "TIMED",
    "date": "2026-12-30"
   },
+  "x1657490": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-30"
+  },
   "x1628093": {
    "score": null,
    "status": "TIMED",
@@ -153,11 +158,6 @@
    "date": "2026-12-30"
   },
   "x1649650": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-30"
-  },
-  "x1657490": {
    "score": null,
    "status": "TIMED",
    "date": "2026-12-30"
@@ -273,6 +273,14 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
+  "560716": {
+   "score": [
+    0,
+    5
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
   "560719": {
    "score": [
     1,
@@ -281,10 +289,50 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
-  "560716": {
+  "562043": {
+   "score": [
+    1,
+    0
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
+  "562039": {
+   "score": [
+    2,
+    2
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
+  "562037": {
    "score": [
     0,
-    5
+    6
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
+  "562047": {
+   "score": [
+    0,
+    3
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
+  "562038": {
+   "score": [
+    2,
+    2
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
+  "562048": {
+   "score": [
+    4,
+    2
    ],
    "status": "FINISHED",
    "date": "2026-12-29"
@@ -313,66 +361,10 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
-  "562038": {
-   "score": [
-    2,
-    2
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
-  "562048": {
-   "score": [
-    4,
-    2
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
-  "562037": {
-   "score": [
-    0,
-    6
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
-  "562047": {
-   "score": [
-    0,
-    3
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
-  "562043": {
-   "score": [
-    1,
-    0
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
-  "562039": {
-   "score": [
-    2,
-    2
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
   "562045": {
    "score": [
     3,
     4
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
-  "562041": {
-   "score": [
-    0,
-    3
    ],
    "status": "FINISHED",
    "date": "2026-12-29"
@@ -385,6 +377,14 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
+  "562041": {
+   "score": [
+    0,
+    3
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
   "567397": {
    "score": [
     3,
@@ -392,11 +392,6 @@
    ],
    "status": "FINISHED",
    "date": "2026-12-29"
-  },
-  "560721": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-30"
   },
   "560717": {
    "score": null,
@@ -408,12 +403,17 @@
    "status": "TIMED",
    "date": "2026-12-30"
   },
-  "560713": {
+  "560721": {
    "score": null,
    "status": "TIMED",
    "date": "2026-12-30"
   },
   "560715": {
+   "score": null,
+   "status": "TIMED",
+   "date": "2026-12-30"
+  },
+  "560713": {
    "score": null,
    "status": "TIMED",
    "date": "2026-12-30"
@@ -502,7 +502,6 @@
   "rsala-mwjaa-bwjba-asatyr-manshstr-ywnaytd-9b543a",
   "ryal-mdryd-yktb-klma-alhsm-mstqbl-1a1431",
   "sawba-altnfs-walroya-hl-ylhq-khwan-987e89",
-  "sfqtan-mntzrtan-alathad-yfth-khzaenh-alshta-320024",
   "shbh-ayam-alwnsw-mshkla-msthdtha-thdd-0a7ad2",
   "shbka-arbya-taln-bth-alswbr-altrky-3d47ef",
   "shwbyr-ykshf-wrta-abw-ryda-qtr-39df81",
@@ -517,6 +516,7 @@
   "standings-sa-2026-12-29",
   "standings-sa-2026-12-30",
   "swra-bla-bsma-hjwmya-alqmys-almmzq-0c8bf5",
+  "syty-ydya-sanha-alaqtrab-arsnal-baltaadl-b28a15",
   "tghyr-nzra-flyk-wdwr-tktyky-msthdth-1919ad",
   "tmrdh-alzmalk-tqryr-imaraty-alahly-ytlb-3602d1",
   "wkyl-iytaly-mylan-ydght-ldm-indryk-0fced5",
