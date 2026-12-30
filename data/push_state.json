@@ -289,6 +289,14 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
+  "562039": {
+   "score": [
+    2,
+    2
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
   "562037": {
    "score": [
     0,
@@ -313,10 +321,10 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
-  "562039": {
+  "562040": {
    "score": [
-    2,
-    2
+    0,
+    0
    ],
    "status": "FINISHED",
    "date": "2026-12-29"
@@ -349,14 +357,6 @@
    "score": [
     4,
     2
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
-  "562040": {
-   "score": [
-    0,
-    0
    ],
    "status": "FINISHED",
    "date": "2026-12-29"
@@ -436,6 +436,7 @@
  },
  "news_ids": [
   "10-njwm-lkl-fryq-whkam-alnjwm-54aa6f",
+  "100-mlywn-ywrw-qd-la-tkfy-ca8ca1",
   "11-astwra-tshkyla-maldyny-matha-byn-7ec420",
   "11-dqyqa-lab-allygha-ryal-mdryd-54ec9c",
   "alahly-walathad-ytardan-hdfa-wahda-almyrkatw-803ff5",
@@ -455,7 +456,6 @@
   "fixtures-arab-2026-12-28",
   "fixtures-arab-2026-12-29",
   "fixtures-arab-2026-12-30",
-  "fixtures-egypt-2026-12-28",
   "fixtures-europe-2026-12-29",
   "fixtures-europe-2026-12-30",
   "fkhr-hqyqy-arawkhw-ylmh-lakhtyarh-lyfrbwl-ced364",
@@ -479,6 +479,7 @@
   "ma-mwqf-mrmwsh-tbdylat-tshkyla-twtnham-bd4eb8",
   "maldyny-ykshf-tshkylth-almthalya-khlal-altarykh-079417",
   "marka-alarqam-tkshf-thghrat-alhlal-walnsr-425b82",
+  "mbaby-whary-kyn-lmatha-khalft-jlwb-7d123e",
   "mbaryat-btwlat-jdwl-mzdhm-yntzr-ryal-66872f",
   "mbashr-myrkatw-alshta-2027-taba-kl-a8dc4c",
   "mrmwsh-yaadl-rqm-zydan-wslah-yhlq-712312",
@@ -501,7 +502,6 @@
   "rsala-mwjaa-bwjba-asatyr-manshstr-ywnaytd-9b543a",
   "ryal-mdryd-yktb-klma-alhsm-mstqbl-1a1431",
   "sawba-altnfs-walroya-hl-ylhq-khwan-987e89",
-  "sfqat-bahza-wsbr-mhdwd-lmatha-tkhfq-c3888d",
   "sfqtan-mntzrtan-alathad-yfth-khzaenh-alshta-320024",
   "shbh-ayam-alwnsw-mshkla-msthdtha-thdd-0a7ad2",
   "shbka-arbya-taln-bth-alswbr-altrky-3d47ef",
