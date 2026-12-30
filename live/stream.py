@@ -101,6 +101,20 @@ def main():
         url = a.out
         print(f"Dry run -> {url} (no network, no key needed)")
 
+    # Push-triggered runs pass --seconds 180 (3-min test). An optional
+    # state/test_minutes.txt (1-15) lengthens ONLY that short test so the
+    # Studio preview can be checked while the encoder is still connected;
+    # a real dispatch (minutes > 3) always ignores it.
+    if a.seconds and a.seconds <= 180:
+        tm = HERE / "state" / "test_minutes.txt"
+        if tm.exists():
+            try:
+                mins = int(tm.read_text().strip())
+            except ValueError:
+                mins = 0
+            if 1 <= mins <= 15:
+                a.seconds = mins * 60
+                print(f"test window extended to {mins} minutes", flush=True)
     proc = subprocess.Popen(ffmpeg_cmd(url), stdin=subprocess.PIPE)
     state, frame = read_state(), None
     frame = render(state)
@@ -109,11 +123,20 @@ def main():
         while True:
             if a.seconds and time.monotonic() - start >= a.seconds:
                 break
+            if proc.poll() is not None:
+                print(f"ffmpeg exited early rc={proc.returncode} after "
+                      f"{sent} frames / {time.monotonic()-start:.0f}s",
+                      flush=True)
+                break
             if sent % FPS == 0:  # check state once a second
                 new = read_state()
                 if new != state:
                     state, frame = new, render(new)
-                    print("scene updated:", state)
+                    print("scene updated:", state, flush=True)
+                if sent % (FPS * 30) == 0:
+                    print(f"streaming: {sent} frames, "
+                          f"{time.monotonic()-start:.0f}s elapsed",
+                          flush=True)
             proc.stdin.write(frame)
             sent += 1
             target = start + sent / FPS
