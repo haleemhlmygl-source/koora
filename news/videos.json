@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T03:26:28.213305+03:00",
+ "generatedAt": "2026-12-30T12:30:22.409313+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
   {
@@ -121,6 +121,17 @@
    "publishedAt": "2026-12-29T13:00:18+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/GFIMka1CwnY/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=GFIMka1CwnY",
+   "embeddable": true
+  },
+  {
+   "id": "lDc_u95uh48",
+   "title": "EVERY GOAL & ASSIST By Adrien Rabiot This Season | Serie A 2026/27",
+   "channel": "Serie A",
+   "channelId": "UCBJeMCIeLQos7wacox4hmLQ",
+   "category": "europe",
+   "publishedAt": "2026-12-29T13:00:11+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/lDc_u95uh48/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=lDc_u95uh48",
    "embeddable": true
   },
   {
@@ -649,17 +660,6 @@
    "publishedAt": "2026-12-24T07:35:03+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/hK9QOjSHU-M/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=hK9QOjSHU-M",
-   "embeddable": true
-  },
-  {
-   "id": "rZpKslcuZUI",
-   "title": "5-STAR PERFORMANCE ⭐ | INTER-LAZIO CINEMATIC HIGHLIGHTS | EA SPORTS FC Supercup 2026/27",
-   "channel": "Serie A",
-   "channelId": "UCBJeMCIeLQos7wacox4hmLQ",
-   "category": "europe",
-   "publishedAt": "2026-12-24T07:32:53+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/rZpKslcuZUI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=rZpKslcuZUI",
    "embeddable": true
   }
  ]

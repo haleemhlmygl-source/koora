@@ -4,7 +4,7 @@
 <loc>https://nabdkoora.pages.dev/news/results-arab-2026-12-29/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T10:50:26.300673+03:00</news:publication_date>
+<news:publication_date>2026-12-30T12:30:24.243057+03:00</news:publication_date>
 <news:title>نتائج مباريات الكرة العربية أمس الثلاثاء 29 ديسمبر 2026: 6 مباراة و20 هدفًا</news:title>
 </news:news>
 </url>
@@ -12,7 +12,7 @@
 <loc>https://nabdkoora.pages.dev/news/results-europe-2026-12-29/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T10:50:26.300673+03:00</news:publication_date>
+<news:publication_date>2026-12-30T12:30:24.243057+03:00</news:publication_date>
 <news:title>نتائج مباريات أوروبا أمس الثلاثاء 29 ديسمبر 2026: 17 مباراة و56 هدفًا</news:title>
 </news:news>
 </url>
@@ -20,7 +20,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2026-12-30/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T10:50:26.300673+03:00</news:publication_date>
+<news:publication_date>2026-12-30T12:30:24.243057+03:00</news:publication_date>
 <news:title>مواعيد مباريات الكرة العربية اليوم بتوقيت الرياض: Shabab Al-Ahli Dubai ضد Ittihad Kalba وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -28,7 +28,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-30/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T10:50:26.300673+03:00</news:publication_date>
+<news:publication_date>2026-12-30T12:30:24.243057+03:00</news:publication_date>
 <news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Coventry City ضد برينتفورد وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -36,8 +36,48 @@
 <loc>https://nabdkoora.pages.dev/news/standings-sa-2026-12-30/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T10:50:26.300673+03:00</news:publication_date>
+<news:publication_date>2026-12-30T12:30:24.243057+03:00</news:publication_date>
 <news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-bl1-2026-12-30/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T12:30:24.243057+03:00</news:publication_date>
+<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-fl1-2026-12-30/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T12:30:24.243057+03:00</news:publication_date>
+<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/maryska-itha-lm-nfz-fla-nkhsr-036b27/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T11:55:55+03:00</news:publication_date>
+<news:title>ماريسكا: إذا لم نفز فلا نخسر.. وهذا ما يجب فعله مع هالاند</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/bylynjham-ymdd-aqdh-ryal-mdryd-wthdyd-472eab/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T11:11:49+03:00</news:publication_date>
+<news:title>بيلينجهام يمدد عقده مع ريال مدريد.. وتحديد موعد الإعلان الرسمي</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/hawlt-iyjad-hl-dy-zyrby-ythny-b60d00/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T10:54:31+03:00</news:publication_date>
+<news:title>&quot;حاولت إيجاد حل&quot;، دي زيربي يثني على مرموش بعد مواجهة برايتون</news:title>
 </news:news>
 </url>
 <url>
@@ -65,27 +105,11 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/standings-bl1-2026-12-30/</loc>
+<loc>https://nabdkoora.pages.dev/news/hkymy-ystard-mharath-alkrwya-almdyna-almnwra-5c9cc4/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T07:30:14.464626+03:00</news:publication_date>
-<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-fl1-2026-12-30/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T07:30:14.464626+03:00</news:publication_date>
-<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/balfydyw-thnaey-altaey-alsawdy-yatthr-ashtbak-f57393/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T07:16:28+03:00</news:publication_date>
-<news:title>بالفيديو.. ثنائي الطائي السعودي يعتذر بعد اشتباك بالأيدي على ضربة جزاء</news:title>
+<news:publication_date>2026-12-30T08:20:32+03:00</news:publication_date>
+<news:title>حكيمي يستعرض مهاراته الكروية في المدينة المنورة</news:title>
 </news:news>
 </url>
 <url>
@@ -670,30 +694,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-29T01:05:08+03:00</news:publication_date>
 <news:title>لا مجال للتسرع.. ريال مدريد يزيد أوجاع رودريجو وميليتاو بعد المشكلة البدنية</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/wkyl-iytaly-mylan-ydght-ldm-indryk-0fced5/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T00:31:53+03:00</news:publication_date>
-<news:title>وكيل إيطالي: ميلان يضغط لضم إندريك.. والريال سيفكر في هذه الحالة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/bawamr-inzajy-alhlal-yrbk-kbar-awrwba-2d6fd5/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T00:28:25+03:00</news:publication_date>
-<news:title>بأوامر إنزاجي.. الهلال يربك كبار أوروبا بـ25 مليون يورو</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/ntyja-maryska-njm-manshstr-syty-yfkr-f3d4ec/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T00:25:59+03:00</news:publication_date>
-<news:title>نتيجة ماريسكا.. نجم مانشستر سيتي يفكّر في الرحيل</news:title>
 </news:news>
 </url>
 </urlset>
