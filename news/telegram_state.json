@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "news-d8694b825ebcf625",
-  "news-aa282df58734e905",
-  "news-c601c755f2865dd4",
   "news-cfb32b4aee666e32",
   "news-e1409810ffeffbfa",
   "news-3b4f88c4bbbbb297",
@@ -399,7 +396,10 @@
   "fixtures-saudi-2026-12-31",
   "standings-pd-2026-12-31",
   "standings-bl1-2026-12-31",
-  "standings-fl1-2026-12-31"
+  "standings-fl1-2026-12-31",
+  "standings-sa-2026-12-31",
+  "results-europe-2026-12-30",
+  "aks-alnsr-jhaz-alhlal-azma-ntyja-a9ca77"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -524,7 +524,9 @@
   "w5IeIfBD5ZY",
   "w5-qkkod-zY",
   "S7b0dXOOHrU",
-  "I9OlvWlY7P8"
+  "I9OlvWlY7P8",
+  "t7LqT_LGLxs",
+  "1wzB4n54qhQ"
  ],
  "match_ids": [
   "x1603051",
@@ -594,7 +596,8 @@
   "x1649650",
   "x1657491",
   "x1611461",
-  "x1657492"
+  "x1657492",
+  "x1657493"
  ],
  "fixtures_date": "2026-12-30",
  "welcomed": true,
