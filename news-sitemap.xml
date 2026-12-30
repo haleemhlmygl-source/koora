@@ -4,7 +4,7 @@
 <loc>https://nabdkoora.pages.dev/news/results-arab-2026-12-29/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T03:26:31.413140+03:00</news:publication_date>
+<news:publication_date>2026-12-30T05:31:04.596904+03:00</news:publication_date>
 <news:title>نتائج مباريات الكرة العربية أمس الثلاثاء 29 ديسمبر 2026: 6 مباراة و20 هدفًا</news:title>
 </news:news>
 </url>
@@ -12,7 +12,7 @@
 <loc>https://nabdkoora.pages.dev/news/results-europe-2026-12-29/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T03:26:31.413140+03:00</news:publication_date>
+<news:publication_date>2026-12-30T05:31:04.596904+03:00</news:publication_date>
 <news:title>نتائج مباريات أوروبا أمس الثلاثاء 29 ديسمبر 2026: 17 مباراة و56 هدفًا</news:title>
 </news:news>
 </url>
@@ -20,7 +20,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2026-12-30/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T03:26:31.413140+03:00</news:publication_date>
+<news:publication_date>2026-12-30T05:31:04.596904+03:00</news:publication_date>
 <news:title>مواعيد مباريات الكرة العربية اليوم بتوقيت الرياض: Shabab Al-Ahli Dubai ضد Ittihad Kalba وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -28,8 +28,32 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-30/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T03:26:31.413140+03:00</news:publication_date>
+<news:publication_date>2026-12-30T05:31:04.596904+03:00</news:publication_date>
 <news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Coventry City ضد برينتفورد وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-pd-2026-12-30/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T05:31:04.596904+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-sa-2026-12-30/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T05:31:04.596904+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-30/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T05:31:04.596904+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 3 نقطة</news:title>
 </news:news>
 </url>
 <url>
@@ -49,14 +73,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/standings-pd-2026-12-30/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T03:26:31.413140+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/mbaby-whary-kyn-lmatha-khalft-jlwb-7d123e/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -65,19 +81,19 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/standings-sa-2026-12-30/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T02:29:37.027438+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/ryal-mdryd-yktb-klma-alhsm-mstqbl-1a1431/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-30T02:00:14+03:00</news:publication_date>
 <news:title>ريال مدريد يكتب كلمة الحسم في مستقبل فينيسيوس.. وموقف مفاجئ من مورينيو</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/1430-ywma-alabtaad-njm-brshlwna-alsabq-96a508/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T02:00:00+03:00</news:publication_date>
+<news:title>بعد 1430 يوما من الابتعاد.. نجم برشلونة السابق يقترب من العودة لكرة القدم</news:title>
 </news:news>
 </url>
 <url>
@@ -97,19 +113,19 @@
 </news:news>
 </url>
 <url>
+<loc>https://nabdkoora.pages.dev/news/lm-ykhd-mwajha-ahtrafya-hyath-marsylya-68ed0a/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T01:00:00+03:00</news:publication_date>
+<news:title>لم يخض مواجهة احترافية في حياته.. مارسيليا مهدد بمعضلة غريبة في حراسة المرمى</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/live-2026-12-30/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-30T00:30:33.701110+03:00</news:publication_date>
 <news:title>نتائج المباريات المباشرة الآن: مولودية الجزائر ضد JS Saoura، West Brom ضد Preston NE</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-30/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T00:30:33.701110+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 3 نقطة</news:title>
 </news:news>
 </url>
 <url>
@@ -678,22 +694,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-29T00:00:10+03:00</news:publication_date>
 <news:title>صفقتان منتظرتان.. الاتحاد يفتح خزائنه في الشتاء</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/frdynand-yhthr-manshstr-ywnaytd-hthh-alatfaq-ba5a62/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T23:47:47+03:00</news:publication_date>
-<news:title>فرديناند يحذر مانشستر يونايتد من هذه الاتفاق: ستكونون أغبياء!</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/fixtures-arab-2026-12-28/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-28T23:29:34.377819+03:00</news:publication_date>
-<news:title>مواعيد مباريات الكرة العربية غدًا بتوقيت الرياض: Sharjah ضد Al Nasr وأبرز المواجهات</news:title>
 </news:news>
 </url>
 </urlset>
