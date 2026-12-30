@@ -1,0 +1,53 @@
+name: live-encoder
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "مدة البث بالدقائق"
+        default: "3"
+      score:
+        default: "الاتحاد 0 : 0 التعاون"
+      status:
+        default: "قبل المباراة"
+      headline:
+        default: "الاستوديو 7:30 : المباراة 8:00 على ثمانية"
+  push:
+    branches: [main]
+    paths: ["live/**", ".github/workflows/live-encoder.yml"]
+concurrency:
+  group: live-encoder
+  cancel-in-progress: false
+jobs:
+  stream:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg, Arabic font, Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core python3-pil > /dev/null
+          fc-list | grep -i arabic | head -3 || true
+      - name: Decode assets
+        run: |
+          base64 -d live/assets/cover.png.b64 > live/assets/cover.png
+          base64 -d live/assets/voice.mp3.b64 > live/assets/voice.mp3
+      - name: Set scene state
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          SCORE: ${{ inputs.score }}
+          STATUS: ${{ inputs.status }}
+          HEADLINE: ${{ inputs.headline }}
+        run: |
+          printf '%s' "$SCORE" > live/state/score.txt
+          printf '%s' "$STATUS" > live/state/status.txt
+          printf '%s' "$HEADLINE" > live/state/headline.txt
+      - name: Stream to YouTube (private test key in secret)
+        env:
+          YT_STREAM_KEY: ${{ secrets.YT_STREAM_KEY }}
+          MINUTES: ${{ inputs.minutes || '3' }}
+        run: |
+          test -n "$YT_STREAM_KEY" || { echo "YT_STREAM_KEY secret missing"; exit 1; }
+          SECONDS_TOTAL=$(( MINUTES * 60 ))
+          echo "Streaming ${SECONDS_TOTAL}s (key hidden)"
+          python3 live/stream.py --live --seconds "$SECONDS_TOTAL"
