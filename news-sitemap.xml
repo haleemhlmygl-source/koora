@@ -4,7 +4,7 @@
 <loc>https://nabdkoora.pages.dev/news/results-arab-2026-12-29/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T15:09:48.935551+03:00</news:publication_date>
+<news:publication_date>2026-12-30T16:30:54.151858+03:00</news:publication_date>
 <news:title>نتائج مباريات الكرة العربية أمس الثلاثاء 29 ديسمبر 2026: 6 مباراة و20 هدفًا</news:title>
 </news:news>
 </url>
@@ -12,7 +12,7 @@
 <loc>https://nabdkoora.pages.dev/news/results-europe-2026-12-29/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T15:09:48.935551+03:00</news:publication_date>
+<news:publication_date>2026-12-30T16:30:54.151858+03:00</news:publication_date>
 <news:title>نتائج مباريات أوروبا أمس الثلاثاء 29 ديسمبر 2026: 17 مباراة و56 هدفًا</news:title>
 </news:news>
 </url>
@@ -20,7 +20,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2026-12-30/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T15:09:48.935551+03:00</news:publication_date>
+<news:publication_date>2026-12-30T16:30:54.151858+03:00</news:publication_date>
 <news:title>مواعيد مباريات الكرة العربية اليوم بتوقيت الرياض: Shabab Al-Ahli Dubai ضد Ittihad Kalba وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -28,7 +28,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-europe-2026-12-30/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T15:09:48.935551+03:00</news:publication_date>
+<news:publication_date>2026-12-30T16:30:54.151858+03:00</news:publication_date>
 <news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Coventry City ضد برينتفورد وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -36,8 +36,24 @@
 <loc>https://nabdkoora.pages.dev/news/standings-sa-2026-12-30/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T15:09:48.935551+03:00</news:publication_date>
+<news:publication_date>2026-12-30T16:30:54.151858+03:00</news:publication_date>
 <news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-30/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T16:30:54.151858+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 3 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-bl1-2026-12-30/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T16:30:54.151858+03:00</news:publication_date>
+<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
 </news:news>
 </url>
 <url>
@@ -49,19 +65,19 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/standings-pl-2026-12-30/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T15:09:48.935551+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 3 نقطة</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/kabdyfya-dyrby-ktalwnya-snharb-whwsh-brshlwna-28ee54/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-30T13:27:54+03:00</news:publication_date>
 <news:title>كابديفيا عن ديربي كتالونيا: سنحارب وحوش برشلونة.. لكن حان وقت الانتصار</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/thdyat-tntzr-mbaby-aama-2027-alkra-2483c4/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-30T12:37:07+03:00</news:publication_date>
+<news:title>3 تحديات تنتظر مبابي عامًا 2027، من الكرة الذهبية لدوري الأبطال</news:title>
 </news:news>
 </url>
 <url>
@@ -73,14 +89,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/standings-bl1-2026-12-30/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T12:30:24.243057+03:00</news:publication_date>
-<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/standings-fl1-2026-12-30/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -89,11 +97,11 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/maryska-itha-lm-nfz-fla-nkhsr-036b27/</loc>
+<loc>https://nabdkoora.pages.dev/news/alswbr-yrbk-aldwry-almsry-jwltan-tawla-7c7087/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T11:55:55+03:00</news:publication_date>
-<news:title>ماريسكا: إذا لم نفز فلا نخسر.. وهذا ما يجب فعله مع هالاند</news:title>
+<news:publication_date>2026-12-30T12:03:58+03:00</news:publication_date>
+<news:title>السوبر يربك الدوري المصري.. جولتان على طاولة التأجيل وقرار مرتقب</news:title>
 </news:news>
 </url>
 <url>
@@ -686,14 +694,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-29T03:10:23+03:00</news:publication_date>
 <news:title>معركة الأرقام تكشف ثغرات الهلال والنصر.. من يضرب نقطة في الرصيد ضعف الآخر؟</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/11-astwra-tshkyla-maldyny-matha-byn-7ec420/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-29T02:06:55+03:00</news:publication_date>
-<news:title>11 أسطورة في تشكيلة مالديني.. ماذا بيّن عن ميسي ورونالدو؟</news:title>
 </news:news>
 </url>
 </urlset>
