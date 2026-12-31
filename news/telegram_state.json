@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "news-2e14c188c56c0eed",
-  "news-907f849dd1efc092",
-  "news-959fad077ec0f017",
   "news-e84505a206408271",
   "news-5e767c07e0d2e0c7",
   "news-ea91c9ee82c1aab9",
@@ -399,7 +396,10 @@
   "alnjwm-alshbab-mshkla-bdnya-msthdtha-thz-768647",
   "aswa-drba-jza-alitlaq-ihdar-brwnw-f633a2",
   "arbylwa-yntzr-aliqala-wfwlham-yfadl-asma-d2c90b",
-  "balfydyw-htha-ma-jnah-mynjz-lyfrbwl-a8c8a4"
+  "balfydyw-htha-ma-jnah-mynjz-lyfrbwl-a8c8a4",
+  "balfydyw-tshylsy-ydhs-ibswytsh-brbaaya-dwn-116f02",
+  "arsnal-yrja-ltryq-alantsarat-bisqat-fwlham-ffeb5c",
+  "balfydyw-rashfwrd-ydrb-mbkra-wbrwnw-yshh-65c85e"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -602,7 +602,7 @@
   "x1657492",
   "x1657493"
  ],
- "fixtures_date": "2026-12-30",
+ "fixtures_date": "2026-12-31",
  "welcomed": true,
  "hasad_2026_posted": true,
  "boxing_day_2026_posted": true

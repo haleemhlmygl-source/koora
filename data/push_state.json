@@ -8,14 +8,6 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
-  "x1628094": {
-   "score": [
-    1,
-    1
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
   "x1612326": {
    "score": [
     1,
@@ -25,6 +17,14 @@
    "date": "2026-12-29"
   },
   "x1612328": {
+   "score": [
+    1,
+    1
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
+  "x1628094": {
    "score": [
     1,
     1
@@ -80,6 +80,14 @@
    "status": "FINISHED",
    "date": "2026-12-30"
   },
+  "x1657490": {
+   "score": [
+    1,
+    1
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-30"
+  },
   "x1628093": {
    "score": [
     1,
@@ -100,14 +108,6 @@
    "score": [
     0,
     0
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-30"
-  },
-  "x1657490": {
-   "score": [
-    1,
-    1
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
@@ -166,14 +166,14 @@
    "status": "TIMED",
    "date": "2026-12-31"
   },
-  "x1628097": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-31"
-  },
   "x1611492": {
    "score": null,
    "status": "POSTPONED",
+   "date": "2026-12-31"
+  },
+  "x1628097": {
+   "score": null,
+   "status": "TIMED",
    "date": "2026-12-31"
   },
   "x1603120": {
@@ -281,14 +281,6 @@
    "status": "TIMED",
    "date": "2027-01-03"
   },
-  "560721": {
-   "score": [
-    0,
-    2
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-30"
-  },
   "560717": {
    "score": [
     2,
@@ -300,6 +292,14 @@
   "560712": {
    "score": [
     1,
+    2
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-30"
+  },
+  "560721": {
+   "score": [
+    0,
     2
    ],
    "status": "FINISHED",
@@ -329,18 +329,18 @@
    "status": "FINISHED",
    "date": "2026-12-30"
   },
-  "560718": {
-   "score": [
-    0,
-    4
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-30"
-  },
   "567400": {
    "score": [
     1,
     1
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-30"
+  },
+  "560718": {
+   "score": [
+    0,
+    4
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
