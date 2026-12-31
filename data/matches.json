@@ -1,18 +1,10 @@
 {
- "generatedAt": "2026-12-31T09:29:58.366682+03:00",
+ "generatedAt": "2026-12-31T11:30:26.360904+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2026-12-31T09:29:58.366682+03:00",
+  "savedAt": "2026-12-31T11:30:26.360904+03:00",
   "leagues": {
-   "UAE": {
-    "round": 13,
-    "season": "2026-2027"
-   },
-   "ALG": {
-    "round": 15,
-    "season": "2026-2027"
-   },
    "MAR": {
     "round": 9,
     "season": "2026-2027"
@@ -31,6 +23,14 @@
    },
    "EGY": {
     "round": 14,
+    "season": "2026-2027"
+   },
+   "UAE": {
+    "round": 13,
+    "season": "2026-2027"
+   },
+   "ALG": {
+    "round": 15,
     "season": "2026-2027"
    }
   }
@@ -796,39 +796,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1611492",
-   "utcDate": "2026-12-31T16:00:00+00:00",
-   "status": "POSTPONED",
-   "statusDetail": null,
-   "competition": {
-    "code": "ALG",
-    "name": "الدوري الجزائري",
-    "leagueId": 186
-   },
-   "category": "arab",
-   "round": "الجولة 15",
-   "venue": "Chahid Hamlaoui Stadium",
-   "homeTeam": {
-    "id": "s139282",
-    "name": "CS Constantine",
-    "shortName": "CS Constantine",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png"
-   },
-   "awayTeam": {
-    "id": "s139283",
-    "name": "MC Alger",
-    "shortName": "MC Alger",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1628097",
    "utcDate": "2026-12-31T16:00:00+00:00",
    "status": "TIMED",
@@ -852,6 +819,39 @@
     "name": "Karbala",
     "shortName": "Karbala",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/zd1uip1727195261.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1611492",
+   "utcDate": "2026-12-31T16:00:00+00:00",
+   "status": "POSTPONED",
+   "statusDetail": null,
+   "competition": {
+    "code": "ALG",
+    "name": "الدوري الجزائري",
+    "leagueId": 186
+   },
+   "category": "arab",
+   "round": "الجولة 15",
+   "venue": "Chahid Hamlaoui Stadium",
+   "homeTeam": {
+    "id": "s139282",
+    "name": "CS Constantine",
+    "shortName": "CS Constantine",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png"
+   },
+   "awayTeam": {
+    "id": "s139283",
+    "name": "MC Alger",
+    "shortName": "MC Alger",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png"
    },
    "score": {
     "fullTime": {
