@@ -8,14 +8,6 @@
    "status": "FINISHED",
    "date": "2026-12-29"
   },
-  "x1628094": {
-   "score": [
-    1,
-    1
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-29"
-  },
   "x1612326": {
    "score": [
     1,
@@ -25,6 +17,14 @@
    "date": "2026-12-29"
   },
   "x1612328": {
+   "score": [
+    1,
+    1
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-29"
+  },
+  "x1628094": {
    "score": [
     1,
     1
@@ -80,6 +80,14 @@
    "status": "FINISHED",
    "date": "2026-12-30"
   },
+  "x1649650": {
+   "score": [
+    0,
+    0
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-30"
+  },
   "x1657490": {
    "score": [
     1,
@@ -100,14 +108,6 @@
    "score": [
     2,
     1
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-30"
-  },
-  "x1649650": {
-   "score": [
-    0,
-    0
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
@@ -166,14 +166,14 @@
    "status": "TIMED",
    "date": "2026-12-31"
   },
-  "x1628097": {
-   "score": null,
-   "status": "TIMED",
-   "date": "2026-12-31"
-  },
   "x1611492": {
    "score": null,
    "status": "POSTPONED",
+   "date": "2026-12-31"
+  },
+  "x1628097": {
+   "score": null,
+   "status": "TIMED",
    "date": "2026-12-31"
   },
   "x1603120": {
@@ -281,14 +281,6 @@
    "status": "TIMED",
    "date": "2027-01-03"
   },
-  "560715": {
-   "score": [
-    2,
-    2
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-30"
-  },
   "560713": {
    "score": [
     1,
@@ -297,10 +289,10 @@
    "status": "FINISHED",
    "date": "2026-12-30"
   },
-  "560717": {
+  "560715": {
    "score": [
     2,
-    0
+    2
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
@@ -321,10 +313,10 @@
    "status": "FINISHED",
    "date": "2026-12-30"
   },
-  "567400": {
+  "560717": {
    "score": [
-    1,
-    1
+    2,
+    0
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
@@ -333,6 +325,14 @@
    "score": [
     0,
     4
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-30"
+  },
+  "567400": {
+   "score": [
+    1,
+    1
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
@@ -351,6 +351,9 @@
   "1430-ywma-alabtaad-njm-brshlwna-alsabq-96a508",
   "300-mlywn-ywrw-tfasyl-alard-alsawdy-125dde",
   "54-thanya-ltnfyth-drba-jza-njm-071aa7",
+  "97-la-tkfy-awlmw-ybda-2027-e454b7",
+  "aajl-almshkla-albdnya-tbaght-tybw-kwrtwa-2f0530",
+  "ahb-htha-alnjm-artyta-ybad-rhyl-b18ed4",
   "aks-alnsr-jhaz-alhlal-azma-ntyja-a9ca77",
   "alathad-alkwyty-yfaje-alandya-bqrar-msthdth-dd88c3",
   "alba-mshrwb-shayr-jaeza-afdl-njm-199d52",
@@ -361,7 +364,6 @@
   "arbylwa-yntzr-aliqala-wfwlham-yfadl-asma-d2c90b",
   "arsnal-yrja-ltryq-alantsarat-bisqat-fwlham-ffeb5c",
   "arsnal-ystghl-tathr-alsyty-wnhaya-aama-616c05",
-  "aswa-drba-jza-alitlaq-ihdar-brwnw-f633a2",
   "badw-alzaky-ystday-24-laaba-lwdya-9c6451",
   "balfydyw-aljzaery-jwan-hjam-ywjh-rsala-409523",
   "balfydyw-htha-ma-jnah-mynjz-lyfrbwl-a8c8a4",
@@ -377,7 +379,6 @@
   "fixtures-arab-2026-12-29",
   "fixtures-arab-2026-12-30",
   "fixtures-arab-2026-12-31",
-  "fixtures-europe-2026-12-29",
   "fixtures-europe-2026-12-30",
   "fixtures-europe-2026-12-31",
   "fixtures-saudi-2026-12-31",
@@ -389,37 +390,36 @@
   "hkymy-ystard-mharath-alkrwya-almdyna-almnwra-5c9cc4",
   "hl-bat-alrhyl-wshyka-madla-fynysyws-24f94e",
   "hsad-alar-ballyja-2026-brshlwna-akthr-4f391f",
-  "hsad-alryada-2026-abtal-jdd-wwdaa-b85e87",
   "htha-hw-alasab-krystyanw-rwnaldw-ykshf-d845c1",
   "kabdyfya-dyrby-ktalwnya-snharb-whwsh-brshlwna-28ee54",
   "khyarat-mrkz-mjhwl-tshkyl-brshlwna-bdyrby-1bb80e",
   "linqath-manshstr-ywnaytd-rwny-yqtrh-rhyl-556e9a",
-  "live-2026-12-29",
   "lm-ykhd-mwajha-ahtrafya-hyath-marsylya-68ed0a",
+  "lys-alnsyry-mhtrf-alathad-yqtrb-alrhyl-320bd0",
   "mbaby-whary-kyn-lmatha-khalft-jlwb-7d123e",
   "mfajaa-tlwh-alafq-dyrby-alryad-alhlal-a67de4",
   "mrmwsh-yaadl-rqm-zydan-wslah-yhlq-712312",
   "mrmwsh-ytrk-bsmth-twtnham-yfrt-tqdmh-459a88",
   "mwrynyw-anha-mwqfh-kwalys-mhadthat-manshstr-9857aa",
+  "mysy-wrwnaldw-2026-antsr-marka-alarqam-e1b22d",
   "njm-afryqy-yzyh-mysy-qma-altrtyb-d83100",
   "qd-yjawr-njm-manshstr-ywnaytd-mnbwth-fe7528",
+  "rashfwrd-yrbk-hsabat-manshstr-ywnaytd-mstqblh-d4fdd6",
   "results-arab-2026-12-29",
   "results-arab-2026-12-30",
   "results-egypt-2026-12-28",
   "results-europe-2026-12-29",
   "results-europe-2026-12-30",
   "reys-trabzwn-sbwr-yad-bsfqa-msthyla-39d439",
+  "rjwa-qsyra-wghmwd-mqlq-mshkla-bdnya-ed51c2",
   "rqm-10-brshlwna-ydkhl-sraaa-narya-d7c333",
   "rqm-awzyl-bat-almady-njm-braytwn-8d1c6f",
   "ryal-mdryd-yktb-klma-alhsm-mstqbl-1a1431",
   "sanha-akhyra-fynysyws-maadla-asyra-ryal-eb9b0d",
-  "standings-bl1-2026-12-29",
   "standings-bl1-2026-12-30",
   "standings-bl1-2026-12-31",
-  "standings-fl1-2026-12-29",
   "standings-fl1-2026-12-30",
   "standings-fl1-2026-12-31",
-  "standings-pd-2026-12-29",
   "standings-pd-2026-12-30",
   "standings-pd-2026-12-31",
   "standings-pl-2026-12-30",
