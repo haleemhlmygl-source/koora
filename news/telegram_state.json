@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "alathad-alsawdy-yhsm-aljdl-hwl-hkm-aeb909",
-  "lm-tghlq-sfqa-adymy-tjdd-aljdl-2026ac",
-  "mlyar-ywrw-alawjaa-ryal-mdryd-aldhya-bf0aff",
   "nbny-brshlwna-l50-aama-mqbla-labwrta-a86f47",
   "hl-tshl-mhla-rytsharlyswn-almhma-zmyl-fbb4ea",
   "astya-almghrb-bsbb-brshlwna-ma-alqsa-0d7caa",
@@ -399,7 +396,10 @@
   "hqyqa-arqam-hmdallh-wmajd-abdallh-hw-35e0d3",
   "fixtures-arab-2027-01-01",
   "fixtures-europe-2027-01-01",
-  "fixtures-saudi-2027-01-01"
+  "fixtures-saudi-2027-01-01",
+  "standings-sa-2027-01-01",
+  "standings-bl1-2027-01-01",
+  "standings-fl1-2027-01-01"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -541,7 +541,9 @@
   "RwB26ygTWoo",
   "j4cdxzjwy00",
   "1vNEjdS_l_0",
-  "Gd-GneT3OIw"
+  "Gd-GneT3OIw",
+  "jBURYBUrGwY",
+  "LnX610Q_bqs"
  ],
  "match_ids": [
   "x1603051",

@@ -1,7 +1,18 @@
 {
- "generatedAt": "2027-01-01T00:30:10.829859+03:00",
+ "generatedAt": "2027-01-01T02:30:58.594419+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "jBURYBUrGwY",
+   "title": "جميع أهداف عبدالرزاق حمدالله الـ162 في الدوري السعودي للمحترفين 🇲🇦👑",
+   "channel": "دوري روشن السعودي",
+   "channelId": "UCqXAWrjSgLb0EPa_icPt-pw",
+   "category": "saudi",
+   "publishedAt": "2026-12-31T21:47:17+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/jBURYBUrGwY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=jBURYBUrGwY",
+   "embeddable": true
+  },
   {
    "id": "1vNEjdS_l_0",
    "title": "ملخص المباراة: الاتحاد ضد التعاون 2-2 | الجولة 17 من دوري روشن السعودي",
@@ -649,17 +660,6 @@
    "publishedAt": "2026-12-27T22:00:18+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/u6r2uSFqZk0/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=u6r2uSFqZk0",
-   "embeddable": true
-  },
-  {
-   "id": "GiMSFpGaXs8",
-   "title": "متعة وملخص قمة دوري ORA | بيراميدز - الزمالك | 0/1 | في الجولة الـ 13 من دوري ORA بـ تعليق بلال علام",
-   "channel": "ON Sport",
-   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
-   "category": "egypt",
-   "publishedAt": "2026-12-27T20:29:46+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/GiMSFpGaXs8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=GiMSFpGaXs8",
    "embeddable": true
   }
  ]

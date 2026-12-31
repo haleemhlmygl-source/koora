@@ -1,18 +1,10 @@
 {
- "generatedAt": "2027-01-01T00:30:21.913547+03:00",
+ "generatedAt": "2027-01-01T02:31:08.180385+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2027-01-01T00:30:21.913547+03:00",
+  "savedAt": "2027-01-01T02:31:08.180385+03:00",
   "leagues": {
-   "SAU": {
-    "round": 17,
-    "season": "2026-2027"
-   },
-   "EGY": {
-    "round": 14,
-    "season": "2026-2027"
-   },
    "UAE": {
     "round": 13,
     "season": "2026-2027"
@@ -31,6 +23,14 @@
    },
    "JOR": {
     "round": 13,
+    "season": "2026-2027"
+   },
+   "SAU": {
+    "round": 17,
+    "season": "2026-2027"
+   },
+   "EGY": {
+    "round": 14,
     "season": "2026-2027"
    }
   }
@@ -1357,6 +1357,39 @@
    "source": "thesportsdb"
   },
   {
+   "id": "x1611486",
+   "utcDate": "2027-01-04T18:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "ALG",
+    "name": "الدوري الجزائري",
+    "leagueId": 186
+   },
+   "category": "arab",
+   "round": "الجولة 14",
+   "venue": "Stade Hocine-Aït-Ahmed",
+   "homeTeam": {
+    "id": "s139092",
+    "name": "JS Kabylie",
+    "shortName": "JS Kabylie",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/h3w0w71581543584.png"
+   },
+   "awayTeam": {
+    "id": "s139282",
+    "name": "CS Constantine",
+    "shortName": "CS Constantine",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
    "id": "x1612331",
    "utcDate": "2027-01-04T18:00:00+00:00",
    "status": "TIMED",
@@ -1413,39 +1446,6 @@
     "name": "Modern Sport",
     "shortName": "Modern Sport",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1611486",
-   "utcDate": "2027-01-04T18:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "ALG",
-    "name": "الدوري الجزائري",
-    "leagueId": 186
-   },
-   "category": "arab",
-   "round": "الجولة 14",
-   "venue": "Stade Hocine-Aït-Ahmed",
-   "homeTeam": {
-    "id": "s139092",
-    "name": "JS Kabylie",
-    "shortName": "JS Kabylie",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/h3w0w71581543584.png"
-   },
-   "awayTeam": {
-    "id": "s139282",
-    "name": "CS Constantine",
-    "shortName": "CS Constantine",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png"
    },
    "score": {
     "fullTime": {
