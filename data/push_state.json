@@ -297,6 +297,14 @@
    "status": "FINISHED",
    "date": "2026-12-30"
   },
+  "560717": {
+   "score": [
+    2,
+    0
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-30"
+  },
   "560712": {
    "score": [
     1,
@@ -313,10 +321,10 @@
    "status": "FINISHED",
    "date": "2026-12-30"
   },
-  "560717": {
+  "567400": {
    "score": [
-    2,
-    0
+    1,
+    1
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
@@ -325,14 +333,6 @@
    "score": [
     0,
     4
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-30"
-  },
-  "567400": {
-   "score": [
-    1,
-    1
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
