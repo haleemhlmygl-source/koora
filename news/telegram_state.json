@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "standings-pl-2026-12-22",
-  "headline-2026-12-22",
-  "ashbah-mwrynyw-hjwm-ktalwny-nary-mdrb-6f4996",
   "atsalat-shbh-ywmya-hl-ytlaab-njm-551d65",
   "anqth-latsyw-allhzat-alhasma-mandas-yfrd-83440d",
   "awdh-nqat-dafh-latsyw-yjbr-kyfw-cd452f",
@@ -399,7 +396,10 @@
   "lyfandwfsky-yrja-lltdrb-brshlwna-fma-alqsa-2c4143",
   "wad-fawfa-fysynj-ynsr-alnsyry-marka-87c935",
   "hyra-tktykya-madla-dfaaya-thasr-flyk-68888a",
-  "aatnaqh-alislam-kwman-yfaje-ansar-alnsr-a1a874"
+  "aatnaqh-alislam-kwman-yfaje-ansar-alnsr-a1a874",
+  "results-arab-2026-12-31",
+  "ma-alaqa-brshlwna-alfaryz-ywda-2026-aef8fb",
+  "bwaba-alhb-alakbr-alathad-ytwj-hmdallh-9a33c1"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -533,7 +533,9 @@
   "WZ3wlp1z_ok",
   "-lESWaiSB90",
   "Z8mrDXV2XD4",
-  "cOwicshldzM"
+  "cOwicshldzM",
+  "wQEBT-MRuVk",
+  "aaubr2Oo61M"
  ],
  "match_ids": [
   "x1603051",
@@ -609,7 +611,9 @@
   "x1628095",
   "x1649651",
   "x1603118",
-  "x1628089"
+  "x1628089",
+  "x1603121",
+  "x1628097"
  ],
  "fixtures_date": "2026-12-31",
  "welcomed": true,
