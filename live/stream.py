@@ -27,7 +27,7 @@ import glob
 _cands = glob.glob("/usr/share/fonts/**/NotoSansArabic-Bold.ttf", recursive=True) + glob.glob("/usr/share/fonts/**/NotoNaskhArabic-Bold.ttf", recursive=True)
 FONT = _cands[0] if _cands else "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 LEGAL = "استوديو تحليلي فقط : لا يعرض صورة المباراة : المشاهدة الرسمية على قنوات ثمانية"
-W, H, FPS = 1280, 720, 30
+W, H, FPS = 1280, 720, 10  # pipe 10fps static scene; ffmpeg duplicates to 30
 
 def font(size): return ImageFont.truetype(FONT, size)
 
@@ -60,14 +60,14 @@ def ffmpeg_cmd(out_url):
     return ["ffmpeg", "-y", "-hide_banner", "-loglevel", "warning", "-stats",
             "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
             "-r", str(FPS), "-i", "pipe:0",
-            "-re", "-i", str(VOICE),
+            "-re", "-stream_loop", "-1", "-i", str(VOICE),
             "-filter_complex",
-            "[1:a]aresample=48000,apad,atrim=0:86400,"
-            "loudnorm=I=-16:TP=-1.5:LRA=11[a]",
-            "-map", "0:v", "-map", "[a]",
-            "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high",
+            "[0:v]fps=30[v];[1:a]aresample=48000[a]",
+            "-map", "[v]", "-map", "[a]",
+            "-c:v", "libx264", "-preset", "ultrafast", "-tune", "zerolatency",
+            "-profile:v", "high",
             "-pix_fmt", "yuv420p",
-            "-b:v", "3000k", "-maxrate", "3000k", "-bufsize", "6000k",
+            "-b:v", "2500k", "-maxrate", "2500k", "-bufsize", "5000k",
             "-g", "60", "-keyint_min", "60", "-sc_threshold", "0",
             "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
             "-max_muxing_queue_size", "1024", "-shortest",
