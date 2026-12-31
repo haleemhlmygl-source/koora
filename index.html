@@ -1057,7 +1057,7 @@ async function loadFeaturedAndTicker(){
         </div>
         <div class="fscore-block">
           <div class="fscore">${score || matchTime(featured)}</div>
-          <div class="fstatus ${isLive?'live':'idle'}">${statusMap[featured.status]||featured.status}</div>
+          <div class="fstatus ${isLive?'live':'idle'}">${statusMap[featured.status]||featured.status}${(featured.status==='IN_PLAY' && featured.statusDetail) ? ` ${featured.statusDetail}'` : ''}</div>
         </div>
         <div class="fteam" onclick="location.hash='#/team/${featured.awayTeam.id}'">
           <img src="${esc(featured.awayTeam.crest||'')}" onerror="this.style.visibility='hidden'">
@@ -1083,7 +1083,7 @@ async function loadFeaturedAndTicker(){
       <div class="tick-card" onclick="location.hash='#/team/${m.homeTeam.id}'">
         <div class="tick-row"><span class="tick-team"><img src="${esc(m.homeTeam.crest||'')}" alt="" loading="lazy" onerror="this.remove()">${esc(teamName(m.homeTeam))}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[0] : ''}</span></div>
         <div class="tick-row"><span class="tick-team"><img src="${esc(m.awayTeam.crest||'')}" alt="" loading="lazy" onerror="this.remove()">${esc(teamName(m.awayTeam))}</span><span class="tick-score">${scoreOf(m)? scoreOf(m).split(' - ')[1] : ''}</span></div>
-        <div class="tick-meta"><span class="tick-time">🕐 ${esc(matchTime(m))} الرياض</span><span>${esc(statusMap[m.status]||'')}</span>${broadcasterOf(m)?`<span>📺 ${esc(broadcasterOf(m))}</span>`:''}</div>
+        <div class="tick-meta"><span class="tick-time">🕐 ${esc(matchTime(m))} الرياض</span><span>${esc(statusMap[m.status]||'')}${(m.status==='IN_PLAY' && m.statusDetail) ? ` ${m.statusDetail}'` : ''}</span>${broadcasterOf(m)?`<span>📺 ${esc(broadcasterOf(m))}</span>`:''}</div>
       </div>`).join('')).join('') : `<div class="empty" style="width:100%"><i class="fa-solid fa-mug-hot"></i> لا توجد مباريات إضافية اليوم</div>`;
   }catch(e){
     console.error(e);
