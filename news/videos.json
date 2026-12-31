@@ -1,7 +1,29 @@
 {
- "generatedAt": "2026-12-31T04:30:15.413045+03:00",
+ "generatedAt": "2026-12-31T15:30:21.183108+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "yecV3bxC6wc",
+   "title": "Bundesliga players reveal their personal highlights of 2026 🙌",
+   "channel": "Bundesliga",
+   "channelId": "UC6UL29enLNe4mqwTfAyeNuw",
+   "category": "europe",
+   "publishedAt": "2026-12-31T11:00:39+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/yecV3bxC6wc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=yecV3bxC6wc",
+   "embeddable": true
+  },
+  {
+   "id": "k_vg0Ie50uU",
+   "title": "¡Los GOLES MÁS DECISIVOS en 2026 en LALIGA!",
+   "channel": "LALIGA",
+   "channelId": "UCTv-XvfzLX3i4IGWAm4sbmA",
+   "category": "europe",
+   "publishedAt": "2026-12-31T11:00:32+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/k_vg0Ie50uU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=k_vg0Ie50uU",
+   "embeddable": true
+  },
   {
    "id": "Czmqy_hln3M",
    "title": "EVERY Goal from Matchweek 18 | 2026/27 Premier League Highlights",
@@ -638,28 +660,6 @@
    "publishedAt": "2026-12-25T23:30:06+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/0qZ4BE_uK6w/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=0qZ4BE_uK6w",
-   "embeddable": true
-  },
-  {
-   "id": "W9EKeehUySI",
-   "title": "أهداف مباراة |  ديروط  -  الترسانة | 1-2 | الجولة الـ 18 من دوري المحترفين المصري",
-   "channel": "ON Sport",
-   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
-   "category": "egypt",
-   "publishedAt": "2026-12-25T15:30:52+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/W9EKeehUySI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=W9EKeehUySI",
-   "embeddable": true
-  },
-  {
-   "id": "welg_iXhuw0",
-   "title": "أهداف مباراة |  السكة الحديد  - فاركو | 1-2 | الجولة الـ 18 من دوري المحترفين المصري",
-   "channel": "ON Sport",
-   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
-   "category": "egypt",
-   "publishedAt": "2026-12-25T15:29:14+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/welg_iXhuw0/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=welg_iXhuw0",
    "embeddable": true
   }
  ]
