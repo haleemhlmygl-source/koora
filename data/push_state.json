@@ -300,10 +300,18 @@
    "status": "TIMED",
    "date": "2027-01-03"
   },
-  "560717": {
+  "560713": {
+   "score": [
+    1,
+    3
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-30"
+  },
+  "560715": {
    "score": [
     2,
-    0
+    2
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
@@ -324,26 +332,18 @@
    "status": "FINISHED",
    "date": "2026-12-30"
   },
-  "560715": {
+  "560717": {
    "score": [
     2,
-    2
+    0
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
   },
-  "560713": {
+  "560718": {
    "score": [
-    1,
-    3
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-30"
-  },
-  "560714": {
-   "score": [
-    2,
-    5
+    0,
+    4
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
@@ -356,10 +356,10 @@
    "status": "FINISHED",
    "date": "2026-12-30"
   },
-  "560718": {
+  "560714": {
    "score": [
-    0,
-    4
+    2,
+    5
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
@@ -370,6 +370,7 @@
   "54-thanya-ltnfyth-drba-jza-njm-071aa7",
   "97-la-tkfy-awlmw-ybda-2027-e454b7",
   "aajl-almshkla-albdnya-tbaght-tybw-kwrtwa-2f0530",
+  "aatnaqh-alislam-kwman-yfaje-ansar-alnsr-a1a874",
   "ahb-htha-alnjm-artyta-ybad-rhyl-b18ed4",
   "akadymya-mhmd-alsads-abwab-brshlwna-ilyas-0cf8f6",
   "aks-alnsr-jhaz-alhlal-azma-ntyja-a9ca77",
@@ -400,11 +401,9 @@
   "fixtures-arab-2026-12-30",
   "fixtures-europe-2026-12-30",
   "fixtures-europe-2026-12-31",
-  "frdynand-yhrd-arsnal-alatfaq-almntzra-fynysyws-c4ebee",
   "frdynand-yhrd-arsnal-alatfaq-almntzra-fynysyws-e592b2",
   "ghrwrh-ytjla-mjdda-hjwm-ktalwny-nary-586bb6",
   "hdaya-baljmla-slah-fqt-ysbq-fyrtz-8d4d11",
-  "hl-bat-alrhyl-wshyka-madla-fynysyws-24f94e",
   "hl-yrdkh-flyk-jwhra-hwlnda-tfrd-c72870",
   "htha-hw-ahm-shy-njwm-ryal-2b2470",
   "htha-hw-alasab-krystyanw-rwnaldw-ykshf-d845c1",
@@ -417,6 +416,7 @@
   "lys-alnsyry-mhtrf-alathad-yqtrb-alrhyl-320bd0",
   "ma-alaqa-brshlwna-alfaryz-ywda-2026-aef8fb",
   "mfajaa-tlwh-alafq-dyrby-alryad-alhlal-a67de4",
+  "mshkla-bdnya-khtyra-wjraha-aajla-antha-c84d14",
   "mwda-almshkla-albdnya-alqdyma-ryal-mdryd-f73180",
   "mwqf-salm-aldwsry-dyrby-alhlal-walnsr-f2d962",
   "mwrynyw-anha-mwqfh-kwalys-mhadthat-manshstr-9857aa",
