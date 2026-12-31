@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "tawyd-khyba-almwndyal-jatwzw-yjyb-btryqth-2bb0ef",
-  "1221-isaba-mwsm-wahd-aldwry-alisbany-0b7aec",
-  "tadylat-mhma-fyfa-yhdy-brshlwna-slaha-18a6f0",
   "b100-mlywn-istrlyny-arsnal-yjhz-nfsh-d0e3a4",
   "brshlwna-yrfd-tkhfyd-sar-arawkhw-wyda-48d5e3",
   "shbyba-alqbael-tntza-nqta-thmyna-shbab-c9aa75",
@@ -399,7 +396,10 @@
   "bwaba-alhb-alakbr-alathad-ytwj-hmdallh-9a33c1",
   "mshkla-bdnya-khtyra-wjraha-aajla-antha-c84d14",
   "balfydyw-alnsyry-yaaqb-hmdallh-wydrb-rwnaldw-16d719",
-  "hl-yrdkh-flyk-jwhra-hwlnda-tfrd-c72870"
+  "hl-yrdkh-flyk-jwhra-hwlnda-tfrd-c72870",
+  "hdya-msthdtha-llnsyry-fysynj-yfth-alnar-1ae317",
+  "bqmys-khas-hmdallh-ykshf-sbb-adm-8a2f58",
+  "hqyqa-arqam-hmdallh-wmajd-abdallh-hw-35e0d3"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -537,7 +537,9 @@
   "wQEBT-MRuVk",
   "aaubr2Oo61M",
   "HWA2JPHAOTU",
-  "Pv-0OjMCzKA"
+  "Pv-0OjMCzKA",
+  "RwB26ygTWoo",
+  "j4cdxzjwy00"
  ],
  "match_ids": [
   "x1603051",
@@ -615,7 +617,8 @@
   "x1603118",
   "x1628089",
   "x1603121",
-  "x1628097"
+  "x1628097",
+  "x1603120"
  ],
  "fixtures_date": "2026-12-31",
  "welcomed": true,
