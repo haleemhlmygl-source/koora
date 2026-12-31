@@ -701,14 +701,27 @@ async function apiGet(path, ttlMs = 60000){
 // المجانية). أي فشل في الـWorker يرجع بنا لملف الساعة كما هو دون كسر الصفحة.
 const LIVE_API = "https://goalzone-live.haleemhlmygl.workers.dev/live";
 let lastLiveById = {};
+// مطابقة المباراة الحية مع مباراة الملف الأساسي: بالمعرّف أولًا، وإن اختلف
+// المعرّف بين المصدرين (مثال: ESPN الاحتياطي x... مقابل e...) فبالفريقين
+// ووقت الانطلاق، حتى لا تظهر المباراة مرتين: مرة «لم تبدأ» ومرة مباشرة.
+function normTeamKey(name){ return String(name || '').toLowerCase().replace(/[^a-z0-9]/g, ''); }
+function fixtureKey(m){
+  return normTeamKey(m.homeTeam && m.homeTeam.name) + '|' + normTeamKey(m.awayTeam && m.awayTeam.name);
+}
 function mergeLiveMatches(base, live, lastLive, nowMs){
   const liveById = {};
-  (live || []).forEach(m => { liveById[m.id] = m; lastLive[m.id] = m; });
-  const seen = new Set();
+  const liveByFixture = {};
+  (live || []).forEach(m => { liveById[m.id] = m; liveByFixture[fixtureKey(m)] = m; });
+  const usedLive = new Set();
   const merged = (base || []).map(m => {
-    seen.add(m.id);
-    const l = liveById[m.id];
+    let l = liveById[m.id];
+    if(!l){
+      const cand = liveByFixture[fixtureKey(m)];
+      if(cand && Math.abs(new Date(cand.utcDate) - new Date(m.utcDate)) <= 6 * 3600000) l = cand;
+    }
     if(l){
+      usedLive.add(l.id);
+      lastLive[m.id] = l;
       if(m.status === 'FINISHED') return m; // لا نرجع بمباراة منتهية للمباشر
       return {...m, status: l.status, statusDetail: l.statusDetail, score: l.score};
     }
@@ -722,7 +735,7 @@ function mergeLiveMatches(base, live, lastLive, nowMs){
     }
     return m;
   });
-  (live || []).forEach(m => { if(!seen.has(m.id)) merged.push(m); });
+  (live || []).forEach(m => { if(!usedLive.has(m.id)){ lastLive[m.id] = m; merged.push(m); } });
   return merged;
 }
 async function loadLiveMatches(){
