@@ -385,6 +385,26 @@
   </div>
 </header>
 
+<style>
+.gz-ny{position:relative;overflow:hidden;margin:1rem auto 0;width:min(1100px,calc(100% - 2rem));border-radius:18px;padding:1.1rem 1.2rem;color:#fff;background:linear-gradient(120deg,#06281a,#0a7a3d 45%,#123a6d);box-shadow:0 10px 30px rgba(0,0,0,.18);text-align:center}
+.gz-ny:before{content:"✨ 🎆 ⚽ 🎇 ✨";display:block;font-size:1.1rem;letter-spacing:.35rem;margin-bottom:.35rem}
+.gz-ny h2{margin:0;font-size:clamp(1.35rem,5vw,2.1rem);line-height:1.35}
+.gz-ny p{margin:.35rem 0 .7rem;font-weight:700;opacity:.95}
+.gz-ny .gz-ny-count{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.35rem .9rem;font-weight:900;font-variant-numeric:tabular-nums}
+.gz-ny a{display:inline-block;margin-inline-start:.5rem;background:#ffd34d;color:#17300f;text-decoration:none;font-weight:900;border-radius:999px;padding:.4rem 1rem}
+.gz-ny button{position:absolute;top:.45rem;inset-inline-end:.6rem;border:0;background:transparent;color:#fff;font-size:1.15rem;cursor:pointer}
+</style>
+<section class="gz-ny" id="gzNewYear" aria-label="تهنئة رأس السنة">
+<button type="button" aria-label="إغلاق" onclick="document.getElementById('gzNewYear').remove()">×</button>
+<h2>🎉 كل سنة وانتو طيبين.. 2027 سعيدة على جماهير GoalZone ⚽</h2>
+<p>ليلة رأس السنة مع نبض الملاعب: نتائج وأخبار وتحليل لحظة بلحظة</p>
+<span class="gz-ny-count" id="gzNyCount">العدّاد بيجهز…</span>
+<a href="hasad-2026/">شوف حصاد 2026</a>
+</section>
+<script>
+(function(){var el=document.getElementById('gzNyCount');if(!el)return;var target=new Date('2027-01-01T00:00:00+03:00').getTime();function tick(){var d=target-Date.now();if(d<=0){el.textContent='🎆 سنة جديدة سعيدة 2027';return;}var h=Math.floor(d/3600000),m=Math.floor(d%3600000/60000),s=Math.floor(d%60000/1000);el.textContent='باقي على 2027: '+h+' ساعة و'+m+' دقيقة و'+s+' ثانية';setTimeout(tick,1000);}tick();})();
+</script>
+
 <div class="push-banner" id="pushBanner">
   <p>🔔 إشعارات المباريات<small id="pushNote">هدف أو نتيجة أو خبر مهم، يوصلك على موبايلك.</small></p>
   <button type="button" id="pushSubscribeBtn"><i class="fa-regular fa-bell"></i> فعّل الإشعارات</button>
