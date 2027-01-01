@@ -1,7 +1,18 @@
 {
- "generatedAt": "2027-01-01T02:30:58.594419+03:00",
+ "generatedAt": "2027-01-01T12:32:14.261865+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "20t7cGT4NNI",
+   "title": "Every Pio Esposito goal in Serie A Enilive this season so far 🎞️",
+   "channel": "Serie A",
+   "channelId": "UCBJeMCIeLQos7wacox4hmLQ",
+   "category": "europe",
+   "publishedAt": "2027-01-01T09:00:31+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/20t7cGT4NNI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=20t7cGT4NNI",
+   "embeddable": true
+  },
   {
    "id": "jBURYBUrGwY",
    "title": "جميع أهداف عبدالرزاق حمدالله الـ162 في الدوري السعودي للمحترفين 🇲🇦👑",
@@ -649,17 +660,6 @@
    "publishedAt": "2026-12-27T23:00:33+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/OuRg2vMmrkU/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=OuRg2vMmrkU",
-   "embeddable": true
-  },
-  {
-   "id": "u6r2uSFqZk0",
-   "title": "ملخص مباراة | بيراميدز × الزمالك | 0/1 | من الجولة الـ 13 بدوري ORA بتعليق مؤمن حسن🎙️",
-   "channel": "ON Sport",
-   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
-   "category": "egypt",
-   "publishedAt": "2026-12-27T22:00:18+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/u6r2uSFqZk0/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=u6r2uSFqZk0",
    "embeddable": true
   }
  ]

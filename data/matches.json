@@ -1,10 +1,18 @@
 {
- "generatedAt": "2027-01-01T07:29:48.943467+03:00",
+ "generatedAt": "2027-01-01T12:32:22.724588+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2027-01-01T07:29:48.943467+03:00",
+  "savedAt": "2027-01-01T12:32:22.724588+03:00",
   "leagues": {
+   "IRQ": {
+    "round": 19,
+    "season": "2026-2027"
+   },
+   "JOR": {
+    "round": 13,
+    "season": "2026-2027"
+   },
    "SAU": {
     "round": 17,
     "season": "2026-2027"
@@ -23,14 +31,6 @@
    },
    "MAR": {
     "round": 9,
-    "season": "2026-2027"
-   },
-   "IRQ": {
-    "round": 19,
-    "season": "2026-2027"
-   },
-   "JOR": {
-    "round": 13,
     "season": "2026-2027"
    }
   }
@@ -136,39 +136,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1657490",
-   "utcDate": "2026-12-30T16:00:00+00:00",
-   "status": "FINISHED",
-   "statusDetail": null,
-   "competition": {
-    "code": "MAR",
-    "name": "الدوري المغربي",
-    "leagueId": 200
-   },
-   "category": "arab",
-   "round": "الجولة 8",
-   "venue": "Stade Municipal de Témara",
-   "homeTeam": {
-    "id": "s138846",
-    "name": "Widad Temara",
-    "shortName": "Widad Temara",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png"
-   },
-   "awayTeam": {
-    "id": "s136404",
-    "name": "Raja Casablanca",
-    "shortName": "Raja Casablanca",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": 1,
-     "away": 1
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1628093",
    "utcDate": "2026-12-30T16:00:00+00:00",
    "status": "FINISHED",
@@ -263,6 +230,39 @@
     "fullTime": {
      "home": 0,
      "away": 0
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1657490",
+   "utcDate": "2026-12-30T16:00:00+00:00",
+   "status": "FINISHED",
+   "statusDetail": null,
+   "competition": {
+    "code": "MAR",
+    "name": "الدوري المغربي",
+    "leagueId": 200
+   },
+   "category": "arab",
+   "round": "الجولة 8",
+   "venue": "Stade Municipal de Témara",
+   "homeTeam": {
+    "id": "s138846",
+    "name": "Widad Temara",
+    "shortName": "Widad Temara",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png"
+   },
+   "awayTeam": {
+    "id": "s136404",
+    "name": "Raja Casablanca",
+    "shortName": "Raja Casablanca",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": 1,
+     "away": 1
     }
    },
    "source": "thesportsdb"
