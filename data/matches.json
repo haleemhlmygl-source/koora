@@ -1,14 +1,10 @@
 {
- "generatedAt": "2027-01-01T02:31:08.180385+03:00",
+ "generatedAt": "2027-01-01T03:19:16.937588+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2027-01-01T02:31:08.180385+03:00",
+  "savedAt": "2027-01-01T03:19:16.937588+03:00",
   "leagues": {
-   "UAE": {
-    "round": 13,
-    "season": "2026-2027"
-   },
    "ALG": {
     "round": 14,
     "season": "2026-2027"
@@ -31,6 +27,10 @@
    },
    "EGY": {
     "round": 14,
+    "season": "2026-2027"
+   },
+   "UAE": {
+    "round": 13,
     "season": "2026-2027"
    }
   }
@@ -1126,72 +1126,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1643090",
-   "utcDate": "2027-01-03T16:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "UAE",
-    "name": "الدوري الإماراتي للمحترفين",
-    "leagueId": 301
-   },
-   "category": "arab",
-   "round": "الجولة 13",
-   "venue": "Hamdan Bin Rashid Stadium",
-   "homeTeam": {
-    "id": "s137841",
-    "name": "Hatta",
-    "shortName": "Hatta",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/lyeqae1613546070.png"
-   },
-   "awayTeam": {
-    "id": "s137828",
-    "name": "Shabab Al-Ahli Dubai",
-    "shortName": "Shabab Al-Ahli Dubai",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/k21gkm1617893374.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1643091",
-   "utcDate": "2027-01-03T16:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "UAE",
-    "name": "الدوري الإماراتي للمحترفين",
-    "leagueId": 301
-   },
-   "category": "arab",
-   "round": "الجولة 13",
-   "venue": "Al Nahyan Stadium",
-   "homeTeam": {
-    "id": "s137836",
-    "name": "Al Wahda",
-    "shortName": "Al Wahda",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/99xc7w1578858847.png"
-   },
-   "awayTeam": {
-    "id": "s137830",
-    "name": "Al Jazira",
-    "shortName": "Al Jazira",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1611483",
    "utcDate": "2027-01-03T16:00:00+00:00",
    "status": "TIMED",
@@ -1248,6 +1182,72 @@
     "name": "ES Ben Aknoun",
     "shortName": "ES Ben Aknoun",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/hfw2sj1688661028.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1643090",
+   "utcDate": "2027-01-03T16:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "UAE",
+    "name": "الدوري الإماراتي للمحترفين",
+    "leagueId": 301
+   },
+   "category": "arab",
+   "round": "الجولة 13",
+   "venue": "Hamdan Bin Rashid Stadium",
+   "homeTeam": {
+    "id": "s137841",
+    "name": "Hatta",
+    "shortName": "Hatta",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/lyeqae1613546070.png"
+   },
+   "awayTeam": {
+    "id": "s137828",
+    "name": "Shabab Al-Ahli Dubai",
+    "shortName": "Shabab Al-Ahli Dubai",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/k21gkm1617893374.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1643091",
+   "utcDate": "2027-01-03T16:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "UAE",
+    "name": "الدوري الإماراتي للمحترفين",
+    "leagueId": 301
+   },
+   "category": "arab",
+   "round": "الجولة 13",
+   "venue": "Al Nahyan Stadium",
+   "homeTeam": {
+    "id": "s137836",
+    "name": "Al Wahda",
+    "shortName": "Al Wahda",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/99xc7w1578858847.png"
+   },
+   "awayTeam": {
+    "id": "s137830",
+    "name": "Al Jazira",
+    "shortName": "Al Jazira",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png"
    },
    "score": {
     "fullTime": {

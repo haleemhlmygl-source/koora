@@ -4,7 +4,7 @@
 <loc>https://nabdkoora.pages.dev/news/results-arab-2026-12-31/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T02:30:59.488525+03:00</news:publication_date>
+<news:publication_date>2027-01-01T03:19:07.643173+03:00</news:publication_date>
 <news:title>نتائج مباريات الكرة العربية أمس الخميس 31 ديسمبر 2026: 5 مباراة و15 هدفًا</news:title>
 </news:news>
 </url>
@@ -12,7 +12,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2027-01-01/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T02:30:59.488525+03:00</news:publication_date>
+<news:publication_date>2027-01-01T03:19:07.643173+03:00</news:publication_date>
 <news:title>مواعيد مباريات الكرة العربية اليوم بتوقيت الرياض: Ghaz Al-Shamal ضد Diyala وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -20,7 +20,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-europe-2027-01-01/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T02:30:59.488525+03:00</news:publication_date>
+<news:publication_date>2027-01-01T03:19:07.643173+03:00</news:publication_date>
 <news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Millwall ضد وولفرهامبتون وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -28,8 +28,32 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-saudi-2027-01-01/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T02:30:59.488525+03:00</news:publication_date>
+<news:publication_date>2027-01-01T03:19:07.643173+03:00</news:publication_date>
 <news:title>مواعيد مباريات السعودية اليوم بتوقيت الرياض: Abha ضد Al-Fateh وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-bl1-2027-01-01/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T03:19:07.643173+03:00</news:publication_date>
+<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-fl1-2027-01-01/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T03:19:07.643173+03:00</news:publication_date>
+<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-pd-2027-01-01/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T03:19:07.643173+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
 </news:news>
 </url>
 <url>
@@ -38,22 +62,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2027-01-01T02:30:59.488525+03:00</news:publication_date>
 <news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-bl1-2027-01-01/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T02:30:59.488525+03:00</news:publication_date>
-<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-fl1-2027-01-01/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T02:30:59.488525+03:00</news:publication_date>
-<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
 </news:news>
 </url>
 <url>
@@ -89,14 +97,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/standings-pd-2027-01-01/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T00:30:11.578359+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nabdkoora.pages.dev/news/standings-pl-2027-01-01/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -118,6 +118,14 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-31T23:57:12+03:00</news:publication_date>
 <news:title>بالفيديو.. حمدالله يفتح النار: &quot;أتقهوى&quot; على من يكرهوني.. ولن يتركوني أكسر رقم ماجد عبدالله</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/mdyr-fny-altaawn-alathad-tfwq-alyna-94ad4d/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-31T23:47:44+03:00</news:publication_date>
+<news:title>مدير فني التعاون: الاتحاد تفوق علينا.. ولا صفقات مؤكدة حتى اللحظة</news:title>
 </news:news>
 </url>
 <url>
@@ -174,6 +182,14 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-31T23:30:26.464463+03:00</news:publication_date>
 <news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/hdya-msthdtha-llnsyry-fysynj-yfth-alnar-1ae317/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2026-12-31T23:27:37+03:00</news:publication_date>
+<news:title>هدية مستحدثة للنصيري.. فيسينج يفتح النار على إلينيخينا: أنت لست ميسي!</news:title>
 </news:news>
 </url>
 <url>
@@ -686,22 +702,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-30T22:30:22.148775+03:00</news:publication_date>
 <news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-fl1-2026-12-30/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T22:30:22.148775+03:00</news:publication_date>
-<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/qd-yjawr-njm-manshstr-ywnaytd-mnbwth-fe7528/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-30T22:22:02+03:00</news:publication_date>
-<news:title>قد يجاور نجم مانشستر يونايتد.. منبوذ الهلال على رادار نادٍ إنجليزي مستحدث</news:title>
 </news:news>
 </url>
 </urlset>
