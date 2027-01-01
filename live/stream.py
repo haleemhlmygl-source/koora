@@ -315,12 +315,58 @@ def poll_espn():
             return
     log("ESPN: match not found in Egypt Cup scoreboard")
 
+LIVESCORE_URL = ("https://prod-public-api.livescore.com/v1/api/app/date/"
+                 "soccer/20270101/2?countryCode=EG&locale=en")
+_ls_logged = [False]
+def poll_livescore():
+    try:
+        req = urllib.request.Request(LIVESCORE_URL, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            data = json.loads(r.read().decode("utf-8"))
+    except Exception as e:
+        log("Livescore poll failed:", type(e).__name__)
+        return
+    for stg in data.get("Stages", []):
+        for e in stg.get("Events", []):
+            names = [t.get("Nm", "") for t in e.get("T1", []) + e.get("T2", [])]
+            if not any("Ahly" in n for n in names):
+                continue
+            if not any(("Petrojet" in n or "Suez" in n) for n in names):
+                continue
+            if not _ls_logged[0]:
+                _ls_logged[0] = True
+                log("Livescore match found:", stg.get("Cnm"), stg.get("Snm"),
+                    json.dumps(e, ensure_ascii=False)[:400])
+            ST.feed = True
+            eps = str(e.get("Eps", "NS"))
+            home = int(e.get("Tr1") or 0); away = int(e.get("Tr2") or 0)
+            minute = None
+            if eps.rstrip("'").isdigit():
+                minute = int(eps.rstrip("'"))
+            phase = {"NS": "pre", "HT": "halftime", "FT": "full", "AET": "full",
+                     "AP": "full", "ET": "extra", "Pen": "pens"}.get(eps)
+            if phase is None:
+                phase = "second" if (minute and minute > 45) or ST.phase in ("halftime", "second") else "first"
+            status = {"pre": "قبل المباراة", "halftime": "استراحة الشوط الأول",
+                      "full": "انتهت المباراة", "extra": "وقت إضافي",
+                      "pens": "ركلات الترجيح"}.get(phase)
+            if status is None:
+                status = f"المباراة جارية - الدقيقة {minute}" if minute else "المباراة جارية"
+            apply_event({"home": home, "away": away, "phase": phase,
+                         "minute": minute, "status": status,
+                         "headline": f"النتيجة الآن: {HOME} {home} - {away} {AWAY}"},
+                        "livescore")
+            return
+    log("Livescore: match not found")
+
 def poller(mode):
     n = 0
     while not STOP.is_set():
         poll_manual()
         if mode == "live" and n % 2 == 0:
-            poll_espn()
+            poll_livescore()
+            if not ST.feed:
+                poll_espn()
         n += 1
         STOP.wait(15)
 
