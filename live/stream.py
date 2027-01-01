@@ -69,6 +69,7 @@ ST = State()
 SPEAK_Q = queue.Queue()      # (text, clip_name)
 AUDIO_Q = queue.Queue()      # pcm bytes
 LAST_SPOKE = [0.0]
+_TTS_LOCK = threading.Lock()
 STOP = threading.Event()
 
 # ---------------- scene ----------------
@@ -136,6 +137,10 @@ def load_clips():
 
 _edge_ok = [None]
 def tts_pcm(text):
+    with _TTS_LOCK:
+        return _tts_pcm_locked(text)
+
+def _tts_pcm_locked(text):
     """Generate speech with edge-tts; return pcm or None."""
     if _edge_ok[0] is False:
         return None
@@ -190,7 +195,15 @@ def speak(text, clip=None):
     SPEAK_Q.put((text, clip))
 
 def audio_writer(wfd):
-    silence = b"\x00" * (SR * 4 // 10)   # 0.1s
+    # Very low pink-ish noise instead of digital silence, so YouTube does
+    # not flag audio bitrate 0 between commentary phrases.
+    import random, struct
+    rnd = random.Random(7); last = 0.0; vals = []
+    for _ in range(SR // 10):
+        last = 0.98 * last + 0.02 * rnd.uniform(-1, 1)
+        v = int(max(-1, min(1, last * 3)) * 220)  # ~ -43 dB
+        vals.append(struct.pack("<hh", v, v))
+    silence = b"".join(vals)
     buf = b""
     start = time.monotonic(); sent = 0
     with os.fdopen(wfd, "wb") as f:
