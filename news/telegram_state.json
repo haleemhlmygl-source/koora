@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "hzyma-alswbr-tshal-alghdb-dawa-ahlawya-35019c",
-  "bhdwr-fynysyws-wfalfyrdy-mwrynyw-yqdm-wad-0402e3",
-  "reys-alnsr-rwnaldw-la-yzal-afdl-4d4d36",
   "khsara-alswbr-alnsr-abw-alshamat-yqta-5caedf",
   "tlb-aajl-wqrarat-mrtqba-alzmalk-ywasl-950bad",
   "kwman-yhtfl-blqb-alswbr-alnsr-nlab-384a16",
@@ -399,7 +396,10 @@
   "nywm-ykhtf-taadla-qatla-alahly-wydyq-f18449",
   "khbyr-thkymy-ynhy-aljdl-hl-asthq-77685e",
   "alhlal-ynhy-dyrby-alryad-alnsr-wybtad-4d9d34",
-  "hl-yrhl-symywny-atltykw-mdryd-almdyr-78a426"
+  "hl-yrhl-symywny-atltykw-mdryd-almdyr-78a426",
+  "ahly-suez-cup-20270101",
+  "njm-ryal-mdryd-ywjh-sdma-lmwrynyw-d7c60f",
+  "mzrawy-yrfd-aldwry-altrky-wyfdl-alrhyl-7c001c"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -558,7 +558,9 @@
   "y-V6bOYlNvQ",
   "Kp6hq21A7qY",
   "_snEnxGji-E",
-  "sZoQSnZS_dk"
+  "sZoQSnZS_dk",
+  "n-Zsyj-TmDE",
+  "Jw0D5ajr6E0"
  ],
  "match_ids": [
   "x1603051",
@@ -640,7 +642,8 @@
   "x1603120",
   "x1603116",
   "x1628096",
-  "x1603124"
+  "x1603124",
+  "x1603122"
  ],
  "fixtures_date": "2027-01-01",
  "welcomed": true,

@@ -1,7 +1,18 @@
 {
- "generatedAt": "2027-01-01T21:30:55.018399+03:00",
+ "generatedAt": "2027-01-01T22:20:17.246333+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "n-Zsyj-TmDE",
+   "title": "أهداف المباراة: النصر ضد الهلال 0-1 | الجولة 17 من دوري روشن السعودي",
+   "channel": "رياضة ثمانية",
+   "channelId": "UCj-2hfXdYPPNcLqcBeW3y8g",
+   "category": "saudi",
+   "publishedAt": "2027-01-01T18:44:49+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/n-Zsyj-TmDE/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=n-Zsyj-TmDE",
+   "embeddable": true
+  },
   {
    "id": "_snEnxGji-E",
    "title": "ملخص مباراة | الأهلي - م. السويس بتروجيت | 0/2 | في دور الـ 16 من كأس مصر",
@@ -649,17 +660,6 @@
    "publishedAt": "2026-12-28T22:27:47+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/0zqst4IB7hI/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=0zqst4IB7hI",
-   "embeddable": true
-  },
-  {
-   "id": "TfBgNkUlzns",
-   "title": "من القاهرة - محمد فضل يكشف تفاصيل فنية في هدف الأهلي الثاني أمام الاتحاد",
-   "channel": "ON Sport",
-   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
-   "category": "egypt",
-   "publishedAt": "2026-12-28T22:09:29+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/TfBgNkUlzns/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=TfBgNkUlzns",
    "embeddable": true
   }
  ]

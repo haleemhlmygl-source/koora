@@ -1,14 +1,10 @@
 {
- "generatedAt": "2027-01-01T21:31:05.768074+03:00",
+ "generatedAt": "2027-01-01T22:20:25.936123+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2027-01-01T21:31:05.768074+03:00",
+  "savedAt": "2027-01-01T22:20:25.936123+03:00",
   "leagues": {
-   "SAU": {
-    "round": 17,
-    "season": "2026-2027"
-   },
    "EGY": {
     "round": 14,
     "season": "2026-2027"
@@ -31,6 +27,10 @@
    },
    "JOR": {
     "round": 13,
+    "season": "2026-2027"
+   },
+   "SAU": {
+    "round": 17,
     "season": "2026-2027"
    }
   }
@@ -1062,7 +1062,7 @@
   {
    "id": "x1603122",
    "utcDate": "2027-01-01T16:30:00+00:00",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "statusDetail": null,
    "competition": {
     "code": "SAU",

@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nabdkoora.pages.dev/news/ahly-suez-cup-20270101/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T20:50:00+03:00</news:publication_date>
+<news:title>الأهلي يهزم منتخب السويس 2-0 في الوقت الإضافي ويتأهل لربع نهائي كأس مصر</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/results-arab-2026-12-31/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T21:30:57.227688+03:00</news:publication_date>
+<news:publication_date>2027-01-01T22:20:18.558415+03:00</news:publication_date>
 <news:title>نتائج مباريات الكرة العربية أمس الخميس 31 ديسمبر 2026: 5 مباراة و15 هدفًا</news:title>
 </news:news>
 </url>
@@ -12,7 +20,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2027-01-01/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T21:30:57.227688+03:00</news:publication_date>
+<news:publication_date>2027-01-01T22:20:18.558415+03:00</news:publication_date>
 <news:title>مواعيد مباريات الكرة العربية غدًا بتوقيت الرياض: Al Dhafra ضد Ajman وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -20,8 +28,56 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-europe-2027-01-01/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T21:30:57.227688+03:00</news:publication_date>
+<news:publication_date>2027-01-01T22:20:18.558415+03:00</news:publication_date>
 <news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: بيرنلي ضد Sheffield Utd وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-bl1-2027-01-01/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T22:20:18.558415+03:00</news:publication_date>
+<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-sa-2027-01-01/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T22:20:18.558415+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-fl1-2027-01-01/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T22:20:18.558415+03:00</news:publication_date>
+<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/njm-ryal-mdryd-ywjh-sdma-lmwrynyw-d7c60f/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T22:18:00+03:00</news:publication_date>
+<news:title>نجم ريال مدريد يوجه صدمة لمورينيو: &quot;لن أعود لأجلس على الدكة&quot;</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/mzrawy-yrfd-aldwry-altrky-wyfdl-alrhyl-7c001c/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T21:45:55+03:00</news:publication_date>
+<news:title>مزراوي يرفض الدوري التركي.. ويفضل الرحيل إلى عملاق إيطالي</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/ma-hw-tarykh-mwajhat-alhlal-walnsr-03e0e4/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T21:31:11+03:00</news:publication_date>
+<news:title>ما هو تاريخ مواجهات الهلال والنصر في ديربي الرياض بجميع البطولات؟</news:title>
 </news:news>
 </url>
 <url>
@@ -30,22 +86,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2027-01-01T21:30:57.227688+03:00</news:publication_date>
 <news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 6 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-bl1-2027-01-01/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T21:30:57.227688+03:00</news:publication_date>
-<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-sa-2027-01-01/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T21:30:57.227688+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
 </news:news>
 </url>
 <url>
@@ -81,6 +121,14 @@
 </news:news>
 </url>
 <url>
+<loc>https://nabdkoora.pages.dev/news/flyk-yzf-bshra-sara-ljmahyr-brshlwna-2dc1ee/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T20:59:59+03:00</news:publication_date>
+<news:title>فليك يزف بشرى سارة لجماهير برشلونة</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/mdyr-fny-isbanywl-wdat-brshlwna-sawbat-11a4a2/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -97,6 +145,14 @@
 </news:news>
 </url>
 <url>
+<loc>https://nabdkoora.pages.dev/news/rwnaldw-ydya-frstyn-bdqyqa-wahda-wytsbb-380bb4/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-01T20:33:27+03:00</news:publication_date>
+<news:title>رونالدو يضيع فرصتين بدقيقة واحدة.. ويتسبب في إنذار بونو</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nabdkoora.pages.dev/news/la-yhm-asm-almsabqa-amwrym-ykshf-f89cd4/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
@@ -105,11 +161,11 @@
 </news:news>
 </url>
 <url>
-<loc>https://nabdkoora.pages.dev/news/standings-fl1-2027-01-01/</loc>
+<loc>https://nabdkoora.pages.dev/news/drba-hjwmya-lmanshstr-ywnaytd-njm-lyfrbwl-2716e8/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-01T19:37:16.522086+03:00</news:publication_date>
-<news:title>ترتيب الدوري الفرنسي اليوم: باريس سان جيرمان في الصدارة بفارق 8 نقطة</news:title>
+<news:publication_date>2027-01-01T20:21:49+03:00</news:publication_date>
+<news:title>ضربة هجومية لمانشستر يونايتد.. نجم ليفربول السابق يرفض عرض بوتشيتينو</news:title>
 </news:news>
 </url>
 <url>
@@ -622,54 +678,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2026-12-31T19:11:51+03:00</news:publication_date>
 <news:title>حيرة تكتيكية.. معضلة دفاعية تحاصر فليك قبل الديربي</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/labwrta-ytlq-amnyat-mtyna-lbrshlwna-2027-ef208f/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T18:29:10+03:00</news:publication_date>
-<news:title>لابورتا يطلق 3 أمنيات متينة لبرشلونة في 2027</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/kwrtwa-ykhrj-brsala-ljmahyr-ryal-mdryd-d15209/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T18:25:31+03:00</news:publication_date>
-<news:title>كورتوا يخرج برسالة لجماهير ريال مدريد بعد المشكلة البدنية.. ويعلن موعد العودة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/alshrqya-inby-yfjr-almfajaa-wytyh-balzmalk-87373f/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T18:04:34+03:00</news:publication_date>
-<news:title>الشرقية إنبي يفجر المفاجأة ويطيح بالزمالك من كأس مصر</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/alfth-yda-alrtwsh-alakhyra-atfaq-fynaldwm-90f740/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T17:55:50+03:00</news:publication_date>
-<news:title>الفتح يضع الرتوش الأخيرة على اتفاق فينالدوم</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/akadymya-mhmd-alsads-abwab-brshlwna-ilyas-0cf8f6/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T17:30:00+03:00</news:publication_date>
-<news:title>من أكاديمية محمد السادس إلى أبواب برشلونة.. من إلياس حيداوي ولماذا تتنافس أندية أوروبا على ضمه؟</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/khyana-qryba-dwnarwma-yard-tdhya-wasaa-1e3834/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2026-12-31T17:29:29+03:00</news:publication_date>
-<news:title>&quot;خيانة قريبة&quot;، دوناروما يعرض تضحية واسعة للرحيل عن مانشستر سيتي</news:title>
 </news:news>
 </url>
 </urlset>
