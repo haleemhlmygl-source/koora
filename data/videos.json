@@ -1,7 +1,18 @@
 {
- "generatedAt": "2027-01-01T12:32:14.261865+03:00",
+ "generatedAt": "2027-01-01T17:06:31.485049+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "-BMTjK1KAtM",
+   "title": "EVERY GOAL & ASSIST By Nico Paz This Season | Serie A 2026/27",
+   "channel": "Serie A",
+   "channelId": "UCBJeMCIeLQos7wacox4hmLQ",
+   "category": "europe",
+   "publishedAt": "2027-01-01T14:00:20+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/-BMTjK1KAtM/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=-BMTjK1KAtM",
+   "embeddable": true
+  },
   {
    "id": "20t7cGT4NNI",
    "title": "Every Pio Esposito goal in Serie A Enilive this season so far 🎞️",
@@ -649,17 +660,6 @@
    "publishedAt": "2026-12-27T23:30:23+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/PCSpyQZQ040/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=PCSpyQZQ040",
-   "embeddable": true
-  },
-  {
-   "id": "OuRg2vMmrkU",
-   "title": "شاهد أهداف | بيراميدز - الزمالك | 0/1 | في الجولة الـ 13 من دوري ORA بـ تعليق طارق الأدور",
-   "channel": "ON Sport",
-   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
-   "category": "egypt",
-   "publishedAt": "2026-12-27T23:00:33+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/OuRg2vMmrkU/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=OuRg2vMmrkU",
    "embeddable": true
   }
  ]
