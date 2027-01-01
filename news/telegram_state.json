@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "nsf-qrn-alikhfaq-ab-tarykhy-thqyl-8bf17b",
-  "almsaeb-la-taty-frada-sdma-jdyda-9602f7",
-  "hqyqa-mzaam-astbaad-brshlwna-dwry-abtal-70006f",
   "mkhawf-jmahyr-alsyty-ttfaqm-rsala-aajla-d10662",
   "qwnya-sbwr-altrky-ystghna-almsry-mstfa-f7cf45",
   "la-aarf-mta-syhdth-thlk-maryska-53e9aa",
@@ -399,7 +396,10 @@
   "mwrynyw-yfth-bab-rhyl-njm-alryal-cad80c",
   "standings-pl-2027-01-01",
   "mshkla-bdnya-indryk-tfth-albab-lqta-a48278",
-  "ghyabat-mfajea-trbk-hsabat-alahly-mwajha-e0d7b7"
+  "ghyabat-mfajea-trbk-hsabat-alahly-mwajha-e0d7b7",
+  "frman-mwrynyw-ryal-mdryd-yfkr-qrara-148198",
+  "balfydyw-hmdallh-yfth-alnar-atqhwa-ykrhwny-fad06e",
+  "mdyr-fny-altaawn-alathad-tfwq-alyna-94ad4d"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -547,7 +547,9 @@
   "Dcfl_Smn9NE",
   "gro3UR-mQCc",
   "YZbjY8bHTCU",
-  "GpF5rMTailQ"
+  "GpF5rMTailQ",
+  "GfgHPyb4jok",
+  "yecV3bxC6wc"
  ],
  "match_ids": [
   "x1603051",
@@ -628,7 +630,7 @@
   "x1628097",
   "x1603120"
  ],
- "fixtures_date": "2026-12-31",
+ "fixtures_date": "2027-01-01",
  "welcomed": true,
  "hasad_2026_posted": true,
  "boxing_day_2026_posted": true
