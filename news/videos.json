@@ -1,7 +1,29 @@
 {
- "generatedAt": "2027-01-01T17:06:31.485049+03:00",
+ "generatedAt": "2027-01-01T18:30:28.555025+03:00",
  "note": "فيديوهات مضمّنة رسميًا من قنوات دوريات وناقلين رسميين على يوتيوب؛ ملك أصحابها وتُعرض بالتضمين فقط.",
  "items": [
+  {
+   "id": "5P1I3kLsHDc",
+   "title": "هدفان بتوقيع باتشواي.. وثلاث نقاط لأبها مع بداية العام الجديد 🇧🇪⚽️⚽️",
+   "channel": "دوري روشن السعودي",
+   "channelId": "UCqXAWrjSgLb0EPa_icPt-pw",
+   "category": "saudi",
+   "publishedAt": "2027-01-01T15:00:34+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/5P1I3kLsHDc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=5P1I3kLsHDc",
+   "embeddable": true
+  },
+  {
+   "id": "Y57jWk3WLTA",
+   "title": "BEST Champions League Goals From 2026",
+   "channel": "UEFA",
+   "channelId": "UCyGa1YEx9ST66rYrJTGIKOw",
+   "category": "europe",
+   "publishedAt": "2027-01-01T15:00:03+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Y57jWk3WLTA/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Y57jWk3WLTA",
+   "embeddable": true
+  },
   {
    "id": "-BMTjK1KAtM",
    "title": "EVERY GOAL & ASSIST By Nico Paz This Season | Serie A 2026/27",
@@ -11,6 +33,17 @@
    "publishedAt": "2027-01-01T14:00:20+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/-BMTjK1KAtM/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=-BMTjK1KAtM",
+   "embeddable": true
+  },
+  {
+   "id": "fC0QxNXc05s",
+   "title": "CELTA 4-1 RC DEPORTIVO 2016/17 | Resumen ampliado",
+   "channel": "LALIGA",
+   "channelId": "UCTv-XvfzLX3i4IGWAm4sbmA",
+   "category": "europe",
+   "publishedAt": "2027-01-01T14:00:03+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/fC0QxNXc05s/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=fC0QxNXc05s",
    "embeddable": true
   },
   {
@@ -627,39 +660,6 @@
    "publishedAt": "2026-12-28T15:00:04+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/GOfdqT4wac4/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=GOfdqT4wac4",
-   "embeddable": true
-  },
-  {
-   "id": "rA8C3twR6YA",
-   "title": "أهداف مباراة | بيراميدز × الزمالك | 0/1 | من الجولة الـ 13 بدوري ORA بتعليق محمد مصطفى عفيفي🎙️",
-   "channel": "ON Sport",
-   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
-   "category": "egypt",
-   "publishedAt": "2026-12-28T00:30:34+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/rA8C3twR6YA/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=rA8C3twR6YA",
-   "embeddable": true
-  },
-  {
-   "id": "q2NAxZXM52w",
-   "title": "EVERY Goal from Matchweek 17 | 2026/27 Premier League Highlights",
-   "channel": "Premier League",
-   "channelId": "UCG5qGWdu8nIRZqJ_GgDwQ-w",
-   "category": "europe",
-   "publishedAt": "2026-12-28T00:00:18+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/q2NAxZXM52w/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=q2NAxZXM52w",
-   "embeddable": true
-  },
-  {
-   "id": "PCSpyQZQ040",
-   "title": "أهداف مباراة | بيراميدز × الزمالك | 0/1 | من الجولة الـ 13 بدوري ORA بتعليق مؤمن حسن🎙️",
-   "channel": "ON Sport",
-   "channelId": "UCo2TvjBHS1BtyIkeGGTMe6w",
-   "category": "egypt",
-   "publishedAt": "2026-12-27T23:30:23+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/PCSpyQZQ040/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=PCSpyQZQ040",
    "embeddable": true
   }
  ]

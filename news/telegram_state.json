@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "khsr-alahly-ftdrr-alhlal-jmahyr-alnsr-64db16",
-  "fixtures-egypt-2026-12-24",
-  "manshstr-ywnaytd-yatrf-bakhtaeh-twny-wmkhawf-17280b",
   "ljna-hkam-jdyda-wthqyq-aajl-alzmalk-6c1069",
   "ryal-mdryd-amlaq-awrwby-yhne-krystyanw-dca728",
   "rghm-atfaqh-alsyty-brshlwna-yntzr-frsth-65496f",
@@ -399,7 +396,10 @@
   "alnsr-sanha-tarykhya-lmaadla-alhlal-aldyrby-6fc48e",
   "flyk-ynhy-mwqf-yamal-wjarsya-aldyrby-a62e2f",
   "dyrby-alnsr-alhlal-yfaje-inzajy-bastqbal-a8250f",
-  "thrk-mzdwj-barys-yjhz-amwalh-lthsyn-305540"
+  "thrk-mzdwj-barys-yjhz-amwalh-lthsyn-305540",
+  "bwtshytynw-yrd-bwjba-wyojl-anha-msyr-7020e1",
+  "alathad-ythrk-bqwa-atfaq-jzaerya-manshstr-58a35f",
+  "ljna-alhkam-tnhy-jdl-zlm-alzmalk-8dff6d"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -552,7 +552,9 @@
   "yecV3bxC6wc",
   "k_vg0Ie50uU",
   "20t7cGT4NNI",
-  "-BMTjK1KAtM"
+  "-BMTjK1KAtM",
+  "5P1I3kLsHDc",
+  "Y57jWk3WLTA"
  ],
  "match_ids": [
   "x1603051",
@@ -631,7 +633,9 @@
   "x1628089",
   "x1603121",
   "x1628097",
-  "x1603120"
+  "x1603120",
+  "x1603116",
+  "x1628096"
  ],
  "fixtures_date": "2027-01-01",
  "welcomed": true,
