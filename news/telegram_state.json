@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "awda-qryba-lsaka-wthdyd-msyr-mwskyra-f53006",
-  "bdat-baltmrd-wantht-balthhb-rhla-rwnaldw-37ac0e",
-  "astwrtna-ryal-mdryd-ytghna-bttwyj-krystyanw-2faa85",
   "lwys-inryky-ykshf-asbab-wra-abtaadh-4b132e",
   "qwnya-sbwr-ysdm-njmh-almsry-mstfa-237a6a",
   "hs-fkahy-laft-hktha-skhr-tshyzny-0c281f",
@@ -399,7 +396,10 @@
   "mzrawy-yrfd-aldwry-altrky-wyfdl-alrhyl-7c001c",
   "fixtures-arab-2027-01-02",
   "fixtures-europe-2027-01-02",
-  "standings-pd-2027-01-02"
+  "standings-pd-2027-01-02",
+  "standings-pl-2027-01-02",
+  "standings-bl1-2027-01-02",
+  "standings-fl1-2027-01-02"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -562,7 +562,9 @@
   "n-Zsyj-TmDE",
   "Jw0D5ajr6E0",
   "T45UDRkOxF4",
-  "3_GAQbEuB7c"
+  "3_GAQbEuB7c",
+  "J9YYmTpYhtA",
+  "Lk4wXyNeQ_c"
  ],
  "match_ids": [
   "x1603051",
