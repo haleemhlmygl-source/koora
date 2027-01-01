@@ -1751,8 +1751,8 @@ def _inject_static_news(items):
 def _inject_static_home(items):
     """أحدث العناوين الحقيقية ثابتة في الرئيسية حتى يراها الزاحف
     دون انتظار JavaScript؛ تُحدَّث مع كل دورة ساعية. الأخبار المعاد
-    صياغتها فقط (kind=rewritten)، دون مولّدة المواعيد والنتائج
-    ودون تكرار العنوان."""
+    صياغتها (kind=rewritten) واليدوية (kind=manual) مع تقديم
+    اليدوية، دون مولّدة المواعيد والنتائج ودون تكرار العنوان."""
     page = ROOT / "index.html"
     try:
         html_text = page.read_text(encoding="utf-8")
@@ -1762,9 +1762,11 @@ def _inject_static_home(items):
     if start not in html_text or end not in html_text:
         return 0
     seen, rows = set(), []
-    for item in sorted(items, key=lambda i: i.get("publishedAt") or "",
-                       reverse=True):
-        if item.get("kind") != "rewritten":
+    ordered = sorted(items, key=lambda i: i.get("publishedAt") or "",
+                     reverse=True)
+    ordered.sort(key=lambda i: 0 if i.get("kind") == "manual" else 1)
+    for item in ordered:
+        if item.get("kind") not in ("rewritten", "manual"):
             continue
         title = (item.get("title") or "").strip()
         if not title or title in seen:
@@ -1953,7 +1955,18 @@ def main():
     existing = load_existing()
     existing_ids = {i.get("id") for i in existing.get("items") or []}
     standings = fetch_standings(existing_ids, today, now.hour) if europe else []
-    old_items_all = [i for i in existing.get("items") or [] if i.get("generated")]
+    # الأخبار اليدوية (من تحرير الموقع) تُحفظ كما هي: لا تنقية ولا
+    # إعادة صياغة ولا حذف في دورات التحديث، وتتقدم القائمة دائمًا.
+    manual_items = []
+    _seen_manual = set()
+    for _i in existing.get("items") or []:
+        if (_i.get("kind") == "manual" or _i.get("generated") is False) \
+                and _i.get("id") and _i.get("id") not in _seen_manual:
+            _seen_manual.add(_i.get("id"))
+            manual_items.append(_i)
+    manual_items.sort(key=lambda i: i.get("publishedAt") or "", reverse=True)
+    old_items_all = [i for i in existing.get("items") or []
+                     if i.get("generated") and i.get("id") not in _seen_manual]
     # تنقية ذاتية: أي موجز غير رياضي تسرّب سابقًا يُحذف من القائمة،
     # فتُحذف صفحته الثابتة وتخرج من الخرائط والخلاصة في نفس الدورة.
     old_items = [i for i in old_items_all
@@ -2001,7 +2014,7 @@ def main():
     if not generated and not rewritten and not purged:
         if all(_is_complete(i) for i in old_items):
             warn("لا بيانات مباريات ولا أخبار جديدة متاحة الآن؛ أبقينا مقالات GoalZone الحالية دون تغيير.")
-            generate_seo_files(old_items)
+            generate_seo_files(manual_items + old_items)
             return 0
         # أخبار ناقصة بلا بيانات جديدة: نكمل للتنقية أدناه حتى تختفي.
     generated = generated + rewritten
@@ -2019,17 +2032,22 @@ def main():
                        key=lambda i: i.get("publishedAt") or "", reverse=True)
     rewritten_items = [i for i in all_items if i.get("kind") == "rewritten"][:MAX_REWRITTEN]
     match_items = [i for i in all_items if i.get("kind") != "rewritten"]
-    items = sorted(rewritten_items + match_items,
-                   key=lambda i: i.get("publishedAt") or "", reverse=True)[:MAX_GENERATED]
+    generated_items = sorted(rewritten_items + match_items,
+                             key=lambda i: i.get("publishedAt") or "",
+                             reverse=True)[:MAX_GENERATED]
+    # اليدوية أولًا ولا تُحتسب ضمن حد الأخبار المولدة.
+    items = manual_items + [i for i in generated_items
+                            if i.get("id") not in _seen_manual]
     # لا خبر ناقص معروض: ما لم يُستكمل بصدق يخرج من العرض والخرائط
     # والخلاصة، وتُحذف صفحته في generate_seo_files في الدورة نفسها.
-    complete = [i for i in items if _is_complete(i)]
+    complete = [i for i in items
+                if i.get("id") in _seen_manual or _is_complete(i)]
     if len(complete) < len(items):
         warn(f"أخفينا {len(items) - len(complete)} خبرًا ناقصًا لم يمكن استكماله.")
         purged += len(items) - len(complete)
     items = complete
 
-    if items == old_items and not purged:
+    if items == manual_items + old_items and not purged:
         seo_changed = generate_seo_files(items)
         print(f"مقالات GoalZone لم تتغير؛ ملفات SEO المحدثة: {seo_changed}.")
         return 0
