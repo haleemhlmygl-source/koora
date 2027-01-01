@@ -453,7 +453,7 @@ def main():
         if tm.exists():
             try: mins = int(tm.read_text().strip())
             except ValueError: mins = 0
-            if 1 <= mins <= 15:
+            if 1 <= mins <= 200:
                 a.seconds = mins * 60
                 log(f"test window extended to {mins} minutes")
 
