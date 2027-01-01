@@ -24,6 +24,14 @@
    "status": "FINISHED",
    "date": "2026-12-30"
   },
+  "x1657490": {
+   "score": [
+    1,
+    1
+   ],
+   "status": "FINISHED",
+   "date": "2026-12-30"
+  },
   "x1628093": {
    "score": [
     1,
@@ -44,14 +52,6 @@
    "score": [
     0,
     0
-   ],
-   "status": "FINISHED",
-   "date": "2026-12-30"
-  },
-  "x1657490": {
-   "score": [
-    1,
-    1
    ],
    "status": "FINISHED",
    "date": "2026-12-30"
@@ -274,11 +274,6 @@
    "status": "SCHEDULED",
    "date": "2027-01-01"
   },
-  "562050": {
-   "score": null,
-   "status": "SCHEDULED",
-   "date": "2027-01-01"
-  },
   "562060": {
    "score": null,
    "status": "SCHEDULED",
@@ -295,6 +290,11 @@
    "date": "2027-01-01"
   },
   "562054": {
+   "score": null,
+   "status": "SCHEDULED",
+   "date": "2027-01-01"
+  },
+  "562050": {
    "score": null,
    "status": "SCHEDULED",
    "date": "2027-01-01"
@@ -348,21 +348,20 @@
   "alfth-yda-alrtwsh-alakhyra-atfaq-fynaldwm-90f740",
   "alkaltshyw-atfaq-hjwmya-tqthm-hsabat-bayrn-ce049a",
   "almghrby-hmd-allh-ytrba-arsh-hdafy-270d79",
+  "almrykh-alswdany-ydm-mdyr-fny-mhajmy-6322f7",
   "alnjwm-alshbab-mshkla-bdnya-msthdtha-thz-768647",
+  "alnsr-sanha-tarykhya-lmaadla-alhlal-aldyrby-6fc48e",
   "alnsr-yfqd-njmh-aldyrby-almrtqb-10e72c",
+  "alrghm-aladawa-altarykhya-njm-lyfrbwl-yrfd-e7712d",
   "alshrqya-inby-yfjr-almfajaa-wytyh-balzmalk-87373f",
-  "arbylwa-yntzr-aliqala-wfwlham-yfadl-asma-d2c90b",
-  "arsnal-yrja-ltryq-alantsarat-bisqat-fwlham-ffeb5c",
   "asttlaa-ktalwny-ryal-mdryd-lys-mdhsha-2349f2",
   "balfydyw-aljzaery-jwan-hjam-ywjh-rsala-409523",
   "balfydyw-alnsyry-yaaqb-hmdallh-wydrb-rwnaldw-16d719",
-  "balfydyw-htha-ma-jnah-mynjz-lyfrbwl-a8c8a4",
   "balfydyw-matmd-jmal-ykshf-sr-khrwj-dd5fd9",
-  "balfydyw-rashfwrd-ydrb-mbkra-wbrwnw-yshh-65c85e",
-  "balfydyw-tshylsy-ydhs-ibswytsh-brbaaya-dwn-116f02",
   "bantzar-alialan-alrsmy-brshlwna-ytwsl-latfaq-8550b5",
   "bqmys-khas-hmdallh-ykshf-sbb-adm-8a2f58",
   "bwaba-alhb-alakbr-alathad-ytwj-hmdallh-9a33c1",
+  "dka-brshlwna-ktaba-altarykh-twrys-yfaje-63fe89",
   "fixtures-arab-2027-01-01",
   "fixtures-europe-2026-12-31",
   "fixtures-europe-2027-01-01",
@@ -386,17 +385,20 @@
   "lyfandwfsky-yrja-lltdrb-brshlwna-fma-alqsa-2c4143",
   "lys-alnsyry-mhtrf-alathad-yqtrb-alrhyl-320bd0",
   "ma-alaqa-brshlwna-alfaryz-ywda-2026-aef8fb",
+  "mdyr-fny-isbany-wmwahb-awrwba-kyf-842dc9",
   "mdyr-fny-karatyh-bakstany-ynhal-ballkmat-ca9a40",
   "mfajaa-tlwh-alafq-dyrby-alryad-alhlal-a67de4",
   "mshkla-bdnya-indryk-tfth-albab-lqta-a48278",
   "mshkla-bdnya-khtyra-wjraha-aajla-antha-c84d14",
   "mshkla-bdnya-qlbt-almwazyn-mylan-ynhy-a26e97",
   "mwda-almshkla-albdnya-alqdyma-ryal-mdryd-f73180",
+  "mwdrytsh-ythyr-alghmwd-hwl-mstqblh-wywjh-3daf84",
   "mwqf-salm-aldwsry-dyrby-alhlal-walnsr-f2d962",
   "mwrynyw-yfth-bab-rhyl-njm-alryal-cad80c",
   "mysy-wrwnaldw-2026-antsr-marka-alarqam-e1b22d",
   "njm-intr-mylan-yatrf-lst-mwhba-bdbc1f",
   "njm-ktalwny-ydyr-zhrh-lamwal-aldwry-f2dbc7",
+  "qma-alsfaqsy-walmnstyry-tshal-sraa-qma-978392",
   "rashfwrd-yrbk-hsabat-manshstr-ywnaytd-mstqblh-d4fdd6",
   "results-arab-2026-12-29",
   "results-arab-2026-12-30",
@@ -417,8 +419,6 @@
   "standings-pl-2027-01-01",
   "standings-sa-2026-12-31",
   "standings-sa-2027-01-01",
-  "swq-alantqalat-alshtwya-2027-mta-ybda-14bb49",
-  "swq-alantqalat-alshtwya-2027-mta-ybda-ef75f2",
   "tghyr-kl-shy-alijaza-fynysyws-yrja-b91f47",
   "thd-mkhtlf-brshlwna-yrahn-sjl-flyk-ed9b39",
   "thnaey-ryal-mdryd-ytkhlf-almran-alahtfaly-712a0e",
@@ -426,7 +426,6 @@
   "wad-fawfa-fysynj-ynsr-alnsyry-marka-87c935"
  ],
  "sent": [
-  "2026-12-26T21:03:23.170072+03:00",
   "2026-12-26T21:03:23.170072+03:00",
   "2026-12-26T21:03:23.170072+03:00",
   "2026-12-26T22:33:43.995240+03:00",
@@ -525,7 +524,8 @@
   "2026-12-31T15:32:27.038677+03:00",
   "2026-12-31T17:33:00.408966+03:00",
   "2026-12-31T17:33:00.408966+03:00",
-  "2027-01-01T12:34:17.491676+03:00"
+  "2027-01-01T12:34:17.491676+03:00",
+  "2027-01-01T14:06:04.760368+03:00"
  ],
  "test_nonce": "test-2026-12-22-night2"
 }
