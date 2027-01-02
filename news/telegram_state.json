@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "rhm-almaanaa-thnaey-althhb-ynqth-alnsr-d969e0",
-  "alfrsa-sanha-njm-almanya-bat-mtaha-5eb8dd",
-  "rsmya-trabzwn-yaln-twslh-latfaq-mrshh-6ea83d",
   "alsyty-wnywkasl-alswra-thrk-rsmy-brshlwna-f51f1d",
   "fynysyws-arsnal-myrswn-hthh-sfqa-tqwdna-1b7e75",
   "mwhba-dwry-jwy-jwhra-nsrawya-tsta-efbec8",
@@ -399,7 +396,10 @@
   "njm-albrymyrlyj-alsabq-yhthr-aqwba-alsyty-15477b",
   "inryky-ykshf-alkwalys-ghyrt-tdrybat-brshlwna-0dbd0d",
   "almfawdat-ttqdm-nad-mfaje-ynqd-hmza-4249e7",
-  "htm-tarykh-alahly-wanha-aalmya-alnsr-64fa75"
+  "htm-tarykh-alahly-wanha-aalmya-alnsr-64fa75",
+  "bakthr-daf-alratb-alfyha-alsawdy-yghry-6d7b31",
+  "bnatya-mwajha-san-jyrman-kshft-ryan-ecc15e",
+  "jwhra-mghrbya-abwab-albrymyrlyj-30-mlywna-1dca5b"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -650,7 +650,7 @@
   "x1603124",
   "x1603122"
  ],
- "fixtures_date": "2027-01-01",
+ "fixtures_date": "2027-01-02",
  "welcomed": true,
  "hasad_2026_posted": true,
  "boxing_day_2026_posted": true
