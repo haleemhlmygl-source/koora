@@ -1,8 +1,5 @@
 {
  "news_ids": [
-  "live-2026-12-25",
-  "standings-bl1-2026-12-25",
-  "standings-fl1-2026-12-25",
   "twfan-ahdaf-rafynya-yhdd-arsh-nymar-6624a6",
   "brshlwna-ykhtt-lqrar-sayd-mdryd-alklasykw-73547a",
   "qma-asya-qaa-alswbr-qsa-shhr-fe7026",
@@ -399,7 +396,10 @@
   "hdth-mfaje-yayd-rjl-alitfa-alwajha-c23019",
   "live-2027-01-02",
   "bwtshytynw-yrfd-althar-wyhdd-mwasfat-sfqat-76eea8",
-  "bsma-alfaryz-atltykw-mdryd-ynjw-fkh-0ed3d6"
+  "bsma-alfaryz-atltykw-mdryd-ynjw-fkh-0ed3d6",
+  "results-arab-2027-01-02",
+  "results-europe-2027-01-02",
+  "aswa-hsyla-lmanshstr-ywnaytd-mnth-90-743c50"
  ],
  "video_ids": [
   "FdSYfT6VdGY",
@@ -568,7 +568,9 @@
   "fC0QxNXc05s",
   "_7dmoalTUtg",
   "ShkDJshylGk",
-  "xYyK_HAqFxE"
+  "xYyK_HAqFxE",
+  "pfp--G-42Fs",
+  "trnSHgICk5g"
  ],
  "match_ids": [
   "x1603051",
@@ -655,7 +657,8 @@
   "x1643093",
   "x1643094",
   "x1611484",
-  "x1611489"
+  "x1611489",
+  "x1603119"
  ],
  "fixtures_date": "2027-01-02",
  "welcomed": true,
