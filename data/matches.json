@@ -1,18 +1,10 @@
 {
- "generatedAt": "2027-01-02T03:30:40.258487+03:00",
+ "generatedAt": "2027-01-02T05:29:55.552501+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2027-01-02T03:30:40.258487+03:00",
+  "savedAt": "2027-01-02T05:29:55.552501+03:00",
   "leagues": {
-   "ALG": {
-    "round": 14,
-    "season": "2026-2027"
-   },
-   "MAR": {
-    "round": 9,
-    "season": "2026-2027"
-   },
    "IRQ": {
     "round": 20,
     "season": "2026-2027"
@@ -31,6 +23,14 @@
    },
    "UAE": {
     "round": 13,
+    "season": "2026-2027"
+   },
+   "ALG": {
+    "round": 14,
+    "season": "2026-2027"
+   },
+   "MAR": {
+    "round": 9,
     "season": "2026-2027"
    }
   }
@@ -1126,72 +1126,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1611483",
-   "utcDate": "2027-01-03T16:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "ALG",
-    "name": "الدوري الجزائري",
-    "leagueId": 186
-   },
-   "category": "arab",
-   "round": "الجولة 14",
-   "venue": "Stade Mohamed Boumezrag",
-   "homeTeam": {
-    "id": "s139276",
-    "name": "ASO Chlef",
-    "shortName": "ASO Chlef",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/8idcms1582571061.png"
-   },
-   "awayTeam": {
-    "id": "s139320",
-    "name": "JS Saoura",
-    "shortName": "JS Saoura",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/cnm0241793846639.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1611490",
-   "utcDate": "2027-01-03T16:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "ALG",
-    "name": "الدوري الجزائري",
-    "leagueId": 186
-   },
-   "category": "arab",
-   "round": "الجولة 14",
-   "venue": "Stade Omar-Oucief",
-   "homeTeam": {
-    "id": "s156491",
-    "name": "CR Témouchent",
-    "shortName": "CR Témouchent",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png"
-   },
-   "awayTeam": {
-    "id": "s147483",
-    "name": "ES Ben Aknoun",
-    "shortName": "ES Ben Aknoun",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/hfw2sj1688661028.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1643090",
    "utcDate": "2027-01-03T16:00:00+00:00",
    "status": "TIMED",
@@ -1248,6 +1182,72 @@
     "name": "Al Jazira",
     "shortName": "Al Jazira",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1611483",
+   "utcDate": "2027-01-03T16:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "ALG",
+    "name": "الدوري الجزائري",
+    "leagueId": 186
+   },
+   "category": "arab",
+   "round": "الجولة 14",
+   "venue": "Stade Mohamed Boumezrag",
+   "homeTeam": {
+    "id": "s139276",
+    "name": "ASO Chlef",
+    "shortName": "ASO Chlef",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/8idcms1582571061.png"
+   },
+   "awayTeam": {
+    "id": "s139320",
+    "name": "JS Saoura",
+    "shortName": "JS Saoura",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/cnm0241793846639.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1611490",
+   "utcDate": "2027-01-03T16:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "ALG",
+    "name": "الدوري الجزائري",
+    "leagueId": 186
+   },
+   "category": "arab",
+   "round": "الجولة 14",
+   "venue": "Stade Omar-Oucief",
+   "homeTeam": {
+    "id": "s156491",
+    "name": "CR Témouchent",
+    "shortName": "CR Témouchent",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png"
+   },
+   "awayTeam": {
+    "id": "s147483",
+    "name": "ES Ben Aknoun",
+    "shortName": "ES Ben Aknoun",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/hfw2sj1688661028.png"
    },
    "score": {
     "fullTime": {
@@ -1357,39 +1357,6 @@
    "source": "thesportsdb"
   },
   {
-   "id": "x1611486",
-   "utcDate": "2027-01-04T18:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "ALG",
-    "name": "الدوري الجزائري",
-    "leagueId": 186
-   },
-   "category": "arab",
-   "round": "الجولة 14",
-   "venue": "Stade Hocine-Aït-Ahmed",
-   "homeTeam": {
-    "id": "s139092",
-    "name": "JS Kabylie",
-    "shortName": "JS Kabylie",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/h3w0w71581543584.png"
-   },
-   "awayTeam": {
-    "id": "s139282",
-    "name": "CS Constantine",
-    "shortName": "CS Constantine",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
    "id": "x1612331",
    "utcDate": "2027-01-04T18:00:00+00:00",
    "status": "TIMED",
@@ -1446,6 +1413,39 @@
     "name": "Modern Sport",
     "shortName": "Modern Sport",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
+   "id": "x1611486",
+   "utcDate": "2027-01-04T18:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "ALG",
+    "name": "الدوري الجزائري",
+    "leagueId": 186
+   },
+   "category": "arab",
+   "round": "الجولة 14",
+   "venue": "Stade Hocine-Aït-Ahmed",
+   "homeTeam": {
+    "id": "s139092",
+    "name": "JS Kabylie",
+    "shortName": "JS Kabylie",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/h3w0w71581543584.png"
+   },
+   "awayTeam": {
+    "id": "s139282",
+    "name": "CS Constantine",
+    "shortName": "CS Constantine",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png"
    },
    "score": {
     "fullTime": {
