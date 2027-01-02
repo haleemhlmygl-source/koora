@@ -16,6 +16,7 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -90,7 +91,17 @@ def parse_dt(value):
 def fetch_channel(channel):
     url = ("https://www.youtube.com/feeds/videos.xml?channel_id="
            + channel["id"])
-    root = ET.fromstring(fetch(url))
+    last_exc = None
+    for attempt in range(3):
+        try:
+            root = ET.fromstring(fetch(url))
+            break
+        except Exception as exc:
+            last_exc = exc
+            if attempt < 2:
+                time.sleep(2 * (attempt + 1))
+    else:
+        raise last_exc
     items = []
     for entry in root.findall("atom:entry", NS):
         vid = entry.findtext("yt:videoId", default="", namespaces=NS).strip()
@@ -183,10 +194,11 @@ def main():
     old_items = load_existing()
     old_by_id = {i.get("id"): i for i in old_items if i.get("id")}
 
-    collected, failures = [], []
+    collected, failures, successes = [], [], 0
     for channel in CHANNELS:
         try:
             collected += fetch_channel(channel)
+            successes += 1
         except Exception as exc:  # قناة واحدة لا توقف الباقي
             failures.append(channel["name"])
             warn(f"تعذر جلب {channel['name']}: {exc}")
@@ -235,13 +247,17 @@ def main():
     except (OSError, ValueError):
         pass
     if old_payload and old_payload.get("items") == items:
-        mirror = ROOT / "news" / "videos.json"
-        if not mirror.exists():
+        if successes:
+            text = json.dumps(payload, ensure_ascii=False, indent=1)
+            OUT.parent.mkdir(parents=True, exist_ok=True)
+            OUT.write_text(text, encoding="utf-8")
+            mirror = ROOT / "news" / "videos.json"
             mirror.parent.mkdir(parents=True, exist_ok=True)
-            mirror.write_text(OUT.read_text(encoding="utf-8"),
-                              encoding="utf-8")
+            mirror.write_text(text, encoding="utf-8")
         inject_static_videos(items)
-        print(f"فيديوهات الأهداف لم تتغير ({len(items)} فيديو).")
+        print(f"فيديوهات الأهداف لم تتغير ({len(items)} فيديو، "
+              f"قنوات ناجحة: {successes}/{len(CHANNELS)}، "
+              f"فاشلة: {failures or 'لا شيء'}).")
         return 0
     OUT.parent.mkdir(parents=True, exist_ok=True)
     text = json.dumps(payload, ensure_ascii=False, indent=1)
