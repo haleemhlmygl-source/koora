@@ -1,22 +1,10 @@
 {
- "generatedAt": "2027-01-02T13:18:25.593181+03:00",
+ "generatedAt": "2027-01-02T16:31:23.046882+03:00",
  "source": "TheSportsDB (بديل مؤقت)",
  "staleLeagues": [],
  "sportsdbState": {
-  "savedAt": "2027-01-02T13:18:25.593181+03:00",
+  "savedAt": "2027-01-02T16:31:23.046882+03:00",
   "leagues": {
-   "JOR": {
-    "round": 13,
-    "season": "2026-2027"
-   },
-   "SAU": {
-    "round": 17,
-    "season": "2026-2027"
-   },
-   "EGY": {
-    "round": 14,
-    "season": "2026-2027"
-   },
    "UAE": {
     "round": 13,
     "season": "2026-2027"
@@ -31,6 +19,18 @@
    },
    "IRQ": {
     "round": 20,
+    "season": "2026-2027"
+   },
+   "JOR": {
+    "round": 13,
+    "season": "2026-2027"
+   },
+   "SAU": {
+    "round": 17,
+    "season": "2026-2027"
+   },
+   "EGY": {
+    "round": 14,
     "season": "2026-2027"
    }
   }
@@ -765,7 +765,7 @@
   {
    "id": "x1643093",
    "utcDate": "2027-01-02T12:55:00+00:00",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "statusDetail": null,
    "competition": {
     "code": "UAE",
@@ -789,8 +789,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     }
    },
    "source": "thesportsdb"
@@ -798,7 +798,7 @@
   {
    "id": "x1643094",
    "utcDate": "2027-01-02T12:55:00+00:00",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "statusDetail": null,
    "competition": {
     "code": "UAE",
@@ -822,8 +822,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 1
     }
    },
    "source": "thesportsdb"
@@ -831,7 +831,7 @@
   {
    "id": "x1611484",
    "utcDate": "2027-01-02T13:00:00+00:00",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "statusDetail": null,
    "competition": {
     "code": "ALG",
@@ -855,8 +855,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "source": "thesportsdb"
@@ -864,7 +864,7 @@
   {
    "id": "x1611489",
    "utcDate": "2027-01-02T13:00:00+00:00",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "statusDetail": null,
    "competition": {
     "code": "ALG",
@@ -888,8 +888,8 @@
    },
    "score": {
     "fullTime": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     }
    },
    "source": "thesportsdb"
@@ -1357,6 +1357,39 @@
    "source": "thesportsdb"
   },
   {
+   "id": "x1611486",
+   "utcDate": "2027-01-04T18:00:00+00:00",
+   "status": "TIMED",
+   "statusDetail": null,
+   "competition": {
+    "code": "ALG",
+    "name": "الدوري الجزائري",
+    "leagueId": 186
+   },
+   "category": "arab",
+   "round": "الجولة 14",
+   "venue": "Stade Hocine-Aït-Ahmed",
+   "homeTeam": {
+    "id": "s139092",
+    "name": "JS Kabylie",
+    "shortName": "JS Kabylie",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/h3w0w71581543584.png"
+   },
+   "awayTeam": {
+    "id": "s139282",
+    "name": "CS Constantine",
+    "shortName": "CS Constantine",
+    "crest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png"
+   },
+   "score": {
+    "fullTime": {
+     "home": null,
+     "away": null
+    }
+   },
+   "source": "thesportsdb"
+  },
+  {
    "id": "x1612331",
    "utcDate": "2027-01-04T18:00:00+00:00",
    "status": "TIMED",
@@ -1413,39 +1446,6 @@
     "name": "Modern Sport",
     "shortName": "Modern Sport",
     "crest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png"
-   },
-   "score": {
-    "fullTime": {
-     "home": null,
-     "away": null
-    }
-   },
-   "source": "thesportsdb"
-  },
-  {
-   "id": "x1611486",
-   "utcDate": "2027-01-04T18:00:00+00:00",
-   "status": "TIMED",
-   "statusDetail": null,
-   "competition": {
-    "code": "ALG",
-    "name": "الدوري الجزائري",
-    "leagueId": 186
-   },
-   "category": "arab",
-   "round": "الجولة 14",
-   "venue": "Stade Hocine-Aït-Ahmed",
-   "homeTeam": {
-    "id": "s139092",
-    "name": "JS Kabylie",
-    "shortName": "JS Kabylie",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/h3w0w71581543584.png"
-   },
-   "awayTeam": {
-    "id": "s139282",
-    "name": "CS Constantine",
-    "shortName": "CS Constantine",
-    "crest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png"
    },
    "score": {
     "fullTime": {
