@@ -12,7 +12,7 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-arab-2027-01-02/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-02T05:29:47.665896+03:00</news:publication_date>
+<news:publication_date>2027-01-02T06:20:25.536517+03:00</news:publication_date>
 <news:title>مواعيد مباريات الكرة العربية اليوم بتوقيت الرياض: Al Dhafra ضد Ajman وأبرز المواجهات</news:title>
 </news:news>
 </url>
@@ -20,8 +20,40 @@
 <loc>https://nabdkoora.pages.dev/news/fixtures-europe-2027-01-02/</loc>
 <news:news>
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-02T05:29:47.665896+03:00</news:publication_date>
+<news:publication_date>2027-01-02T06:20:25.536517+03:00</news:publication_date>
 <news:title>مواعيد مباريات أوروبا اليوم بتوقيت الرياض: Cagliari ضد Genoa وأبرز المواجهات</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-pl-2027-01-02/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-02T06:20:25.536517+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 6 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-sa-2027-01-02/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-02T06:20:25.536517+03:00</news:publication_date>
+<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/results-europe-2027-01-01/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-02T06:20:25.536517+03:00</news:publication_date>
+<news:title>نتائج مباريات أوروبا أمس الجمعة 1 يناير 2027: 13 مباراة و43 هدفًا</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nabdkoora.pages.dev/news/standings-bl1-2027-01-02/</loc>
+<news:news>
+<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
+<news:publication_date>2027-01-02T06:20:25.536517+03:00</news:publication_date>
+<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
 </news:news>
 </url>
 <url>
@@ -30,30 +62,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2027-01-02T05:29:47.665896+03:00</news:publication_date>
 <news:title>ترتيب الدوري الإسباني اليوم: برشلونة في الصدارة بفارق 8 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-pl-2027-01-02/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-02T05:29:47.665896+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإنجليزي اليوم: أرسنال في الصدارة بفارق 6 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-sa-2027-01-02/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-02T05:29:47.665896+03:00</news:publication_date>
-<news:title>ترتيب الدوري الإيطالي اليوم: لاتسيو في الصدارة بفارق 5 نقطة</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/results-europe-2027-01-01/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-02T05:29:47.665896+03:00</news:publication_date>
-<news:title>نتائج مباريات أوروبا أمس الجمعة 1 يناير 2027: 13 مباراة و43 هدفًا</news:title>
 </news:news>
 </url>
 <url>
@@ -70,14 +78,6 @@
 <news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
 <news:publication_date>2027-01-02T04:41:05+03:00</news:publication_date>
 <news:title>إنريكي يكشف الكواليس: غيرت تدريبات برشلونة بعد الثلاثية لهذا السبب</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nabdkoora.pages.dev/news/standings-bl1-2027-01-02/</loc>
-<news:news>
-<news:publication><news:name>GoalZone | نبض الملاعب</news:name><news:language>ar</news:language></news:publication>
-<news:publication_date>2027-01-02T03:30:31.588199+03:00</news:publication_date>
-<news:title>ترتيب الدوري الألماني اليوم: باير ليفركوزن في الصدارة بفارق 1 نقطة</news:title>
 </news:news>
 </url>
 <url>
